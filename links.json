@@ -1,0 +1,18 @@
+{
+  "_leia": "Lista de links curtos. Cada chave vira link.imartins.imb.br/<chave>. Depois de editar, rode: python3 gerar.py",
+  "whatsapp": {
+    "url": "https://wa.me/5534988975948",
+    "titulo": "Fale com a iMartins no WhatsApp",
+    "descricao": "Atendimento iMartins Imobiliária · Araguari/MG"
+  },
+  "credito": {
+    "url": "https://imartins.imb.br/creditoimartins",
+    "titulo": "Simule seu financiamento imobiliário",
+    "descricao": "Simulação gratuita com a iMartins Crédito · Araguari/MG"
+  },
+  "instagram": {
+    "url": "https://www.instagram.com/imartins.imb/",
+    "titulo": "iMartins no Instagram",
+    "descricao": "Imóveis à venda e para alugar em Araguari/MG"
+  }
+}
