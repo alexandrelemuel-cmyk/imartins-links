@@ -10,7 +10,7 @@ RAIZ = Path(__file__).resolve().parent
 DOMINIO = "link.imartins.imb.br"
 SITE = "https://imartins.imb.br"
 RESERVADOS = {".git", ".github", "CNAME", ".nojekyll", "links.json", "gerar.py",
-              "README.md", "index.html", "404.html"}
+              "README.md", "index.html", "404.html", "midia"}
 SLUG_OK = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 
 PAGINA = """<!DOCTYPE html>
