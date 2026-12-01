@@ -12,8 +12,11 @@
   var OCULTAR_EM = [/^\/creditoimartins/i];
 
   if (window.__imvLoaded) return; window.__imvLoaded = true;
-  var path = location.pathname || '/';
-  for (var i = 0; i < OCULTAR_EM.length; i++) if (OCULTAR_EM[i].test(path)) return;
+  function pagBloqueada() {
+    var path = location.pathname || '/';
+    for (var i = 0; i < OCULTAR_EM.length; i++) if (OCULTAR_EM[i].test(path)) return true;
+    return false;
+  }
   try { if (localStorage.getItem(CHAVE)) return; } catch (e) {}
 
   function iniciar() {
@@ -72,7 +75,7 @@
       try { vg.currentTime = 0; } catch (e) {}
       var p = vg.play(); if (p && p.catch) p.catch(function () {});
     }
-    function fecharModal() { vg.pause(); modal.classList.remove('imv-on'); var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+    function fecharModal() { vg.pause(); modal.classList.remove('imv-on'); if (!pagBloqueada()) { var p = v.play(); if (p && p.catch) p.catch(function () {}); } }
     function remover() {
       try { localStorage.setItem(CHAVE, '1'); } catch (e) {}
       vg.pause(); [bolha, fechar, modal, st].forEach(function (n) { n.parentNode && n.parentNode.removeChild(n); });
@@ -85,10 +88,22 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && modal.classList.contains('imv-on')) fecharModal(); });
     window.addEventListener('resize', function () { ajustarAltura(); posFechar(); });
 
+    var ultimo = null;
+    function verificarPagina() {
+      if (!bolha.parentNode) return;
+      var b = pagBloqueada();
+      if (b === ultimo) return; ultimo = b;
+      bolha.style.display = b ? 'none' : ''; fechar.style.display = b ? 'none' : '';
+      if (b) { v.pause(); if (modal.classList.contains('imv-on')) fecharModal(); v.pause(); }
+      else { ajustarAltura(); posFechar(); var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+    }
+    setInterval(verificarPagina, 800);
+    verificarPagina();
+
     requestAnimationFrame(function () {
       ajustarAltura();
       bolha.classList.add('imv-on'); posFechar(); fechar.classList.add('imv-on');
-      var p = v.play(); if (p && p.catch) p.catch(function () {});
+      if (!pagBloqueada()) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
       setTimeout(function () { ajustarAltura(); posFechar(); }, 400);
     });
   }
