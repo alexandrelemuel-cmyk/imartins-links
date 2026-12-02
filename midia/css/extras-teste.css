@@ -4,7 +4,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #F17100;outline-offset:2p
 /* ===== Rodape: sem o credito do Tecimob, copyright centralizado e menu em colunas ===== */
 a[href*="tecimob.com.br"][href*="rodape"]{display:none!important}
 .FooterSection [class*="sc-uwm2m8-1"]{justify-content:center!important;text-align:center}
-.FooterSection [class*="sc-1kmwokc-0"]:first-child{display:block!important;column-count:3;column-gap:48px;width:600px;max-width:100%}
+.FooterSection [class*="sc-1kmwokc-0"]:first-child{display:block!important;column-count:3;column-gap:40px;width:680px;max-width:100%}
 .FooterSection [class*="sc-1kmwokc-0"]:first-child>h3{column-span:all}
 .FooterSection [class*="sc-1kmwokc-0"]:first-child>div{break-inside:avoid}
 /* ===== Super destaques: texto longo nao estica a secao ===== */
@@ -12,7 +12,7 @@ a[href*="tecimob.com.br"][href*="rodape"]{display:none!important}
 /* ===== Pagina do imovel: "336m2" sem quebrar ===== */
 [class*="sc-uo4val-2"]>span:nth-child(3){white-space:nowrap;flex-shrink:0}
 /* ===== Listagens: titulo ===== */
-#imx-h1{flex:0 0 100%;width:100%;box-sizing:border-box;margin:28px 0 0;font:600 26px/1.25 Poppins,"Trebuchet MS",sans-serif;color:#1f2937;letter-spacing:-.01em}
+#imx-h1{flex:0 0 100%;width:100%;box-sizing:border-box;margin:28px 0 0;padding:0 35px;font:600 26px/1.25 Poppins,"Trebuchet MS",sans-serif;color:#1f2937;letter-spacing:-.01em}
 #imx-h1~[class*="sc-stm0a7-0"]{padding-top:6px!important}
 #imx-h1~[class*="sc-stm0a7-0"] [class*="sc-stm0a7-2"]{font-size:14px!important;color:#6b7280!important}
 /* ===== Selo da nota do Google ===== */
@@ -21,7 +21,7 @@ a[href*="tecimob.com.br"][href*="rodape"]{display:none!important}
 .imx-selo .imx-e{color:#FFB547;font-size:14px}
 .imx-selo i{font-style:normal;opacity:.5}
 @keyframes imx-selo-in{from{opacity:0}to{opacity:1}}
-.HeaderFullscreenSection .imx-selo-topo{position:absolute;left:50%;bottom:34px;transform:translateX(-50%);z-index:3;padding:10px 18px;border-radius:999px;color:#fff!important;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.26);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);transition:background .2s}
+.HeaderFullscreenSection .imx-selo-topo{position:absolute;left:50%;bottom:34px;transform:translateX(-50%);z-index:9;padding:10px 18px;border-radius:999px;color:#fff!important;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.26);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);transition:background .2s}
 .HeaderFullscreenSection .imx-selo-topo:hover{background:rgba(255,255,255,.2)}
 .imx-selo-imovel{display:flex;justify-content:center;margin:0 0 12px;padding:11px 12px;border-radius:10px;background:#fff;border:1px solid rgba(21,21,20,.08);color:#3c4858!important;transition:border-color .2s}
 .imx-selo-imovel .imx-e{color:#F17100}

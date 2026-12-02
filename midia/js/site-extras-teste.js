@@ -49,9 +49,9 @@
     var m = location.pathname.replace(/\/+$/, '').match(/^\/(comprar|alugar)\/([a-z-]+)\/araguari-mg$/);
     var old = document.getElementById('imx-h1');
     if (!m || !PL[m[2]]) { if (old && old.parentNode) old.parentNode.removeChild(old); return; }
-    var filtro = document.querySelector('main .Filter');
-    var wrap = filtro && filtro.parentElement;
-    if (!wrap) return;
+    var lista = document.querySelector('main section');           // secao dos resultados (vale no computador e no celular)
+    var wrap = lista && lista.parentElement;
+    if (!wrap || wrap.tagName === 'MAIN') return;
     var txt = PL[m[2]] + (m[1] === 'comprar' ? ' à venda' : ' para alugar') + ' em Araguari/MG';
     if (old && old.parentElement === wrap) { if (old.textContent !== txt) old.textContent = txt; return; }
     if (old && old.parentNode) old.parentNode.removeChild(old);
