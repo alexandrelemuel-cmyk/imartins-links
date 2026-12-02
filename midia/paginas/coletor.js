@@ -24,12 +24,12 @@
       if (L.length < 50) throw new Error('sitemap com poucos imóveis: ' + L.length);
       var top = function (f, n) { return L.filter(f).sort(function (a, b) { return ref(b) - ref(a); }).slice(0, n); };
       var S = {};
-      S['Casas à venda'] = { main: top(function (l) { return /^\/imovel\/casa-a-venda-no-bairro/.test(l); }, 12) };
-      S['Apartamentos à venda'] = { main: top(function (l) { return /^\/imovel\/apartamento-a-venda/.test(l); }, 10) };
-      S['Terrenos à venda'] = { main: top(function (l) { return /^\/imovel\/terreno-a-venda/.test(l); }, 10) };
+      S['Casas à venda'] = { main: top(function (l) { return /^\/imovel\/casa[a-z0-9-]*-a-venda-no-bairro/.test(l); }, 12) };
+      S['Apartamentos à venda'] = { main: top(function (l) { return /^\/imovel\/apartamento[a-z0-9-]*-a-venda/.test(l); }, 10) };
+      S['Terrenos à venda'] = { main: top(function (l) { return /^\/imovel\/terreno[a-z0-9-]*-a-venda/.test(l); }, 10) };
       [['centro', 'Centro'], ['jardim-interlagos', 'Jardim Interlagos'], ['santiago', 'Santiago'], ['miranda', 'Miranda'], ['industrial', 'Industrial'], ['sibipiruna', 'Sibipiruna']].forEach(function (b) {
-        var c = top(function (l) { return new RegExp('^/imovel/(casa|sobrado)-a-venda-no-bairro-' + b[0] + '-em-araguari-mg/').test(l); }, 10);
-        var o = top(function (l) { return new RegExp('^/imovel/[a-z-]+-a-venda-no-bairro-' + b[0] + '-em-araguari-mg/').test(l) && c.indexOf(l) < 0; }, Math.max(0, 10 - c.length));
+        var c = top(function (l) { return new RegExp('^/imovel/(casa|sobrado)[a-z0-9-]*-a-venda-no-bairro-' + b[0] + '-(em-)?araguari(-mg)?/').test(l); }, 10);
+        var o = top(function (l) { return new RegExp('^/imovel/[a-z0-9-]+-a-venda-no-bairro-' + b[0] + '-(em-)?araguari(-mg)?/').test(l) && c.indexOf(l) < 0; }, Math.max(0, 10 - c.length));
         S['Imóveis no ' + b[1]] = { main: c.concat(o) };
       });
       var rl = await fetch('/alugar/imoveis/araguari-mg', { cache: 'reload' }).then(function (r) { return r.text(); });

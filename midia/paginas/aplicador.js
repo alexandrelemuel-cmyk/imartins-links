@@ -51,4 +51,21 @@
     sv.click(); await new Promise(function (res) { setTimeout(res, 4000); });
     return label + ': salvo (' + log.join('; ') + '; ' + antes + ' → ' + v.length + ' bytes); tela atual: ' + location.pathname.split('/').pop();
   };
+
+  /* __imxPatch(label): atualiza, no editor aberto, as expressões que leem o endereço dos anúncios (aceita títulos personalizados). */
+  window.__imxPatch = async function (label) {
+    var lab = document.querySelector('[name=label]'); if (!lab || lab.value !== label) return 'editor errado: ' + (lab ? lab.value : 'sem campo');
+    var ed = ace.edit(document.querySelector('.ace_editor')); var v = ed.getValue(); var n = 0;
+    var R = [
+      ['([a-z-]+?)-(a-venda|para-alugar)-no-bairro-', '([a-z]+)[a-z0-9-]*?-(a-venda|para-alugar)-no-bairro-'],
+      ['-a-venda-no-bairro-(.+?)-em-araguari-mg\\/(\\d+)$/', '[a-z0-9-]*?-a-venda-no-bairro-(.+?)-(?:em-)?araguari(?:-mg)?\\/(\\d+)$/'],
+      ['-em-araguari-mg\\/(\\d+)$/', '-(?:em-)?araguari(?:-mg)?\\/(\\d+)$/']
+    ];
+    R.forEach(function (r) { var parts = v.split(r[0]); if (parts.length > 1) { n += parts.length - 1; v = parts.join(r[1]); } });
+    if (!n) return label + ': nada a trocar';
+    ed.setValue(v, 1); await new Promise(function (res) { setTimeout(res, 500); });
+    var sv = [].slice.call(document.querySelectorAll('button')).filter(function (x) { return /Salvar P/.test(x.innerText); })[0]; sv.click();
+    await new Promise(function (res) { setTimeout(res, 4000); });
+    return label + ': ' + n + ' troca(s), salvo; tela: ' + location.pathname.split('/').pop();
+  };
 })();
