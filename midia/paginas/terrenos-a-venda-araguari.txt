@@ -1,0 +1,94 @@
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+#iml{--or:#F17100;--tx:#F4F1EC;--sub:#A9A39B;--bd:rgba(255,255,255,.10);--card:rgba(255,255,255,.045);font-family:Poppins,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--tx);line-height:1.6;background:radial-gradient(1100px 520px at 85% -10%,rgba(241,113,0,.22),transparent 60%),linear-gradient(180deg,#151514,#0f0f0e);padding:56px 16px 64px;box-sizing:border-box;width:100%;overflow:hidden}
+#iml *{box-sizing:border-box}
+#iml .w{max-width:1080px;margin:0 auto}
+#iml .k{color:var(--or);font-weight:600;font-size:12px;letter-spacing:.22em;text-transform:uppercase;margin:0 0 10px}
+#iml h1{font-size:clamp(28px,4.6vw,44px);line-height:1.15;font-weight:700;margin:0 0 14px;color:#fff}
+#iml h1 em{font-style:normal;color:var(--or)}
+#iml h2{font-size:clamp(20px,2.6vw,26px);font-weight:600;margin:48px 0 6px;color:#fff}
+#iml h3{font-size:16px;font-weight:600;margin:0 0 6px;color:#fff}
+#iml p{margin:0 0 12px;color:var(--sub);font-size:15.5px}
+#iml .lead{font-size:17px;max-width:760px;color:#d8d3cb}
+#iml a{color:var(--or);text-decoration:none}
+#iml p a:hover,#iml li a:hover{text-decoration:underline}
+#iml .cta{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 4px}
+#iml .b{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:600;font-size:15px;background:var(--or);color:#fff;border:1px solid var(--or)}
+#iml .b.o{background:transparent;color:#fff;border-color:var(--bd)}
+#iml .g{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:18px}
+#iml .c{display:block;background:var(--card);border:1px solid var(--bd);border-radius:16px;overflow:hidden;color:var(--tx);transition:transform .2s,border-color .2s}
+#iml .c:hover{transform:translateY(-3px);border-color:var(--or)}
+#iml .c img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:#222}
+#iml .c .t{padding:12px 14px 14px}
+#iml .c .n{font-size:14.5px;font-weight:500;color:#fff;line-height:1.35;display:block}
+#iml .c .p{display:block;margin-top:6px;color:var(--or);font-weight:700;font-size:17px}
+#iml .c .r{font-size:12px;color:var(--sub)}
+#iml .ch{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+#iml .ch a,#iml .ch button{font:inherit;font-size:14px;padding:8px 14px;border-radius:999px;border:1px solid var(--bd);background:var(--card);color:var(--tx);cursor:pointer}
+#iml .ch a:hover,#iml .ch button:hover,#iml .ch button.on{border-color:var(--or);color:var(--or)}
+#iml .ch small{color:var(--sub);margin-left:4px}
+#iml .bl{margin-top:16px;padding:18px 20px;background:var(--card);border:1px solid var(--bd);border-radius:16px}
+#iml .bl ul{list-style:none;margin:8px 0 0;padding:0;columns:2;column-gap:28px}
+#iml .bl li{font-size:14.5px;padding:4px 0;break-inside:avoid}
+#iml .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:18px}
+#iml .box{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:20px}
+#iml .box p{font-size:14.5px;margin:0 0 8px}
+#iml details{border-bottom:1px solid var(--bd);padding:14px 0}
+#iml summary{cursor:pointer;font-weight:500;color:#fff;font-size:15.5px}
+#iml details p{margin:10px 0 0}
+#iml .fim{margin-top:48px;padding:28px;border-radius:20px;background:linear-gradient(135deg,rgba(241,113,0,.22),rgba(241,113,0,.06));border:1px solid rgba(241,113,0,.35)}
+#iml .fim h2{margin-top:0}
+@media(max-width:600px){#iml{padding:36px 14px 48px}#iml .bl ul{columns:1}#iml .g{grid-template-columns:repeat(2,1fr);gap:10px}#iml .c .n{font-size:13px}#iml .c .p{font-size:15px}}
+</style>
+<div id="iml"><div class="w">
+<p class="k">Venda · Araguari/MG</p>
+<h1>Terrenos à venda em <em>Araguari</em></h1>
+<p class="lead">A iMartins tem <strong id="iml-n">mais de 180</strong> terrenos e lotes à venda em Araguari/MG, para construir a sua casa ou investir. Escolha pelo bairro, veja a localização e fale com a gente pelo WhatsApp.</p>
+<div class="cta"><a class="b" href="/comprar/terreno/araguari-mg">Ver todos com fotos</a><a class="b o" href="https://wa.me/5534988975948?text=Ol%C3%A1%21%20Procuro%20terrenos%20%C3%A0%20venda%20em%20Araguari.">Falar no WhatsApp</a></div>
+<h2>Últimos terrenos cadastrados</h2>
+<div class="g" id="iml-g"><!--CARDS--></div>
+<h2>Terrenos à venda por bairro</h2>
+<p>Toque em um bairro para ver as opções disponíveis nele.</p>
+<div class="ch" id="iml-ch"></div>
+<div class="bl" id="iml-bl" hidden></div>
+<h2>Outros imóveis à venda em Araguari</h2>
+<div class="ch"><a href="/casas-a-venda-araguari">Casas</a><a href="/apartamentos-a-venda-araguari">Apartamentos</a><a href="/comprar/chacara/araguari-mg">Chácaras</a><a href="/comprar/sitio/araguari-mg">Sítios</a><a href="/comprar/area/araguari-mg">Áreas</a><a href="/comprar/loteamento/araguari-mg">Loteamentos</a></div>
+<h2>Antes de comprar</h2>
+<div class="cols">
+<div class="box"><h3>Quanto posso financiar?</h3><p>Veja o valor de imóvel que cabe na sua renda.</p><p><a href="/quanto-posso-financiar">Calcular</a></p></div>
+<div class="box"><h3>Custos além do preço</h3><p>ITBI, escritura e registro entram na conta.</p><p><a href="/custos-compra-imovel">Simular custos da compra</a></p></div>
+<div class="box"><h3>Simulação de financiamento</h3><p>Receba uma estimativa das parcelas pela Caixa.</p><p><a href="/creditoimartins">Simular financiamento</a></p></div>
+</div>
+<h2>Perguntas frequentes</h2>
+<details><summary>Posso financiar a compra de um terreno?</summary><p>Sim. Há linhas de crédito para compra de terreno e para terreno com construção. As condições dependem do banco e da análise de crédito, e a iMartins orienta em cada etapa.</p></details><details><summary>O que conferir antes de comprar um terreno?</summary><p>A matrícula atualizada no cartório, a existência de dívidas de IPTU, as medidas do lote e o que a prefeitura permite construir no local.</p></details><details><summary>A iMartins ajuda com a documentação?</summary><p>Sim. A iMartins cuida do contrato, acompanha a escritura e o registro e, se houver financiamento, o processo no banco.</p></details>
+<div class="fim"><h2>Não achou o que procura?</h2><p>Diga o bairro e a faixa de valor. A iMartins procura na carteira completa e avisa quando entrar um imóvel no seu perfil.</p><div class="cta"><a class="b" href="https://wa.me/5534988975948?text=Ol%C3%A1%21%20Procuro%20terrenos%20%C3%A0%20venda%20em%20Araguari.">Enviar meu perfil pelo WhatsApp</a><a class="b o" href="/negocie">Quero vender meu imóvel</a></div></div>
+</div></div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Posso financiar a compra de um terreno?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Há linhas de crédito para compra de terreno e para terreno com construção. As condições dependem do banco e da análise de crédito, e a iMartins orienta em cada etapa."}}, {"@type": "Question", "name": "O que conferir antes de comprar um terreno?", "acceptedAnswer": {"@type": "Answer", "text": "A matrícula atualizada no cartório, a existência de dívidas de IPTU, as medidas do lote e o que a prefeitura permite construir no local."}}, {"@type": "Question", "name": "A iMartins ajuda com a documentação?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. A iMartins cuida do contrato, acompanha a escritura e o registro e, se houver financiamento, o processo no banco."}}]}</script>
+<script>(function(){
+function PAGINA(L){
+ var by={},tot=0,re=/^\/imovel\/(?:terreno)-a-venda-no-bairro-(.+?)-em-araguari-mg\/(\d+)$/;
+ L.forEach(function(l){var m=l.match(re);if(m){(by[m[1]]=by[m[1]]||[]).push([l,+m[2]]);tot++}});
+ var n=document.getElementById('iml-n');if(n&&tot>3)n.textContent=tot;
+ var ch=document.getElementById('iml-ch'),bl=document.getElementById('iml-bl');
+ var ks=Object.keys(by).sort(function(a,b){return by[b].length-by[a].length});
+ ch.innerHTML=ks.map(function(k){return '<button type="button" data-b="'+k+'">'+nm(k)+'<small>'+by[k].length+'</small></button>'}).join('');
+ ch.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var k=b.getAttribute('data-b');
+  [].forEach.call(ch.querySelectorAll('button'),function(x){x.classList.toggle('on',x===b)});
+  var it=by[k].sort(function(a,b){return b[1]-a[1]});
+  bl.hidden=false;bl.innerHTML='<h3>Terrenos à venda no bairro '+nm(k)+' ('+it.length+')</h3><ul>'+it.map(function(i){return '<li><a href="'+i[0]+'">Terreno à venda no '+nm(k)+' · Ref. '+i[1]+'</a></li>'}).join('')+'</ul>';
+ });
+}
+
+var R=document.getElementById('iml');
+var NM={"goias": "Goiás", "joquei-clube": "Jóquei Clube", "jardim-botanico": "Jardim Botânico", "independencia": "Independência", "rosario": "Rosário", "portal-de-fatima-ii": "Portal de Fátima II", "vila-olimpica": "Vila Olímpica", "sao-sebastiao": "São Sebastião", "brasilia": "Brasília", "bela-suica": "Bela Suíça", "paraiso": "Paraíso", "parque-ipe": "Parque Ipê", "monte-moria": "Monte Moriá", "sao-joao": "São João", "maria-eugenia": "Maria Eugênia", "fatima": "Fátima", "morada-de-fatima": "Morada de Fátima", "granville": "Granville", "gutierrez": "Gutierrez"};
+function nm(s){return NM[s]||s.split('-').map(function(w){return /^(de|do|da|dos|das)$/.test(w)?w:w.charAt(0).toUpperCase()+w.slice(1)}).join(' ')}
+fetch('/sitemap.xml').then(function(r){return r.text()}).then(function(t){
+ var L=[],m,re=/<loc>https?:\/\/[^\/]+(\/imovel\/[^<]+)<\/loc>/g;while((m=re.exec(t)))L.push(m[1]);
+ if(L.length<50)return;
+ var refs={};L.forEach(function(l){refs[l.split('/').pop()]=1});
+ [].forEach.call(R.querySelectorAll('.c[data-ref]'),function(c){if(!refs[c.getAttribute('data-ref')])c.parentNode.removeChild(c)});
+ PAGINA(L);
+}).catch(function(){});
+
+})();</script>

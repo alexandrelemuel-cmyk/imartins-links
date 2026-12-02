@@ -1,0 +1,66 @@
+[
+ {
+  "key": "apartamentos-a-venda-araguari",
+  "label": "Apartamentos à venda",
+  "link": "apartamentos-a-venda-araguari",
+  "meta_title": "Apartamentos à venda em Araguari/MG | iMartins Imobiliária",
+  "meta_description": "Apartamentos à venda em Araguari/MG, por bairro. Veja fotos e valores, simule o financiamento pela Caixa e agende a visita com a iMartins.",
+  "rodape": true
+ },
+ {
+  "key": "terrenos-a-venda-araguari",
+  "label": "Terrenos à venda",
+  "link": "terrenos-a-venda-araguari",
+  "meta_title": "Terrenos e lotes à venda em Araguari/MG | iMartins Imobiliária",
+  "meta_description": "Terrenos e lotes à venda em Araguari/MG, por bairro. Veja as opções para construir ou investir e fale com a iMartins pelo WhatsApp.",
+  "rodape": true
+ },
+ {
+  "key": "imoveis-a-venda-centro-araguari",
+  "label": "Imóveis no Centro",
+  "link": "imoveis-a-venda-centro-araguari",
+  "meta_title": "Casas à venda no Centro, Araguari/MG | iMartins",
+  "meta_description": "Casas, terrenos e apartamentos à venda no bairro Centro, em Araguari/MG. Lista atualizada, com fotos e valores. Agende sua visita com a iMartins.",
+  "rodape": false
+ },
+ {
+  "key": "imoveis-a-venda-jardim-interlagos-araguari",
+  "label": "Imóveis no Jardim Interlagos",
+  "link": "imoveis-a-venda-jardim-interlagos-araguari",
+  "meta_title": "Casas à venda no Jardim Interlagos, Araguari/MG | iMartins",
+  "meta_description": "Casas, terrenos e apartamentos à venda no bairro Jardim Interlagos, em Araguari/MG. Lista atualizada, com fotos e valores. Agende sua visita com a iMartins.",
+  "rodape": false
+ },
+ {
+  "key": "imoveis-a-venda-santiago-araguari",
+  "label": "Imóveis no Santiago",
+  "link": "imoveis-a-venda-santiago-araguari",
+  "meta_title": "Casas à venda no Santiago, Araguari/MG | iMartins",
+  "meta_description": "Casas, terrenos e apartamentos à venda no bairro Santiago, em Araguari/MG. Lista atualizada, com fotos e valores. Agende sua visita com a iMartins.",
+  "rodape": false
+ },
+ {
+  "key": "imoveis-a-venda-miranda-araguari",
+  "label": "Imóveis no Miranda",
+  "link": "imoveis-a-venda-miranda-araguari",
+  "meta_title": "Casas à venda no Miranda, Araguari/MG | iMartins",
+  "meta_description": "Casas, terrenos e apartamentos à venda no bairro Miranda, em Araguari/MG. Lista atualizada, com fotos e valores. Agende sua visita com a iMartins.",
+  "rodape": false
+ },
+ {
+  "key": "imoveis-a-venda-industrial-araguari",
+  "label": "Imóveis no Industrial",
+  "link": "imoveis-a-venda-industrial-araguari",
+  "meta_title": "Casas à venda no Industrial, Araguari/MG | iMartins",
+  "meta_description": "Casas, terrenos e apartamentos à venda no bairro Industrial, em Araguari/MG. Lista atualizada, com fotos e valores. Agende sua visita com a iMartins.",
+  "rodape": false
+ },
+ {
+  "key": "imoveis-a-venda-sibipiruna-araguari",
+  "label": "Imóveis no Sibipiruna",
+  "link": "imoveis-a-venda-sibipiruna-araguari",
+  "meta_title": "Casas à venda no Sibipiruna, Araguari/MG | iMartins",
+  "meta_description": "Casas, terrenos e apartamentos à venda no bairro Sibipiruna, em Araguari/MG. Lista atualizada, com fotos e valores. Agende sua visita com a iMartins.",
+  "rodape": false
+ }
+]
