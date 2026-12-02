@@ -1,0 +1,84 @@
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+#iml{--or:#F17100;--tx:#F4F1EC;--sub:#A9A39B;--bd:rgba(255,255,255,.10);--card:rgba(255,255,255,.045);font-family:Poppins,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--tx);line-height:1.6;background:radial-gradient(1100px 520px at 85% -10%,rgba(241,113,0,.22),transparent 60%),linear-gradient(180deg,#151514,#0f0f0e);padding:56px 16px 64px;box-sizing:border-box;width:100%;overflow:hidden}
+#iml *{box-sizing:border-box}
+#iml .w{max-width:1080px;margin:0 auto}
+#iml .k{color:var(--or);font-weight:600;font-size:12px;letter-spacing:.22em;text-transform:uppercase;margin:0 0 10px}
+#iml h1{font-size:clamp(28px,4.6vw,44px);line-height:1.15;font-weight:700;margin:0 0 14px;color:#fff}
+#iml h1 em{font-style:normal;color:var(--or)}
+#iml h2{font-size:clamp(20px,2.6vw,26px);font-weight:600;margin:48px 0 6px;color:#fff}
+#iml h3{font-size:16px;font-weight:600;margin:0 0 6px;color:#fff}
+#iml p{margin:0 0 12px;color:var(--sub);font-size:15.5px}
+#iml .lead{font-size:17px;max-width:760px;color:#d8d3cb}
+#iml a{color:var(--or);text-decoration:none}
+#iml p a:hover,#iml li a:hover{text-decoration:underline}
+#iml .cta{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 4px}
+#iml .b{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:600;font-size:15px;background:var(--or);color:#fff;border:1px solid var(--or)}
+#iml .b.o{background:transparent;color:#fff;border-color:var(--bd)}
+#iml .g{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:18px}
+#iml .c{display:block;background:var(--card);border:1px solid var(--bd);border-radius:16px;overflow:hidden;color:var(--tx);transition:transform .2s,border-color .2s}
+#iml .c:hover{transform:translateY(-3px);border-color:var(--or)}
+#iml .c img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:#222}
+#iml .c .t{padding:12px 14px 14px}
+#iml .c .n{font-size:14.5px;font-weight:500;color:#fff;line-height:1.35;display:block}
+#iml .c .p{display:block;margin-top:6px;color:var(--or);font-weight:700;font-size:17px}
+#iml .c .r{font-size:12px;color:var(--sub)}
+#iml .ch{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+#iml .ch a,#iml .ch button{font:inherit;font-size:14px;padding:8px 14px;border-radius:999px;border:1px solid var(--bd);background:var(--card);color:var(--tx);cursor:pointer}
+#iml .ch a:hover,#iml .ch button:hover,#iml .ch button.on{border-color:var(--or);color:var(--or)}
+#iml .ch small{color:var(--sub);margin-left:4px}
+#iml .bl{margin-top:16px;padding:18px 20px;background:var(--card);border:1px solid var(--bd);border-radius:16px}
+#iml .bl ul{list-style:none;margin:8px 0 0;padding:0;columns:2;column-gap:28px}
+#iml .bl li{font-size:14.5px;padding:4px 0;break-inside:avoid}
+#iml .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:18px}
+#iml .box{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:20px}
+#iml .box p{font-size:14.5px;margin:0 0 8px}
+#iml details{border-bottom:1px solid var(--bd);padding:14px 0}
+#iml summary{cursor:pointer;font-weight:500;color:#fff;font-size:15.5px}
+#iml details p{margin:10px 0 0}
+#iml .fim{margin-top:48px;padding:28px;border-radius:20px;background:linear-gradient(135deg,rgba(241,113,0,.22),rgba(241,113,0,.06));border:1px solid rgba(241,113,0,.35)}
+#iml .fim h2{margin-top:0}
+@media(max-width:600px){#iml{padding:36px 14px 48px}#iml .bl ul{columns:1}#iml .g{grid-template-columns:repeat(2,1fr);gap:10px}#iml .c .n{font-size:13px}#iml .c .p{font-size:15px}}
+</style>
+<div id="iml"><div class="w">
+<p class="k">Locação comercial · Araguari/MG</p>
+<h1>Imóveis comerciais para alugar em <em>Araguari</em></h1>
+<p class="lead">Salas, pontos comerciais, salões e galpões para alugar em Araguari/MG, com contrato, vistoria e administração da iMartins. Veja os imóveis disponíveis hoje e agende sua visita.</p>
+<div class="cta"><a class="b" href="/agendarvisita">Agendar visita</a><a class="b o" href="https://wa.me/5534988975948?text=Ol%C3%A1%21%20Procuro%20um%20im%C3%B3vel%20comercial%20para%20alugar%20em%20Araguari.">Falar no WhatsApp</a></div>
+<h2>Disponíveis para locação</h2>
+<div class="g" id="iml-g"><!--CARDS--></div>
+<h2>Procure por tipo</h2>
+<div class="ch"><a href="/alugar/sala-comercial/araguari-mg">Salas comerciais</a><a href="/alugar/ponto-comercial/araguari-mg">Pontos comerciais</a><a href="/alugar/salao-comercial/araguari-mg">Salões comerciais</a><a href="/alugar/pavilhao-galpao/araguari-mg">Galpões</a><a href="/alugar/terreno/araguari-mg">Terrenos</a><a href="/casas-para-alugar-araguari">Casas para alugar</a><a href="/comprar/sala-comercial/araguari-mg">Comerciais à venda</a></div>
+<h2>Como alugar com a iMartins</h2>
+<div class="cols">
+<div class="box"><h3>1. Escolha e visite</h3><p>Escolha o imóvel e marque a visita no dia e horário que preferir.</p><p><a href="/agendarvisita">Agendar visita</a></p></div>
+<div class="box"><h3>2. Defina a garantia</h3><p>Fiador, seguro fiança ou caução. Compare o custo de cada uma antes de decidir.</p><p><a href="/garantias-aluguel">Comparar garantias de aluguel</a></p></div>
+<div class="box"><h3>3. Assine e receba as chaves</h3><p>Contrato com assinatura eletrônica e vistoria de entrada com fotos e vídeos.</p></div>
+</div>
+<h2>Perguntas frequentes</h2>
+<details><summary>O que preciso para alugar um imóvel comercial em Araguari?</summary><p>Os documentos da empresa ou do responsável, comprovante de renda ou faturamento e uma garantia locatícia. A análise do cadastro é feita pela iMartins antes da assinatura do contrato.</p></details><details><summary>Quais garantias são aceitas na locação comercial?</summary><p>Fiador, seguro fiança ou caução. A melhor opção depende do perfil do locatário e do valor do aluguel, e a iMartins orienta na escolha.</p></details><details><summary>Posso adaptar o imóvel para o meu negócio?</summary><p>Reformas e adaptações precisam da autorização do proprietário e ficam registradas no contrato. A iMartins faz essa negociação antes da assinatura.</p></details><details><summary>Tenho um imóvel comercial e quero alugar. A iMartins administra?</summary><p>Sim. A iMartins divulga o imóvel, analisa o cadastro do locatário, faz o contrato e a vistoria e cuida da cobrança e do repasse do aluguel.</p></details>
+<div class="fim"><h2>Tem um imóvel comercial para alugar?</h2><p>A iMartins anuncia o seu imóvel no site e nos principais portais, seleciona o locatário e administra a locação para você.</p><div class="cta"><a class="b" href="/alugue-seu-imovel">Quero alugar meu imóvel</a><a class="b o" href="https://wa.me/5534988975948?text=Ol%C3%A1%21%20Tenho%20um%20im%C3%B3vel%20comercial%20em%20Araguari%20e%20quero%20colocar%20para%20alugar.">Falar no WhatsApp</a></div></div>
+</div></div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "O que preciso para alugar um imóvel comercial em Araguari?", "acceptedAnswer": {"@type": "Answer", "text": "Os documentos da empresa ou do responsável, comprovante de renda ou faturamento e uma garantia locatícia. A análise do cadastro é feita pela iMartins antes da assinatura do contrato."}}, {"@type": "Question", "name": "Quais garantias são aceitas na locação comercial?", "acceptedAnswer": {"@type": "Answer", "text": "Fiador, seguro fiança ou caução. A melhor opção depende do perfil do locatário e do valor do aluguel, e a iMartins orienta na escolha."}}, {"@type": "Question", "name": "Posso adaptar o imóvel para o meu negócio?", "acceptedAnswer": {"@type": "Answer", "text": "Reformas e adaptações precisam da autorização do proprietário e ficam registradas no contrato. A iMartins faz essa negociação antes da assinatura."}}, {"@type": "Question", "name": "Tenho um imóvel comercial e quero alugar. A iMartins administra?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. A iMartins divulga o imóvel, analisa o cadastro do locatário, faz o contrato e a vistoria e cuida da cobrança e do repasse do aluguel."}}]}</script>
+<script>(function(){
+function PAGINA(L){
+ var tem={};[].forEach.call(R.querySelectorAll('.c[data-ref]'),function(c){tem[c.getAttribute('data-ref')]=1});
+ L.forEach(function(l){var m=l.match(/^\/imovel\/([^\/]*(?:para-alugar|para-locacao|aluguel)[^\/]*)\/(\d+)$/);if(!m||tem[m[2]])return;
+  if(/^(casa|apartamento|sobrado|kitnet)/.test(m[1]))return;var t=m[1].replace(/-em-araguari-mg$|-araguari-mg$|-araguari$/,'').replace(/-/g,' ');t=t.charAt(0).toUpperCase()+t.slice(1);
+  var a=document.createElement('a');a.className='c';a.href=l;a.innerHTML='<span class="t"><span class="n">'+t+'</span><span class="p" style="font-size:14px">Ver fotos e valor</span><span class="r">Ref. '+m[2]+'</span></span>';
+  document.getElementById('iml-g').appendChild(a);});
+}
+
+var R=document.getElementById('iml');
+var NM={"goias": "Goiás", "joquei-clube": "Jóquei Clube", "jardim-botanico": "Jardim Botânico", "independencia": "Independência", "rosario": "Rosário", "portal-de-fatima-ii": "Portal de Fátima II", "vila-olimpica": "Vila Olímpica", "sao-sebastiao": "São Sebastião", "brasilia": "Brasília", "bela-suica": "Bela Suíça", "paraiso": "Paraíso", "parque-ipe": "Parque Ipê", "monte-moria": "Monte Moriá", "sao-joao": "São João", "maria-eugenia": "Maria Eugênia", "fatima": "Fátima", "morada-de-fatima": "Morada de Fátima", "granville": "Granville", "gutierrez": "Gutierrez"};
+function nm(s){return NM[s]||s.split('-').map(function(w){return /^(de|do|da|dos|das)$/.test(w)?w:w.charAt(0).toUpperCase()+w.slice(1)}).join(' ')}
+fetch('/sitemap.xml').then(function(r){return r.text()}).then(function(t){
+ var L=[],m,re=/<loc>https?:\/\/[^\/]+(\/imovel\/[^<]+)<\/loc>/g;while((m=re.exec(t)))L.push(m[1]);
+ if(L.length<50)return;
+ var refs={};L.forEach(function(l){refs[l.split('/').pop()]=1});
+ [].forEach.call(R.querySelectorAll('.c[data-ref]'),function(c){if(!refs[c.getAttribute('data-ref')])c.parentNode.removeChild(c)});
+ PAGINA(L);
+}).catch(function(){});
+
+})();</script>

@@ -1,0 +1,80 @@
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+#iml{--or:#F17100;--tx:#F4F1EC;--sub:#A9A39B;--bd:rgba(255,255,255,.10);--card:rgba(255,255,255,.045);font-family:Poppins,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--tx);line-height:1.6;background:radial-gradient(1100px 520px at 85% -10%,rgba(241,113,0,.22),transparent 60%),linear-gradient(180deg,#151514,#0f0f0e);padding:56px 16px 64px;box-sizing:border-box;width:100%;overflow:hidden}
+#iml *{box-sizing:border-box}
+#iml .w{max-width:1080px;margin:0 auto}
+#iml .k{color:var(--or);font-weight:600;font-size:12px;letter-spacing:.22em;text-transform:uppercase;margin:0 0 10px}
+#iml h1{font-size:clamp(28px,4.6vw,44px);line-height:1.15;font-weight:700;margin:0 0 14px;color:#fff}
+#iml h1 em{font-style:normal;color:var(--or)}
+#iml h2{font-size:clamp(20px,2.6vw,26px);font-weight:600;margin:48px 0 6px;color:#fff}
+#iml h3{font-size:16px;font-weight:600;margin:0 0 6px;color:#fff}
+#iml p{margin:0 0 12px;color:var(--sub);font-size:15.5px}
+#iml .lead{font-size:17px;max-width:760px;color:#d8d3cb}
+#iml a{color:var(--or);text-decoration:none}
+#iml p a:hover,#iml li a:hover{text-decoration:underline}
+#iml .cta{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 4px}
+#iml .b{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:600;font-size:15px;background:var(--or);color:#fff;border:1px solid var(--or)}
+#iml .b.o{background:transparent;color:#fff;border-color:var(--bd)}
+#iml .g{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:18px}
+#iml .c{display:block;background:var(--card);border:1px solid var(--bd);border-radius:16px;overflow:hidden;color:var(--tx);transition:transform .2s,border-color .2s}
+#iml .c:hover{transform:translateY(-3px);border-color:var(--or)}
+#iml .c img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:#222}
+#iml .c .t{padding:12px 14px 14px}
+#iml .c .n{font-size:14.5px;font-weight:500;color:#fff;line-height:1.35;display:block}
+#iml .c .p{display:block;margin-top:6px;color:var(--or);font-weight:700;font-size:17px}
+#iml .c .r{font-size:12px;color:var(--sub)}
+#iml .ch{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+#iml .ch a,#iml .ch button{font:inherit;font-size:14px;padding:8px 14px;border-radius:999px;border:1px solid var(--bd);background:var(--card);color:var(--tx);cursor:pointer}
+#iml .ch a:hover,#iml .ch button:hover,#iml .ch button.on{border-color:var(--or);color:var(--or)}
+#iml .ch small{color:var(--sub);margin-left:4px}
+#iml .bl{margin-top:16px;padding:18px 20px;background:var(--card);border:1px solid var(--bd);border-radius:16px}
+#iml .bl ul{list-style:none;margin:8px 0 0;padding:0;columns:2;column-gap:28px}
+#iml .bl li{font-size:14.5px;padding:4px 0;break-inside:avoid}
+#iml .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:18px}
+#iml .box{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:20px}
+#iml .box p{font-size:14.5px;margin:0 0 8px}
+#iml details{border-bottom:1px solid var(--bd);padding:14px 0}
+#iml summary{cursor:pointer;font-weight:500;color:#fff;font-size:15.5px}
+#iml details p{margin:10px 0 0}
+#iml .fim{margin-top:48px;padding:28px;border-radius:20px;background:linear-gradient(135deg,rgba(241,113,0,.22),rgba(241,113,0,.06));border:1px solid rgba(241,113,0,.35)}
+#iml .fim h2{margin-top:0}
+@media(max-width:600px){#iml{padding:36px 14px 48px}#iml .bl ul{columns:1}#iml .g{grid-template-columns:repeat(2,1fr);gap:10px}#iml .c .n{font-size:13px}#iml .c .p{font-size:15px}}
+</style>
+<div id="iml"><div class="w">
+<p class="k">Avaliação imobiliária · Araguari/MG</p>
+<h1>Avaliação de imóveis em <em>Araguari</em> com PTAM</h1>
+<p class="lead">Saiba quanto vale o seu imóvel com um Parecer Técnico de Avaliação Mercadológica (PTAM), assinado por corretor avaliador inscrito no CNAI. Para vender, alugar, partilhar ou apresentar em juízo.</p>
+<div class="cta"><a class="b" href="https://wa.me/5534988975948?text=Ol%C3%A1%21%20Preciso%20de%20uma%20avalia%C3%A7%C3%A3o%20de%20im%C3%B3vel%20%28PTAM%29%20em%20Araguari.">Pedir orçamento pelo WhatsApp</a><a class="b o" href="/negocie">Quero vender meu imóvel</a></div>
+
+<h2>Quando você precisa de uma avaliação</h2>
+<div class="cols">
+<div class="box"><h3>Venda ou compra</h3><p>Para definir o preço de anúncio com base no mercado, ou conferir se o valor pedido está correto antes de comprar.</p></div>
+<div class="box"><h3>Locação</h3><p>Para definir o valor do aluguel ou fundamentar a revisão de um contrato em andamento.</p></div>
+<div class="box"><h3>Inventário, partilha e divórcio</h3><p>Para dividir o patrimônio com um valor de referência aceito por todos os envolvidos.</p></div>
+<div class="box"><h3>Ações judiciais</h3><p>Para instruir processos em que o valor do imóvel está em discussão.</p></div>
+</div>
+
+<h2>O que o parecer traz</h2>
+<div class="cols">
+<div class="box"><h3>Vistoria com fotos</h3><p>Descrição do imóvel, do estado de conservação e da localização.</p></div>
+<div class="box"><h3>Pesquisa de mercado</h3><p>Comparação com imóveis semelhantes ofertados e negociados na região.</p></div>
+<div class="box"><h3>Valor fundamentado</h3><p>O valor de mercado para venda ou locação, com a explicação de como se chegou a ele.</p></div>
+</div>
+
+<h2>Quem assina</h2>
+<div class="box"><p><strong style="color:#fff">Lemuel Alexandre Cândido Martins</strong> — corretor de imóveis, CRECI/MG 41.128, inscrito no Cadastro Nacional de Avaliadores Imobiliários sob o CNAI nº 31.846. O parecer segue a Resolução COFECI nº 1.066/2007.</p><p>iMartins Administração de Imóveis Ltda. · CRECI/MG PJ 8.334 · Rua Antônio Lemos da Silva, 35-A, Centro, Araguari/MG.</p></div>
+
+<h2>Como funciona</h2>
+<div class="cols">
+<div class="box"><h3>1. Orçamento</h3><p>Você informa o endereço, o tipo de imóvel e a finalidade da avaliação.</p></div>
+<div class="box"><h3>2. Vistoria</h3><p>O avaliador visita o imóvel e reúne a documentação.</p></div>
+<div class="box"><h3>3. Pesquisa e análise</h3><p>Levantamento de imóveis comparáveis e cálculo do valor.</p></div>
+<div class="box"><h3>4. Entrega</h3><p>Você recebe o PTAM assinado, em PDF.</p></div>
+</div>
+
+<h2>Perguntas frequentes</h2>
+<details><summary>O que é o PTAM?</summary><p>É o Parecer Técnico de Avaliação Mercadológica: um documento escrito que indica, de forma fundamentada, o valor de mercado de um imóvel para venda ou para locação. É previsto na Resolução COFECI nº 1.066/2007 e elaborado por corretor de imóveis inscrito no Cadastro Nacional de Avaliadores Imobiliários (CNAI).</p></details><details><summary>Em quais situações o PTAM é usado?</summary><p>Na definição do preço de venda ou de aluguel, em inventários e partilhas, em divórcios, em ações judiciais que discutem o valor do imóvel, em revisões de aluguel e em negociações entre sócios ou familiares.</p></details><details><summary>Quanto custa uma avaliação de imóvel?</summary><p>O valor depende do tipo de imóvel, do tamanho e da finalidade do parecer. Envie os dados do imóvel pelo WhatsApp e a iMartins passa o orçamento.</p></details><details><summary>Qual a diferença entre o PTAM e uma opinião de preço?</summary><p>A opinião de preço é uma estimativa informal. O PTAM é um documento assinado por avaliador registrado, com vistoria, fotos, pesquisa de imóveis comparáveis e a fundamentação do valor.</p></details><details><summary>Que tipos de imóvel a iMartins avalia?</summary><p>Casas, apartamentos, terrenos e imóveis comerciais em Araguari e região. Para outros tipos de imóvel, consulte pelo WhatsApp.</p></details>
+<div class="fim"><h2>Precisa saber quanto vale o seu imóvel?</h2><p>Envie o endereço e a finalidade da avaliação. A iMartins responde com o orçamento e o prazo.</p><div class="cta"><a class="b" href="https://wa.me/5534988975948?text=Ol%C3%A1%21%20Preciso%20de%20uma%20avalia%C3%A7%C3%A3o%20de%20im%C3%B3vel%20%28PTAM%29%20em%20Araguari.">Pedir orçamento pelo WhatsApp</a><a class="b o" href="/alugue-seu-imovel">Quero alugar meu imóvel</a></div></div>
+</div></div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "O que é o PTAM?", "acceptedAnswer": {"@type": "Answer", "text": "É o Parecer Técnico de Avaliação Mercadológica: um documento escrito que indica, de forma fundamentada, o valor de mercado de um imóvel para venda ou para locação. É previsto na Resolução COFECI nº 1.066/2007 e elaborado por corretor de imóveis inscrito no Cadastro Nacional de Avaliadores Imobiliários (CNAI)."}}, {"@type": "Question", "name": "Em quais situações o PTAM é usado?", "acceptedAnswer": {"@type": "Answer", "text": "Na definição do preço de venda ou de aluguel, em inventários e partilhas, em divórcios, em ações judiciais que discutem o valor do imóvel, em revisões de aluguel e em negociações entre sócios ou familiares."}}, {"@type": "Question", "name": "Quanto custa uma avaliação de imóvel?", "acceptedAnswer": {"@type": "Answer", "text": "O valor depende do tipo de imóvel, do tamanho e da finalidade do parecer. Envie os dados do imóvel pelo WhatsApp e a iMartins passa o orçamento."}}, {"@type": "Question", "name": "Qual a diferença entre o PTAM e uma opinião de preço?", "acceptedAnswer": {"@type": "Answer", "text": "A opinião de preço é uma estimativa informal. O PTAM é um documento assinado por avaliador registrado, com vistoria, fotos, pesquisa de imóveis comparáveis e a fundamentação do valor."}}, {"@type": "Question", "name": "Que tipos de imóvel a iMartins avalia?", "acceptedAnswer": {"@type": "Answer", "text": "Casas, apartamentos, terrenos e imóveis comerciais em Araguari e região. Para outros tipos de imóvel, consulte pelo WhatsApp."}}]}</script>
