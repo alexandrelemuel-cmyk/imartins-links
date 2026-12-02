@@ -1,0 +1,92 @@
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+#iml{--or:#F17100;--tx:#F4F1EC;--sub:#A9A39B;--bd:rgba(255,255,255,.10);--card:rgba(255,255,255,.045);font-family:Poppins,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--tx);line-height:1.6;background:radial-gradient(1100px 520px at 85% -10%,rgba(241,113,0,.22),transparent 60%),linear-gradient(180deg,#151514,#0f0f0e);padding:56px 16px 64px;box-sizing:border-box;width:100%;overflow:hidden}
+#iml *{box-sizing:border-box}
+#iml .w{max-width:1080px;margin:0 auto}
+#iml .k{color:var(--or);font-weight:600;font-size:12px;letter-spacing:.22em;text-transform:uppercase;margin:0 0 10px}
+#iml h1{font-size:clamp(28px,4.6vw,44px);line-height:1.15;font-weight:700;margin:0 0 14px;color:#fff}
+#iml h1 em{font-style:normal;color:var(--or)}
+#iml h2{font-size:clamp(20px,2.6vw,26px);font-weight:600;margin:48px 0 6px;color:#fff}
+#iml h3{font-size:16px;font-weight:600;margin:0 0 6px;color:#fff}
+#iml p{margin:0 0 12px;color:var(--sub);font-size:15.5px}
+#iml .lead{font-size:17px;max-width:760px;color:#d8d3cb}
+#iml a{color:var(--or);text-decoration:none}
+#iml p a:hover,#iml li a:hover{text-decoration:underline}
+#iml .cta{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 4px}
+#iml .b{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:600;font-size:15px;background:var(--or);color:#fff;border:1px solid var(--or)}
+#iml .b.o{background:transparent;color:#fff;border-color:var(--bd)}
+#iml .g{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:18px}
+#iml .c{display:block;background:var(--card);border:1px solid var(--bd);border-radius:16px;overflow:hidden;color:var(--tx);transition:transform .2s,border-color .2s}
+#iml .c:hover{transform:translateY(-3px);border-color:var(--or)}
+#iml .c img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#222}
+#iml .c .t{padding:12px 14px 14px}
+#iml .c .n{font-size:14.5px;font-weight:500;color:#fff;line-height:1.35;display:block}
+#iml .c .p{display:block;margin-top:6px;color:var(--or);font-weight:700;font-size:17px}
+#iml .c .r{font-size:12px;color:var(--sub)}
+#iml .ch{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+#iml .ch a,#iml .ch button{font:inherit;font-size:14px;padding:8px 14px;border-radius:999px;border:1px solid var(--bd);background:var(--card);color:var(--tx);cursor:pointer}
+#iml .ch a:hover,#iml .ch button:hover,#iml .ch button.on{border-color:var(--or);color:var(--or)}
+#iml .ch small{color:var(--sub);margin-left:4px}
+#iml .bl{margin-top:16px;padding:18px 20px;background:var(--card);border:1px solid var(--bd);border-radius:16px}
+#iml .bl ul{list-style:none;margin:8px 0 0;padding:0;columns:2;column-gap:28px}
+#iml .bl li{font-size:14.5px;padding:4px 0;break-inside:avoid}
+#iml .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:18px}
+#iml .box{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:20px}
+#iml .box p{font-size:14.5px;margin:0 0 8px}
+#iml details{border-bottom:1px solid var(--bd);padding:14px 0}
+#iml summary{cursor:pointer;font-weight:500;color:#fff;font-size:15.5px}
+#iml details p{margin:10px 0 0}
+#iml .fim{margin-top:48px;padding:28px;border-radius:20px;background:linear-gradient(135deg,rgba(241,113,0,.22),rgba(241,113,0,.06));border:1px solid rgba(241,113,0,.35)}
+#iml .fim h2{margin-top:0}
+@media(max-width:600px){#iml{padding:36px 14px 48px}#iml .bl ul{columns:1}#iml .g{grid-template-columns:repeat(2,1fr);gap:10px}#iml .c .n{font-size:13px}#iml .c .p{font-size:15px}}
+</style>
+<div id="iml"><div class="w">
+<p class="k">Locação · Araguari/MG</p>
+<h1>Casas e imóveis para alugar em <em>Araguari</em></h1>
+<p class="lead">Casas, salas, pontos comerciais e galpões para alugar em Araguari/MG, com contrato, vistoria e administração da iMartins. Veja os imóveis disponíveis hoje e agende sua visita.</p>
+<div class="cta"><a class="b" href="/agendarvisita">Agendar visita</a><a class="b o" href="https://wa.me/5534988975948?text=Ol%C3%A1!%20Procuro%20um%20im%C3%B3vel%20para%20alugar%20em%20Araguari.">Falar no WhatsApp</a></div>
+
+<h2>Casas para alugar</h2>
+<div class="g" id="iml-res"><a class="c" data-ref="17369" href="/imovel/casa-3-quartos-com-suite-para-alugar-no-goias-araguari-mg/17369"><img loading="lazy" width="600" height="450" src="https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/32a4d9df-d192-49da-9b3f-3a9f625a8218/images/600x450/outside/3834685b-2840-4c3a-89a2-99c217f881dd1795523472NZsy.webp" alt="Casa 3 quartos com suíte para alugar no Goiás em Araguari/MG"><span class="t"><span class="n">Casa 3 quartos com suíte para alugar no Goiás</span><span class="p">R$ 1.600<small style='font-size:12px;font-weight:500'>/mês</small></span><span class="r">Ref. 17369</span></span></a><a class="c" data-ref="17374" href="/imovel/casa-3-quartos-para-alugar-no-portal-de-fatima-ii-araguari/17374"><img loading="lazy" width="600" height="450" src="https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/7b411491-6810-4270-9202-6043e86c2c16/images/600x450/outside/a14d3abd-43c5-4bb9-846c-0139625224871795796665Gm6n.webp" alt="Casa 3 quartos para alugar no Portal de Fátima II em Araguari/MG"><span class="t"><span class="n">Casa 3 quartos para alugar no Portal de Fátima II</span><span class="p">R$ 2.800<small style='font-size:12px;font-weight:500'>/mês</small></span><span class="r">Ref. 17374</span></span></a><a class="c" data-ref="16953" href="/imovel/casa-para-alugar-no-bairro-centro-em-araguari-mg/16953"><img loading="lazy" width="600" height="450" src="https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/21d69963-fbd1-496f-9862-a50a85eb14c9/images/600x450/outside/9923c1ce-b0e4-431d-9a58-86942b6390bd17560656978JI7.webp" alt="Casa para alugar no Centro em Araguari/MG"><span class="t"><span class="n">Casa para alugar no Centro</span><span class="p">R$ 3.500<small style='font-size:12px;font-weight:500'>/mês</small></span><span class="r">Ref. 16953</span></span></a></div>
+
+<h2>Imóveis comerciais para alugar</h2>
+<div class="g" id="iml-com"><a class="c" data-ref="17129" href="/imovel/comodo-comercial-para-locacao-parque-dos-verdes-araguari-mg/17129"><img loading="lazy" width="600" height="450" src="https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/b10bb7ec-9edd-44b8-a1e9-df1e67cb2586/images/600x450/outside/ec9df8f0-41a4-4cbc-9db8-c1815f0c7b0a17738356002CPG.webp" alt="Cômodo comercial para locação no Parque dos Verdes em Araguari/MG"><span class="t"><span class="n">Cômodo comercial para locação no Parque dos Verdes</span><span class="p">R$ 870<small style='font-size:12px;font-weight:500'>/mês</small></span><span class="r">Ref. 17129</span></span></a><a class="c" data-ref="16925" href="/imovel/sala-comercial-para-alugar-no-bairro-jardim-interlagos-em-araguari-mg/16925"><img loading="lazy" width="600" height="450" src="https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/8fd25277-1f55-4903-9203-e4528baacca2/images/600x450/outside/2314de00-ed71-4300-a07f-07f920ff3a531790279972ZBNT.webp" alt="Sala comercial para alugar no Jardim Interlagos em Araguari/MG"><span class="t"><span class="n">Sala comercial para alugar no Jardim Interlagos</span><span class="p">R$ 1.100<small style='font-size:12px;font-weight:500'>/mês</small></span><span class="r">Ref. 16925</span></span></a><a class="c" data-ref="16362" href="/imovel/pavilhao-galpao-para-alugar-no-bairro-amorim-em-araguari-mg/16362"><img loading="lazy" width="600" height="450" src="https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/15f5f828-22bc-463e-b843-b8f988031001/images/600x450/outside/692766ee-472f-429f-bdda-8ad10897bf481717493051772z.webp" alt="Galpão para alugar no Amorim em Araguari/MG"><span class="t"><span class="n">Galpão para alugar no Amorim</span><span class="p">R$ 2.500<small style='font-size:12px;font-weight:500'>/mês</small></span><span class="r">Ref. 16362</span></span></a><a class="c" data-ref="15972" href="/imovel/ponto-comercial-para-alugar-no-bairro-jardim-regina-em-araguari-mg/15972"><img loading="lazy" width="600" height="450" src="https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/0d4c1348-f5f9-4f45-a451-c271b4d8f7cb/images/600x450/outside/37a736bc-7c2b-4a76-adba-a4cf488220951714434659C1uP.webp" alt="Ponto comercial para alugar no Jardim Regina em Araguari/MG"><span class="t"><span class="n">Ponto comercial para alugar no Jardim Regina</span><span class="p">R$ 3.500<small style='font-size:12px;font-weight:500'>/mês</small></span><span class="r">Ref. 15972</span></span></a><a class="c" data-ref="16426" href="/imovel/pavilhao-galpao-para-alugar-no-bairro-centro-em-araguari-mg/16426"><img loading="lazy" width="600" height="450" src="https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/b5c3b8b9-a651-460b-97be-aeff4a3bfb9b/images/600x450/outside/620fc5c0-e37f-448f-ad1c-251201f987b51718754375BI3L.webp" alt="Galpão para alugar no Centro em Araguari/MG"><span class="t"><span class="n">Galpão para alugar no Centro</span><span class="p">R$ 5.000<small style='font-size:12px;font-weight:500'>/mês</small></span><span class="r">Ref. 16426</span></span></a><a class="c" data-ref="16574" href="/imovel/ponto-comercial-para-alugar-no-bairro-jardim-regina-em-araguari-mg/16574"><img loading="lazy" width="600" height="450" src="https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/58afa6b0-6f06-47eb-a347-1a2960d0c66c/images/600x450/outside/ea117bec-8535-4ceb-8b92-0c1079d6a36f1730462475FcIK.webp" alt="Ponto comercial para alugar no Jardim Regina em Araguari/MG"><span class="t"><span class="n">Ponto comercial para alugar no Jardim Regina</span><span class="p">R$ 7.000<small style='font-size:12px;font-weight:500'>/mês</small></span><span class="r">Ref. 16574</span></span></a><a class="c" data-ref="17364" href="/imovel/sala-comercial-para-restaurante-no-centro-araguari-mg/17364"><img loading="lazy" width="600" height="450" src="https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/59816d2a-1d1a-4679-ae63-cbc48dbe2dfe/images/600x450/outside/dbce52f9-f593-4578-8b8d-4277fa6cb2ea1795119636Xw9u.webp" alt="Sala comercial para restaurante no Centro em Araguari/MG"><span class="t"><span class="n">Sala comercial para restaurante no Centro</span><span class="p">R$ 9.000<small style='font-size:12px;font-weight:500'>/mês</small></span><span class="r">Ref. 17364</span></span></a><a class="c" data-ref="16405" href="/imovel/terreno-para-alugar-no-bairro-centro-em-araguari-mg/16405"><img loading="lazy" width="600" height="450" src="https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/f2f035fa-d4c8-4d9e-8752-d223be44b014/images/600x450/outside/12c0bd04-f839-4eaa-bc59-9e8e60aa866d1718312103TX0s.webp" alt="Terreno para alugar no Centro em Araguari/MG"><span class="t"><span class="n">Terreno para alugar no Centro</span><span class="p">R$ 11.000<small style='font-size:12px;font-weight:500'>/mês</small></span><span class="r">Ref. 16405</span></span></a></div>
+
+<h2>Procure por tipo</h2>
+<div class="ch"><a href="/alugar/casa/araguari-mg">Casas para alugar</a><a href="/alugar/sala-comercial/araguari-mg">Salas comerciais</a><a href="/alugar/ponto-comercial/araguari-mg">Pontos comerciais</a><a href="/alugar/pavilhao-galpao/araguari-mg">Galpões</a><a href="/alugar/terreno/araguari-mg">Terrenos</a><a href="/alugar/imoveis/araguari-mg">Todos os imóveis para alugar</a><a href="/casas-a-venda-araguari">Casas à venda</a></div>
+
+<h2>Como alugar com a iMartins</h2>
+<div class="cols">
+<div class="box"><h3>1. Escolha e visite</h3><p>Escolha o imóvel e marque a visita no dia e horário que preferir.</p><p><a href="/agendarvisita">Agendar visita</a></p></div>
+<div class="box"><h3>2. Defina a garantia</h3><p>Fiador, seguro fiança ou caução. Compare o custo de cada uma antes de decidir.</p><p><a href="/garantias-aluguel">Comparar garantias de aluguel</a></p></div>
+<div class="box"><h3>3. Assine e receba as chaves</h3><p>Contrato com assinatura eletrônica e vistoria de entrada com fotos e vídeos.</p></div>
+</div>
+
+<h2>Perguntas frequentes</h2>
+<details><summary>O que preciso para alugar um imóvel em Araguari?</summary><p>Documento de identidade, CPF, comprovante de renda e de endereço, além de uma garantia locatícia. A análise do cadastro é feita pela iMartins antes da assinatura do contrato.</p></details><details><summary>Quais garantias a iMartins aceita?</summary><p>Fiador, seguro fiança ou caução. Cada uma tem um custo diferente na entrada e ao longo do contrato, e você pode comparar as três no comparador de garantias do site.</p></details><details><summary>Preciso de fiador para alugar?</summary><p>Não. Quem não tem fiador pode alugar com seguro fiança ou com caução.</p></details><details><summary>Como agendo uma visita?</summary><p>Pelo formulário de agendamento do site ou pelo WhatsApp (34) 98897-5948. A visita é acompanhada por um corretor da iMartins.</p></details><details><summary>Tenho um imóvel e quero alugar. A iMartins administra?</summary><p>Sim. A iMartins divulga o imóvel, analisa o cadastro do inquilino, faz o contrato e a vistoria e cuida da cobrança e do repasse do aluguel.</p></details>
+
+<div class="fim"><h2>Tem um imóvel para alugar em Araguari?</h2><p>A iMartins anuncia o seu imóvel no site e nos principais portais, seleciona o inquilino e administra a locação para você.</p><div class="cta"><a class="b" href="/alugue-seu-imovel">Quero alugar meu imóvel</a><a class="b o" href="https://wa.me/5534988975948?text=Ol%C3%A1!%20Tenho%20um%20im%C3%B3vel%20em%20Araguari%20e%20quero%20colocar%20para%20alugar.">Falar no WhatsApp</a></div></div>
+</div></div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "O que preciso para alugar um imóvel em Araguari?", "acceptedAnswer": {"@type": "Answer", "text": "Documento de identidade, CPF, comprovante de renda e de endereço, além de uma garantia locatícia. A análise do cadastro é feita pela iMartins antes da assinatura do contrato."}}, {"@type": "Question", "name": "Quais garantias a iMartins aceita?", "acceptedAnswer": {"@type": "Answer", "text": "Fiador, seguro fiança ou caução. Cada uma tem um custo diferente na entrada e ao longo do contrato, e você pode comparar as três no comparador de garantias do site."}}, {"@type": "Question", "name": "Preciso de fiador para alugar?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Quem não tem fiador pode alugar com seguro fiança ou com caução."}}, {"@type": "Question", "name": "Como agendo uma visita?", "acceptedAnswer": {"@type": "Answer", "text": "Pelo formulário de agendamento do site ou pelo WhatsApp (34) 98897-5948. A visita é acompanhada por um corretor da iMartins."}}, {"@type": "Question", "name": "Tenho um imóvel e quero alugar. A iMartins administra?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. A iMartins divulga o imóvel, analisa o cadastro do inquilino, faz o contrato e a vistoria e cuida da cobrança e do repasse do aluguel."}}]}</script>
+<script>(function(){
+function PAGINA(L){
+ var tem={};[].forEach.call(R.querySelectorAll('.c[data-ref]'),function(c){tem[c.getAttribute('data-ref')]=1});
+ L.forEach(function(l){var m=l.match(/^\/imovel\/([^\/]*(?:para-alugar|para-locacao|aluguel)[^\/]*)\/(\d+)$/);if(!m||tem[m[2]])return;
+  var res=/^(casa|apartamento|sobrado|kitnet)/.test(m[1]);var t=m[1].replace(/-em-araguari-mg$|-araguari-mg$|-araguari$/,'').replace(/-/g,' ');t=t.charAt(0).toUpperCase()+t.slice(1);
+  var a=document.createElement('a');a.className='c';a.href=l;a.innerHTML='<span class="t"><span class="n">'+t+'</span><span class="p" style="font-size:14px">Ver fotos e valor</span><span class="r">Ref. '+m[2]+'</span></span>';
+  document.getElementById(res?'iml-res':'iml-com').appendChild(a);});
+}
+
+var R=document.getElementById('iml');
+var NM={"goias": "Goiás", "joquei-clube": "Jóquei Clube", "jardim-botanico": "Jardim Botânico", "independencia": "Independência", "rosario": "Rosário", "portal-de-fatima-ii": "Portal de Fátima II", "vila-olimpica": "Vila Olímpica", "sao-sebastiao": "São Sebastião", "brasilia": "Brasília", "bela-suica": "Bela Suíça", "paraiso": "Paraíso", "parque-ipe": "Parque Ipê", "monte-moria": "Monte Moriá", "sao-joao": "São João", "maria-eugenia": "Maria Eugênia", "fatima": "Fátima", "morada-de-fatima": "Morada de Fátima", "granville": "Granville", "gutierrez": "Gutierrez"};
+function nm(s){return NM[s]||s.split('-').map(function(w){return /^(de|do|da|dos|das)$/.test(w)?w:w.charAt(0).toUpperCase()+w.slice(1)}).join(' ')}
+fetch('/sitemap.xml').then(function(r){return r.text()}).then(function(t){
+ var L=[],m,re=/<loc>https?:\/\/[^\/]+(\/imovel\/[^<]+)<\/loc>/g;while((m=re.exec(t)))L.push(m[1]);
+ if(L.length<50)return;
+ var refs={};L.forEach(function(l){refs[l.split('/').pop()]=1});
+ [].forEach.call(R.querySelectorAll('.c[data-ref]'),function(c){if(!refs[c.getAttribute('data-ref')])c.parentNode.removeChild(c)});
+ PAGINA(L);
+}).catch(function(){});
+
+})();</script>

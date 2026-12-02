@@ -1,0 +1,102 @@
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+#iml{--or:#F17100;--tx:#F4F1EC;--sub:#A9A39B;--bd:rgba(255,255,255,.10);--card:rgba(255,255,255,.045);font-family:Poppins,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--tx);line-height:1.6;background:radial-gradient(1100px 520px at 85% -10%,rgba(241,113,0,.22),transparent 60%),linear-gradient(180deg,#151514,#0f0f0e);padding:56px 16px 64px;box-sizing:border-box;width:100%;overflow:hidden}
+#iml *{box-sizing:border-box}
+#iml .w{max-width:1080px;margin:0 auto}
+#iml .k{color:var(--or);font-weight:600;font-size:12px;letter-spacing:.22em;text-transform:uppercase;margin:0 0 10px}
+#iml h1{font-size:clamp(28px,4.6vw,44px);line-height:1.15;font-weight:700;margin:0 0 14px;color:#fff}
+#iml h1 em{font-style:normal;color:var(--or)}
+#iml h2{font-size:clamp(20px,2.6vw,26px);font-weight:600;margin:48px 0 6px;color:#fff}
+#iml h3{font-size:16px;font-weight:600;margin:0 0 6px;color:#fff}
+#iml p{margin:0 0 12px;color:var(--sub);font-size:15.5px}
+#iml .lead{font-size:17px;max-width:760px;color:#d8d3cb}
+#iml a{color:var(--or);text-decoration:none}
+#iml p a:hover,#iml li a:hover{text-decoration:underline}
+#iml .cta{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 4px}
+#iml .b{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:600;font-size:15px;background:var(--or);color:#fff;border:1px solid var(--or)}
+#iml .b.o{background:transparent;color:#fff;border-color:var(--bd)}
+#iml .g{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:18px}
+#iml .c{display:block;background:var(--card);border:1px solid var(--bd);border-radius:16px;overflow:hidden;color:var(--tx);transition:transform .2s,border-color .2s}
+#iml .c:hover{transform:translateY(-3px);border-color:var(--or)}
+#iml .c img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#222}
+#iml .c .t{padding:12px 14px 14px}
+#iml .c .n{font-size:14.5px;font-weight:500;color:#fff;line-height:1.35;display:block}
+#iml .c .p{display:block;margin-top:6px;color:var(--or);font-weight:700;font-size:17px}
+#iml .c .r{font-size:12px;color:var(--sub)}
+#iml .ch{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+#iml .ch a,#iml .ch button{font:inherit;font-size:14px;padding:8px 14px;border-radius:999px;border:1px solid var(--bd);background:var(--card);color:var(--tx);cursor:pointer}
+#iml .ch a:hover,#iml .ch button:hover,#iml .ch button.on{border-color:var(--or);color:var(--or)}
+#iml .ch small{color:var(--sub);margin-left:4px}
+#iml .bl{margin-top:16px;padding:18px 20px;background:var(--card);border:1px solid var(--bd);border-radius:16px}
+#iml .bl ul{list-style:none;margin:8px 0 0;padding:0;columns:2;column-gap:28px}
+#iml .bl li{font-size:14.5px;padding:4px 0;break-inside:avoid}
+#iml .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:18px}
+#iml .box{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:20px}
+#iml .box p{font-size:14.5px;margin:0 0 8px}
+#iml details{border-bottom:1px solid var(--bd);padding:14px 0}
+#iml summary{cursor:pointer;font-weight:500;color:#fff;font-size:15.5px}
+#iml details p{margin:10px 0 0}
+#iml .fim{margin-top:48px;padding:28px;border-radius:20px;background:linear-gradient(135deg,rgba(241,113,0,.22),rgba(241,113,0,.06));border:1px solid rgba(241,113,0,.35)}
+#iml .fim h2{margin-top:0}
+@media(max-width:600px){#iml{padding:36px 14px 48px}#iml .bl ul{columns:1}#iml .g{grid-template-columns:repeat(2,1fr);gap:10px}#iml .c .n{font-size:13px}#iml .c .p{font-size:15px}}
+</style>
+<div id="iml"><div class="w">
+<p class="k">Venda · Araguari/MG</p>
+<h1>Casas à venda em <em>Araguari</em></h1>
+<p class="lead">A iMartins tem <strong id="iml-n">mais de 340</strong> casas à venda em Araguari/MG, do primeiro imóvel financiado pela Caixa às casas de alto padrão. Escolha pelo bairro, veja as fotos e agende a visita pelo WhatsApp.</p>
+<div class="cta"><a class="b" href="/comprar/casa/araguari-mg">Ver todas as casas com fotos</a><a class="b o" href="https://wa.me/5534988975948?text=Ol%C3%A1!%20Procuro%20uma%20casa%20%C3%A0%20venda%20em%20Araguari.">Falar no WhatsApp</a></div>
+
+<h2>Últimas casas cadastradas</h2>
+<p>As casas que entraram mais recentemente na nossa carteira.</p>
+<div class="g"><a class="c" data-ref="17354" href="/imovel/casa-a-venda-no-bairro-bela-vista-em-araguari-mg/17354"><img loading="lazy" width="600" height="450" src="https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/38df9fc8-9977-42bd-afae-6c2adbba76fe/images/600x450/outside/a89a423d-4c24-47f1-b1f6-a6f0fd47a9411794400112XZba.webp" alt="Casa à venda no Bela Vista em Araguari/MG"><span class="t"><span class="n">Casa à venda no Bela Vista</span><span class="p">R$ 850.000</span><span class="r">Ref. 17354</span></span></a><a class="c" data-ref="17353" href="/imovel/casa-a-venda-no-bairro-santiago-em-araguari-mg/17353"><img loading="lazy" width="600" height="450" src="https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/a05860ca-acd4-4e21-88ef-187a73675d52/images/600x450/outside/35b4d476-761f-40d4-b9ae-7729547674a31793818931v52V.webp" alt="Casa à venda no Santiago em Araguari/MG"><span class="t"><span class="n">Casa à venda no Santiago</span><span class="p">R$ 550.000</span><span class="r">Ref. 17353</span></span></a><a class="c" data-ref="17351" href="/imovel/casa-a-venda-no-bairro-granville-em-araguari-mg/17351"><img loading="lazy" width="600" height="450" src="https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/22d6dfc3-6641-43de-8b28-d957f74e6b04/images/600x450/outside/c2b0f839-ba33-4189-af9d-54491819464f1793222594cC6H.webp" alt="Casa à venda no Granville em Araguari/MG"><span class="t"><span class="n">Casa à venda no Granville</span><span class="p">R$ 1.300.000</span><span class="r">Ref. 17351</span></span></a><a class="c" data-ref="17350" href="/imovel/casa-a-venda-no-bairro-sibipiruna-em-araguari-mg/17350"><img loading="lazy" width="600" height="450" src="https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/4d021cfa-3b95-4e4e-b79f-6f1cfad139e4/images/600x450/outside/d0c981e1-8b2b-44d9-a037-e956ef2f2fcd1793123509nzQy.webp" alt="Casa à venda no Sibipiruna em Araguari/MG"><span class="t"><span class="n">Casa à venda no Sibipiruna</span><span class="p">R$ 600.000</span><span class="r">Ref. 17350</span></span></a><a class="c" data-ref="17346" href="/imovel/casa-a-venda-no-bairro-vieno-em-araguari-mg/17346"><img loading="lazy" width="600" height="450" src="https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/e15aa2ca-c250-404f-9272-9919e71fdfed/images/600x450/outside/8e6ad391-ee53-450e-8ddd-1421f73785f71795366576x8Cs.webp" alt="Casa à venda no Vieno em Araguari/MG"><span class="t"><span class="n">Casa à venda no Vieno</span><span class="p">R$ 280.000</span><span class="r">Ref. 17346</span></span></a><a class="c" data-ref="17344" href="/imovel/casa-a-venda-no-bairro-parque-ipe-em-araguari-mg/17344"><img loading="lazy" width="600" height="450" src="https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/28bec856-cc9c-41db-b736-f43a3ec4e440/images/600x450/outside/a3d544fc-73dd-47f1-979a-30edc6433be317926061920N92.webp" alt="Casa à venda no Parque Ipê em Araguari/MG"><span class="t"><span class="n">Casa à venda no Parque Ipê</span><span class="p">R$ 160.000</span><span class="r">Ref. 17344</span></span></a><a class="c" data-ref="17340" href="/imovel/casa-a-venda-no-bairro-independencia-em-araguari-mg/17340"><img loading="lazy" width="600" height="450" src="https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/3a1fe51e-8910-4f96-be7b-96499f3987a8/images/600x450/outside/b32f3b44-b09e-4111-b74c-58dba9d56d241792009141Pmts.webp" alt="Casa à venda no Independência em Araguari/MG"><span class="t"><span class="n">Casa à venda no Independência</span><span class="p">R$ 220.000</span><span class="r">Ref. 17340</span></span></a><a class="c" data-ref="17339" href="/imovel/casa-a-venda-no-bairro-vila-olimpica-em-araguari-mg/17339"><img loading="lazy" width="600" height="450" src="https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/ac922a8f-b8ab-409a-9e37-28d5a9264a25/images/600x450/outside/58364742-da07-4e8b-a270-94c02429f3651791924001WKN1.webp" alt="Casa à venda na Vila Olímpica em Araguari/MG"><span class="t"><span class="n">Casa à venda na Vila Olímpica</span><span class="p">R$ 100.000</span><span class="r">Ref. 17339</span></span></a><a class="c" data-ref="17335" href="/imovel/casa-a-venda-no-bairro-bela-vista-em-araguari-mg/17335"><img loading="lazy" width="600" height="450" src="https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/cc22a6b8-29a0-48da-b5da-70f3e535a0c4/images/600x450/outside/db4fb147-5971-45d4-9214-ffbacd0646071791914518Sy07.webp" alt="Casa à venda no Bela Vista em Araguari/MG"><span class="t"><span class="n">Casa à venda no Bela Vista</span><span class="p">R$ 420.000</span><span class="r">Ref. 17335</span></span></a></div>
+
+<h2>Casas à venda por bairro</h2>
+<p>Toque em um bairro para ver as casas disponíveis nele.</p>
+<div class="ch" id="iml-ch"><button type="button" data-b="centro">Centro<small>34</small></button><button type="button" data-b="jardim-interlagos">Jardim Interlagos<small>32</small></button><button type="button" data-b="santiago">Santiago<small>22</small></button><button type="button" data-b="miranda">Miranda<small>19</small></button><button type="button" data-b="industrial">Industrial<small>17</small></button><button type="button" data-b="sibipiruna">Sibipiruna<small>17</small></button><button type="button" data-b="bosque">Bosque<small>15</small></button><button type="button" data-b="goias">Goiás<small>10</small></button><button type="button" data-b="jardim-milenium">Jardim Milenium<small>10</small></button><button type="button" data-b="joquei-clube">Jóquei Clube<small>9</small></button><button type="button" data-b="jardim-botanico">Jardim Botânico<small>9</small></button><button type="button" data-b="santa-terezinha">Santa Terezinha<small>8</small></button><button type="button" data-b="independencia">Independência<small>7</small></button><button type="button" data-b="bela-vista">Bela Vista<small>7</small></button><button type="button" data-b="rosario">Rosário<small>7</small></button><button type="button" data-b="portal-do-cerrado">Portal do Cerrado<small>6</small></button><button type="button" data-b="portal-de-fatima-ii">Portal de Fátima II<small>5</small></button><button type="button" data-b="granville">Granville<small>5</small></button><button type="button" data-b="vila-olimpica">Vila Olímpica<small>4</small></button><button type="button" data-b="amorim">Amorim<small>4</small></button></div>
+<div class="bl" id="iml-bl" hidden></div>
+
+<h2>Outros imóveis à venda em Araguari</h2>
+<div class="ch"><a href="/comprar/apartamento/araguari-mg">Apartamentos</a><a href="/comprar/terreno/araguari-mg">Terrenos</a><a href="/comprar/sobrado/araguari-mg">Sobrados</a><a href="/comprar/chacara/araguari-mg">Chácaras</a><a href="/comprar/sitio/araguari-mg">Sítios</a><a href="/comprar/fazenda/araguari-mg">Fazendas</a><a href="/comprar/sala-comercial/araguari-mg">Salas comerciais</a><a href="/casas-para-alugar-araguari">Casas para alugar</a></div>
+
+<h2>Como comprar sua casa em Araguari</h2>
+<div class="cols">
+<div class="box"><h3>1. Descubra quanto pode financiar</h3><p>Antes de visitar, veja o valor de imóvel que cabe na sua renda.</p><p><a href="/quanto-posso-financiar">Calcular quanto posso financiar</a></p></div>
+<div class="box"><h3>2. Conheça os custos além do preço</h3><p>ITBI, escritura e registro entram na conta. Calcule antes de fechar.</p><p><a href="/custos-compra-imovel">Simular custos da compra</a></p></div>
+<div class="box"><h3>3. Simule o financiamento</h3><p>Receba uma estimativa das parcelas pela Caixa em poucos minutos.</p><p><a href="/creditoimartins">Simular financiamento</a></p></div>
+<div class="box"><h3>4. Escolha o bairro certo</h3><p>Cada região de Araguari atende um perfil de família e de orçamento.</p><p><a href="/postagem/melhores-bairros-araguari">Melhores bairros de Araguari</a> · <a href="/postagem/minha-casa-minha-vida-araguari">Minha Casa Minha Vida</a></p></div>
+</div>
+
+<h2>Perguntas frequentes</h2>
+<details><summary>Quanto custa uma casa em Araguari?</summary><p>Há casas à venda em Araguari a partir de cerca de R$ 100 mil em bairros mais afastados, e opções de alto padrão acima de R$ 1 milhão em bairros como Granville e Jóquei Clube. O valor depende do bairro, do tamanho do terreno e do acabamento.</p></details><details><summary>Posso financiar a casa pela Caixa?</summary><p>Sim. A iMartins acompanha o financiamento do início ao fim, pelo Minha Casa Minha Vida ou pelo SBPE, com uso do FGTS quando o comprador tem direito. Você pode simular o valor das parcelas no site antes de visitar.</p></details><details><summary>Quais documentos preciso para comprar?</summary><p>Em geral, documento de identidade, CPF, comprovante de estado civil, comprovante de renda e de endereço. Para financiamento, o banco também pede a declaração do imposto de renda e o extrato do FGTS, se for usar.</p></details><details><summary>A iMartins avalia o meu imóvel para entrar na troca?</summary><p>Sim. A avaliação é feita por corretor avaliador com registro no CNAI, e o seu imóvel pode entrar como parte do pagamento quando o vendedor aceita permuta.</p></details>
+
+<div class="fim"><h2>Não achou a casa que procura?</h2><p>Diga o bairro, o número de quartos e a faixa de valor. A iMartins procura na carteira completa e avisa quando entrar um imóvel no seu perfil.</p><div class="cta"><a class="b" href="https://wa.me/5534988975948?text=Ol%C3%A1!%20Procuro%20uma%20casa%20em%20Araguari.%20Bairro%3A%20____%20Quartos%3A%20____%20Valor%20at%C3%A9%3A%20____">Enviar meu perfil pelo WhatsApp</a><a class="b o" href="/negocie">Quero vender minha casa</a></div></div>
+</div></div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quanto custa uma casa em Araguari?", "acceptedAnswer": {"@type": "Answer", "text": "Há casas à venda em Araguari a partir de cerca de R$ 100 mil em bairros mais afastados, e opções de alto padrão acima de R$ 1 milhão em bairros como Granville e Jóquei Clube. O valor depende do bairro, do tamanho do terreno e do acabamento."}}, {"@type": "Question", "name": "Posso financiar a casa pela Caixa?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. A iMartins acompanha o financiamento do início ao fim, pelo Minha Casa Minha Vida ou pelo SBPE, com uso do FGTS quando o comprador tem direito. Você pode simular o valor das parcelas no site antes de visitar."}}, {"@type": "Question", "name": "Quais documentos preciso para comprar?", "acceptedAnswer": {"@type": "Answer", "text": "Em geral, documento de identidade, CPF, comprovante de estado civil, comprovante de renda e de endereço. Para financiamento, o banco também pede a declaração do imposto de renda e o extrato do FGTS, se for usar."}}, {"@type": "Question", "name": "A iMartins avalia o meu imóvel para entrar na troca?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. A avaliação é feita por corretor avaliador com registro no CNAI, e o seu imóvel pode entrar como parte do pagamento quando o vendedor aceita permuta."}}]}</script>
+<script>(function(){
+function PAGINA(L){
+ var by={},tot=0;L.forEach(function(l){var m=l.match(/^\/imovel\/casa-a-venda-no-bairro-(.+?)-em-araguari-mg\/(\d+)$/);if(m){(by[m[1]]=by[m[1]]||[]).push([l,+m[2]]);tot++}});
+ var all=L.filter(function(l){return /^\/imovel\/(casa|sobrado)[^\/]*venda/.test(l)}).length;
+ if(all>50)document.getElementById('iml-n').textContent=all;
+ var ch=document.getElementById('iml-ch'),bl=document.getElementById('iml-bl');
+ var ks=Object.keys(by).sort(function(a,b){return by[b].length-by[a].length});
+ ch.innerHTML=ks.map(function(k){return '<button type="button" data-b="'+k+'">'+nm(k)+'<small>'+by[k].length+'</small></button>'}).join('');
+ ch.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var k=b.getAttribute('data-b');
+  [].forEach.call(ch.querySelectorAll('button'),function(x){x.classList.toggle('on',x===b)});
+  var it=by[k].sort(function(a,b){return b[1]-a[1]});
+  bl.hidden=false;bl.innerHTML='<h3>Casas à venda no bairro '+nm(k)+' ('+it.length+')</h3><ul>'+it.map(function(i){return '<li><a href="'+i[0]+'">Casa à venda no '+nm(k)+' · Ref. '+i[1]+'</a></li>'}).join('')+'</ul>';
+ });
+}
+
+var R=document.getElementById('iml');
+var NM={"goias": "Goiás", "joquei-clube": "Jóquei Clube", "jardim-botanico": "Jardim Botânico", "independencia": "Independência", "rosario": "Rosário", "portal-de-fatima-ii": "Portal de Fátima II", "vila-olimpica": "Vila Olímpica", "sao-sebastiao": "São Sebastião", "brasilia": "Brasília", "bela-suica": "Bela Suíça", "paraiso": "Paraíso", "parque-ipe": "Parque Ipê", "monte-moria": "Monte Moriá", "sao-joao": "São João", "maria-eugenia": "Maria Eugênia", "fatima": "Fátima", "morada-de-fatima": "Morada de Fátima", "granville": "Granville", "gutierrez": "Gutierrez"};
+function nm(s){return NM[s]||s.split('-').map(function(w){return /^(de|do|da|dos|das)$/.test(w)?w:w.charAt(0).toUpperCase()+w.slice(1)}).join(' ')}
+fetch('/sitemap.xml').then(function(r){return r.text()}).then(function(t){
+ var L=[],m,re=/<loc>https?:\/\/[^\/]+(\/imovel\/[^<]+)<\/loc>/g;while((m=re.exec(t)))L.push(m[1]);
+ if(L.length<50)return;
+ var refs={};L.forEach(function(l){refs[l.split('/').pop()]=1});
+ [].forEach.call(R.querySelectorAll('.c[data-ref]'),function(c){if(!refs[c.getAttribute('data-ref')])c.parentNode.removeChild(c)});
+ PAGINA(L);
+}).catch(function(){});
+
+})();</script>
