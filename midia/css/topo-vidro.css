@@ -68,3 +68,4 @@
 #imv-bolha video{width:100%!important;height:100%!important;object-fit:cover!important}
 #imv-fechar{left:62px!important;top:auto!important;bottom:calc(68px + env(safe-area-inset-bottom,0px))!important;width:22px!important;height:22px!important;font-size:11px!important}
 }
+.HeaderFs1 .RealEstateLogo,.HeaderFs1 .HeaderLogo img{max-height:98px!important;width:auto!important;height:auto!important;max-width:62vw!important}
