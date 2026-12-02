@@ -19,7 +19,7 @@
 #iml .g{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:18px}
 #iml .c{display:block;background:var(--card);border:1px solid var(--bd);border-radius:16px;overflow:hidden;color:var(--tx);transition:transform .2s,border-color .2s}
 #iml .c:hover{transform:translateY(-3px);border-color:var(--or)}
-#iml .c img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#222}
+#iml .c img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:#222}
 #iml .c .t{padding:12px 14px 14px}
 #iml .c .n{font-size:14.5px;font-weight:500;color:#fff;line-height:1.35;display:block}
 #iml .c .p{display:block;margin-top:6px;color:var(--or);font-weight:700;font-size:17px}
