@@ -33,6 +33,7 @@
       '#imv-modal.imv-on{display:flex}' +
       '#imv-modal video{max-width:100%;max-height:calc(100vh - 32px);width:auto;height:auto;aspect-ratio:9/16;border-radius:14px;background:#000}' +
       '#imv-modal .imv-x{position:absolute;top:14px;right:14px;width:42px;height:42px;border-radius:50%;border:0;background:#F17100;color:#fff;font:700 22px/42px Arial,sans-serif;cursor:pointer;padding:0}' +
+      '#imv-bolha.imv-topo,#imv-fechar.imv-topo{opacity:0!important;pointer-events:none!important}' +
       '@media (max-width:768px){#imv-bolha{width:88px;height:156px;border-radius:14px}}';
     var st = document.createElement('style'); st.id = 'imv-css'; st.textContent = css; document.head.appendChild(st);
 
@@ -89,10 +90,18 @@
     x.addEventListener('click', fecharModal);
     modal.addEventListener('click', function (e) { if (e.target === modal) fecharModal(); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && modal.classList.contains('imv-on')) fecharModal(); });
+    /* No celular a bolha so aparece depois da primeira rolagem: no topo ela cobria a busca. */
+    var noTopo = null;
+    function aoRolar() {
+      var t = celular() && (window.pageYOffset || document.documentElement.scrollTop || 0) < 8;
+      if (t === noTopo) return; noTopo = t;
+      bolha.classList.toggle('imv-topo', t); fechar.classList.toggle('imv-topo', t);
+    }
+    window.addEventListener('scroll', aoRolar, { passive: true });
     var tR;
     window.addEventListener('resize', function () {
       clearTimeout(tR);
-      tR = setTimeout(function () { ultimo = null; verificarPagina(); ajustarAltura(); posFechar(); }, 200);
+      tR = setTimeout(function () { ultimo = null; verificarPagina(); ajustarAltura(); posFechar(); aoRolar(); }, 200);
     });
 
     var ultimo = null;
@@ -114,6 +123,7 @@
     verificarPagina();
 
     requestAnimationFrame(function () {
+      aoRolar();
       ajustarAltura();
       bolha.classList.add('imv-on'); posFechar(); fechar.classList.add('imv-on');
       if (!pagBloqueada()) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
