@@ -26,8 +26,15 @@ a[href*="tecimob.com.br"][href*="rodape"]{display:none!important}
 .imx-selo-imovel{display:flex;justify-content:center;margin:0 0 12px;padding:11px 12px;border-radius:10px;background:#fff;border:1px solid rgba(21,21,20,.08);color:#3c4858!important;transition:border-color .2s}
 .imx-selo-imovel .imx-e{color:#F17100}
 .imx-selo-imovel:hover{border-color:#F17100}
-/* ===== Blog: coluna de leitura ===== */
-[class*="sc-1vd7j9d-4"]{max-width:760px;margin-left:auto!important;margin-right:auto!important}
+/* ===== Blog: coluna de leitura e respiro entre os blocos ===== */
+[class*="sc-1vd7j9d-3"],[class*="sc-1vd7j9d-4"]{max-width:760px;margin-left:auto!important;margin-right:auto!important}
+[class*="sc-1vd7j9d-4"] p{margin:0 0 14px}
+[class*="sc-1vd7j9d-4"] h2,[class*="sc-1vd7j9d-4"] h3{margin:30px 0 10px;font-weight:600;line-height:1.25}
+[class*="sc-1vd7j9d-4"] h2{font-size:22px}
+[class*="sc-1vd7j9d-4"] h3{font-size:18px}
+[class*="sc-1vd7j9d-4"] ul,[class*="sc-1vd7j9d-4"] ol{margin:0 0 14px;padding-left:24px}
+[class*="sc-1vd7j9d-4"] li{margin-bottom:6px}
+[class*="sc-1vd7j9d-4"] a{color:#F17100;text-decoration:underline;text-underline-offset:2px}
 /* ===== Celular ===== */
 @media (max-width:820px){
 [class*="sc-1q2d7l8-2"]{display:none!important}
