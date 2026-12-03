@@ -51,7 +51,7 @@
 
   /* ---------- Fotos do anuncio no celular: avisa quantas fotos ha (o toque na foto abre a galeria) ---------- */
   function fotos() {
-    var img = document.querySelector('.Detail .mobile-only img');
+    var img = document.querySelector('.Detail [class*="sc-oriifh-1"].mobile-only img') || document.querySelector('.Detail .mobile-only img');
     var box = img && img.parentElement;
     if (!box) return;
     var n = 0;
@@ -77,6 +77,16 @@
     box.appendChild(s);
   }
 
+  /* ---------- Tarja sem informacao ("Indefinido") nao aparece ---------- */
+  function tarjas() {
+    var els = document.querySelectorAll('strong[class*="sc-1vcncyg-0"],[class*="sc-oriifh-9"]');
+    for (var i = 0; i < els.length; i++) {
+      var vazio = /^(indefinid[oa]|n[aã]o informad[oa])?$/i.test((els[i].textContent || '').replace(/\s+/g, ' ').trim());
+      if (vazio) { if (!els[i].hasAttribute('data-imx-oculta')) { els[i].setAttribute('data-imx-oculta', '1'); els[i].style.display = 'none'; } }
+      else if (els[i].hasAttribute('data-imx-oculta')) { els[i].removeAttribute('data-imx-oculta'); els[i].style.display = ''; }
+    }
+  }
+
   /* ---------- Titulo das listagens ---------- */
   function tituloLista() {
     var m = location.pathname.replace(/\/+$/, '').match(/^\/(comprar|alugar)\/([a-z-]+)\/araguari-mg$/);
@@ -98,6 +108,7 @@
     try { tituloLista(); } catch (e) {}
     try { selos(); } catch (e) {}
     try { fotos(); } catch (e) {}
+    try { tarjas(); } catch (e) {}
   }
   function serie() { [60, 500, 1500, 3500].forEach(function (t) { setTimeout(tudo, t); }); }
   if (document.readyState === 'complete') serie(); else window.addEventListener('load', serie);
@@ -107,4 +118,11 @@
     history[fn] = function () { var r = orig.apply(this, arguments); serie(); return r; };
   });
   window.addEventListener('popstate', serie);
+  try {
+    var espera = 0;
+    new MutationObserver(function () {
+      if (espera) return;
+      espera = setTimeout(function () { espera = 0; try { tarjas(); } catch (e) {} }, 400);
+    }).observe(document.body, { childList: true, subtree: true });
+  } catch (e) {}
 })();

@@ -115,6 +115,8 @@ a[href*="tecimob.com.br"][href*="rodape"]{display:none!important}
 .imx-selo-imovel{display:flex;justify-content:center;margin:0 0 12px;padding:11px 12px;border-radius:10px;background:#fff;border:1px solid rgba(21,21,20,.08);color:#3c4858!important;transition:border-color .2s}
 .imx-selo-imovel .imx-e{color:#F17100}
 .imx-selo-imovel:hover{border-color:#F17100}
+/* ===== Tarja dos anuncios: cor unica da marca ===== */
+strong[class*="sc-1vcncyg-0"],[class*="sc-oriifh-9"]{background:#F17100!important;color:#fff!important;font-weight:500!important}
 /* ===== Anuncio no celular: aviso de mais fotos ===== */
 .imx-fotos{position:absolute;right:12px;bottom:18px;z-index:2;display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border-radius:999px;background:rgba(21,21,20,.55);border:1px solid rgba(255,255,255,.38);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#fff;font:500 12.5px/1 Poppins,"Trebuchet MS",sans-serif;pointer-events:none}
 .imx-fotos svg{width:16px;height:16px}
