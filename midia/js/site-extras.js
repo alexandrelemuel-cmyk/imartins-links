@@ -1,6 +1,7 @@
 /* iMartins - extras do site: titulo (H1) das listagens, selo da nota do Google, contador de fotos e nomes dos botoes de icone.
    Instalacao no Tecimob: <script defer src="https://link.imartins.imb.br/midia/js/site-extras.js"></script>
-   Para atualizar a nota do Google, mude os valores de GOOGLE abaixo. */
+   Para atualizar a nota do Google, mude os valores de GOOGLE abaixo e o texto do selo sem script,
+   no fim do css/topo-vidro.css (ele aparece para quem ainda nao aceitou os cookies). */
 (function () {
   if (window.__imxExtras) return; window.__imxExtras = 1;
 

@@ -1,13 +1,16 @@
 /* iMartins · vídeo flutuante em todas as páginas
    Instalação no Tecimob: <script src="https://link.imartins.imb.br/midia/video-flutuante.js" defer></script>
-   Para trocar o vídeo: substituir midia/fala-previa.mp4, midia/fala.mp4 e midia/fala.jpg
-   e aumentar VERSAO (quem fechou a versão anterior volta a ver). */
+   Para trocar o vídeo: substituir midia/fala-previa.mp4 (240x426, sem som, cerca de 100 KB), midia/fala.mp4,
+   midia/fala.jpg (capa do vídeo completo) e midia/fala-capa-p.jpg (capa pequena da bolha, 240x426)
+   e aumentar VERSAO (quem fechou a versão anterior volta a ver).
+   A prévia só é baixada quando a bolha aparece; com economia de dados ou rede 2G fica só a capa. */
 (function () {
   var VERSAO = '1';
   var BASE = 'https://link.imartins.imb.br/midia/';
   var PREVIA = BASE + 'fala-previa.mp4';
   var COMPLETO = BASE + 'fala.mp4';
   var CAPA = BASE + 'fala.jpg';
+  var CAPA_P = BASE + 'fala-capa-p.jpg';
   var CHAVE = 'imartins_video_fechado_v' + VERSAO;
   var OCULTAR_EM = [/^\/creditoimartins/i];
 
@@ -18,6 +21,10 @@
     for (var i = 0; i < OCULTAR_EM.length; i++) if (OCULTAR_EM[i].test(path)) return true;
     if (celular() && /^\/imovel\//i.test(path)) return true;   // no celular a bolha cobria o preco do imovel
     return false;
+  }
+  function economia() {                          // visitante pediu economia de dados ou esta em rede muito lenta
+    var c = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
+    return !!(c && (c.saveData || /(^|-)2g$/.test(c.effectiveType || '')));
   }
   try { if (localStorage.getItem(CHAVE)) return; } catch (e) {}
 
@@ -42,7 +49,7 @@
     var v = document.createElement('video');
     v.muted = true; v.loop = true; v.autoplay = true; v.playsInline = true;
     v.setAttribute('muted', ''); v.setAttribute('playsinline', ''); v.setAttribute('preload', 'auto');
-    v.poster = CAPA; if (!pagBloqueada()) v.src = PREVIA;      // onde a bolha nao aparece, o video nem e baixado
+    v.poster = CAPA_P;                                         // a previa so e baixada em carregarPrevia()
     var tag = document.createElement('div'); tag.className = 'imv-play'; tag.textContent = '▶ Toque para ouvir';
     bolha.appendChild(v); bolha.appendChild(tag);
 
@@ -79,7 +86,7 @@
       try { vg.currentTime = 0; } catch (e) {}
       var p = vg.play(); if (p && p.catch) p.catch(function () {});
     }
-    function fecharModal() { vg.pause(); modal.classList.remove('imv-on'); if (!pagBloqueada()) { var p = v.play(); if (p && p.catch) p.catch(function () {}); } }
+    function fecharModal() { vg.pause(); modal.classList.remove('imv-on'); carregarPrevia(); }
     function remover() {
       try { localStorage.setItem(CHAVE, '1'); } catch (e) {}
       vg.pause(); [bolha, fechar, modal, st].forEach(function (n) { n.parentNode && n.parentNode.removeChild(n); });
@@ -92,11 +99,21 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && modal.classList.contains('imv-on')) fecharModal(); });
     /* No celular a bolha so aparece depois da primeira rolagem: no topo ela cobria a busca. */
     var noTopo = null;
+    /* Baixa e toca a previa so quando a bolha esta a vista: fora das paginas bloqueadas, com a aba visivel,
+       sem economia de dados e, no celular, depois da primeira rolagem. */
+    function carregarPrevia() {
+      if (!bolha.parentNode || economia() || pagBloqueada()) return;
+      if (celular() && noTopo !== false) return;
+      if (!v.getAttribute('src')) v.src = PREVIA;
+      if (!modal.classList.contains('imv-on') && !document.hidden) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+    }
     function aoRolar() {
       var t = celular() && (window.pageYOffset || document.documentElement.scrollTop || 0) < 8;
       if (t === noTopo) return; noTopo = t;
       bolha.classList.toggle('imv-topo', t); fechar.classList.toggle('imv-topo', t);
+      if (t) v.pause(); else carregarPrevia();
     }
+    document.addEventListener('visibilitychange', function () { if (document.hidden) v.pause(); else carregarPrevia(); });
     window.addEventListener('scroll', aoRolar, { passive: true });
     var tR;
     window.addEventListener('resize', function () {
@@ -111,7 +128,7 @@
       if (b === ultimo) return; ultimo = b;
       bolha.style.display = b ? 'none' : ''; fechar.style.display = b ? 'none' : '';
       if (b) { v.pause(); if (modal.classList.contains('imv-on')) fecharModal(); v.pause(); }
-      else { if (!v.getAttribute('src')) v.src = PREVIA; ajustarAltura(); posFechar(); var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+      else { ajustarAltura(); posFechar(); carregarPrevia(); }
     }
     function aoNavegar() { setTimeout(verificarPagina, 80); setTimeout(verificarPagina, 700); }
     ['pushState', 'replaceState'].forEach(function (fn) {
@@ -126,7 +143,7 @@
       aoRolar();
       ajustarAltura();
       bolha.classList.add('imv-on'); posFechar(); fechar.classList.add('imv-on');
-      if (!pagBloqueada()) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+      carregarPrevia();
       setTimeout(function () { ajustarAltura(); posFechar(); }, 400);
     });
   }
