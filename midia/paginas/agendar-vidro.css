@@ -30,7 +30,11 @@
 #imc .imc-eyebrow::before{width:34px;height:2px;border-radius:2px;background:#F17100}
 #imc .imc-wt{font-weight:500;letter-spacing:-.022em;line-height:1.1}
 #imc .imc-wt em{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:var(--sf);-webkit-text-fill-color:var(--sf)}
-#imc .imc-video{transform:none;border-radius:22px;box-shadow:0 30px 60px -26px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.14)}
+#imc .imc-video{transform:none;border-radius:24px;background:linear-gradient(140deg,rgba(255,255,255,.14),rgba(255,255,255,.05))!important;border:1px solid rgba(255,255,255,.20);box-shadow:inset 0 1px 0 rgba(255,255,255,.20),0 30px 60px -30px rgba(0,0,0,.7)}
+#imc .imc-video:hover{transform:none}
+#imc .imc-video>div>div:nth-child(2){color:rgba(255,255,255,.72)!important;font-size:11.5px!important;font-weight:500!important;letter-spacing:.2em!important}
+#imc .imc-video ol{color:rgba(255,255,255,.80)!important}
+#imc .imc-video ol b{font-weight:500;color:#fff}
 #imc .imc-trust span::before{color:var(--sf)}
 #imc .imc-foot{background:linear-gradient(to top,rgba(18,12,9,.92) 50%,rgba(18,12,9,0))}
 #imc .imc-brand{font-weight:500}
