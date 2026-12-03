@@ -115,6 +115,19 @@ a[href*="tecimob.com.br"][href*="rodape"]{display:none!important}
 .imx-selo-imovel{display:flex;justify-content:center;margin:0 0 12px;padding:11px 12px;border-radius:10px;background:#fff;border:1px solid rgba(21,21,20,.08);color:#3c4858!important;transition:border-color .2s}
 .imx-selo-imovel .imx-e{color:#F17100}
 .imx-selo-imovel:hover{border-color:#F17100}
+/* selo compacto abaixo do preco do anuncio: so no celular */
+.imx-selo-linha{display:none}
+/* ===== Toque e navegacao mais fluidos ===== */
+html{-webkit-tap-highlight-color:rgba(241,113,0,.14)}
+a,button,input,select,textarea,label,summary,[role="button"]{touch-action:manipulation}
+@media (prefers-reduced-motion:no-preference){
+@view-transition{navigation:auto}
+@keyframes imx-sobe{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.HeaderFullscreenSection .HeaderTitle,.HeaderFullscreenSection .HeaderSubtitle,.HeaderFullscreenSection .HeaderSearch,.HeaderFs1 form{animation:imx-sobe .55s cubic-bezier(.2,.7,.2,1) both}
+.HeaderFullscreenSection .HeaderSubtitle{animation-delay:.06s}
+.HeaderFullscreenSection .imx-selo-topo{animation-delay:.14s}
+.HeaderFullscreenSection .HeaderSearch,.HeaderFs1 form{animation-delay:.18s}
+}
 /* ===== Tarja dos anuncios: cor unica da marca ===== */
 strong[class*="sc-1vcncyg-0"],[class*="sc-oriifh-9"]{background:#F17100!important;color:#fff!important;font-weight:500!important}
 /* ===== Anuncio no celular: aviso de mais fotos ===== */
@@ -141,4 +154,7 @@ html:has(link[rel="canonical"][href*="/imovel/"]) #imv-bolha,html:has(link[rel="
 .HeaderFs1 .HeaderBar .HeaderLogo{padding:0!important}
 .HeaderFs1 .imx-selo-topo{position:relative;left:auto;bottom:auto;transform:none;display:flex;width:max-content;max-width:100%;margin:14px auto 0;padding:8px 15px;font-size:12.5px}
 .HeaderFs1 .HeaderContent>div:first-child+div{margin-top:-10px}
+.imx-selo-linha{display:inline-flex;align-self:flex-start;margin:12px 0 0;padding:7px 12px;border-radius:999px;background:#fff;border:1px solid rgba(21,21,20,.10);color:#3c4858!important;font-size:12.5px}
+.imx-selo-linha .imx-e{color:#F17100}
+input[type="text"]:not(.imc-in),input[type="tel"]:not(.imc-in),input[type="email"],input[type="number"]:not(.imc-in),input[type="search"],input:not([type]):not(.imc-in),textarea,select{font-size:16px!important}
 }

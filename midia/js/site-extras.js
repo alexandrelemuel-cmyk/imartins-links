@@ -1,4 +1,4 @@
-/* iMartins - extras do site: titulo (H1) das listagens, selo da nota do Google e contador de fotos do anuncio.
+/* iMartins - extras do site: titulo (H1) das listagens, selo da nota do Google, contador de fotos e nomes dos botoes de icone.
    Instalacao no Tecimob: <script defer src="https://link.imartins.imb.br/midia/js/site-extras.js"></script>
    Para atualizar a nota do Google, mude os valores de GOOGLE abaixo. */
 (function () {
@@ -46,6 +46,25 @@
       var bloco = card;                           // filho direto da coluna que contem o formulario
       while (bloco.parentElement && bloco.parentElement !== aside) bloco = bloco.parentElement;
       bloco.insertBefore(selo('imx-selo-imovel'), bloco.firstChild);
+    }
+    /* celular: selo compacto logo abaixo do preco, ainda na primeira tela do anuncio (o CSS esconde no computador) */
+    var h1 = document.querySelector('.Detail h1');
+    var corpo = h1 && h1.closest('.Detail__body');
+    if (corpo && !corpo.querySelector('.imx-selo-linha')) {
+      var topoInfo = h1;                          // filho direto do corpo: referencia, titulo, bairro e preco
+      while (topoInfo.parentElement && topoInfo.parentElement !== corpo) topoInfo = topoInfo.parentElement;
+      if (topoInfo !== h1) topoInfo.appendChild(selo('imx-selo-linha'));
+    }
+  }
+
+  /* ---------- Nomes para os botoes so com icone (leitores de tela) ---------- */
+  function acessos() {
+    var nomes = ['Favoritar imóvel', 'Compartilhar imóvel', 'Imprimir ficha do imóvel'];
+    var grupos = document.querySelectorAll('.Detail [class*="sc-oriifh-10"]');
+    for (var g = 0; g < grupos.length; g++) {
+      var bs = grupos[g].querySelectorAll('button');
+      if (bs.length !== nomes.length) continue;
+      for (var i = 0; i < bs.length; i++) if (!bs[i].getAttribute('aria-label')) bs[i].setAttribute('aria-label', nomes[i]);
     }
   }
 
@@ -98,6 +117,7 @@
     try { tituloLista(); } catch (e) {}
     try { selos(); } catch (e) {}
     try { fotos(); } catch (e) {}
+    try { acessos(); } catch (e) {}
   }
   function serie() { [60, 500, 1500, 3500].forEach(function (t) { setTimeout(tudo, t); }); }
   if (document.readyState === 'complete') serie(); else window.addEventListener('load', serie);
