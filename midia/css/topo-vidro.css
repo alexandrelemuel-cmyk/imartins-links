@@ -154,7 +154,9 @@ html:has(link[rel="canonical"][href*="/imovel/"]) #imv-bolha,html:has(link[rel="
 .HeaderFs1 .HeaderBar .HeaderLogo{padding:0!important}
 .HeaderFs1 .imx-selo-topo{position:relative;left:auto;bottom:auto;transform:none;display:flex;width:max-content;max-width:100%;margin:14px auto 0;padding:8px 15px;font-size:12.5px}
 .HeaderFs1 .HeaderContent>div:first-child+div{margin-top:-10px}
-.imx-selo-linha{display:inline-flex;align-self:flex-start;margin:12px 0 0;padding:7px 12px;border-radius:999px;background:#fff;border:1px solid rgba(21,21,20,.10);color:#3c4858!important;font-size:12.5px}
-.imx-selo-linha .imx-e{color:#F17100}
+.imx-ref{position:relative}
+.imx-selo-linha{display:inline-flex;position:absolute;top:-12px;right:0;padding:12px 0 12px 14px;gap:5px;font-size:12px;line-height:14px;color:#3c4858!important}
+.imx-selo-linha .imx-e{color:#F17100;font-size:12px}
+@media (max-width:419px){.imx-selo-linha i,.imx-selo-linha .imx-t{display:none}}
 input[type="text"]:not(.imc-in),input[type="tel"]:not(.imc-in),input[type="email"],input[type="number"]:not(.imc-in),input[type="search"],input:not([type]):not(.imc-in),textarea,select{font-size:16px!important}
 }

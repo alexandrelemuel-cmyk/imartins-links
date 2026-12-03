@@ -7,6 +7,7 @@
   var GOOGLE = {
     nota: '4,9',
     texto: 'mais de 500 avaliações',
+    curto: '500+ avaliações',
     link: 'https://www.google.com/maps?cid=15285355993606187586',
     conferido: 'dezembro de 2026'
   };
@@ -20,13 +21,13 @@
   };
 
   /* ---------- Selo da nota do Google ---------- */
-  function selo(cls) {
+  function selo(cls, texto) {
     var a = document.createElement('a');
     a.className = 'imx-selo ' + cls;
     a.href = GOOGLE.link; a.target = '_blank'; a.rel = 'noopener';
     a.title = 'Nota da iMartins no Google em ' + GOOGLE.conferido + '. Clique para ver as avaliações.';
     a.innerHTML = '<span class="imx-e" aria-hidden="true">★</span><b>' + GOOGLE.nota + '</b><span>no Google</span>' +
-      '<i aria-hidden="true">·</i><span>' + GOOGLE.texto + '</span>';
+      '<i aria-hidden="true">·</i><span class="imx-t">' + (texto || GOOGLE.texto) + '</span>';
     a.addEventListener('click', function () {
       try { if (window.gtag) window.gtag('event', 'clique_selo_google', { local: cls }); } catch (e) {}
     });
@@ -47,13 +48,17 @@
       while (bloco.parentElement && bloco.parentElement !== aside) bloco = bloco.parentElement;
       bloco.insertBefore(selo('imx-selo-imovel'), bloco.firstChild);
     }
-    /* celular: selo compacto logo abaixo do preco, ainda na primeira tela do anuncio (o CSS esconde no computador) */
+    /* celular: nota do Google na linha da referencia, acima do titulo do anuncio. Fica na primeira tela e longe dos
+       botoes flutuantes (WhatsApp, video e menu de baixo). Nao empurra o conteudo. O CSS esconde no computador. */
     var h1 = document.querySelector('.Detail h1');
     var corpo = h1 && h1.closest('.Detail__body');
-    if (corpo && !corpo.querySelector('.imx-selo-linha')) {
+    if (corpo) {
       var topoInfo = h1;                          // filho direto do corpo: referencia, titulo, bairro e preco
       while (topoInfo.parentElement && topoInfo.parentElement !== corpo) topoInfo = topoInfo.parentElement;
-      if (topoInfo !== h1) topoInfo.appendChild(selo('imx-selo-linha'));
+      if (topoInfo !== h1) {
+        if (!topoInfo.classList.contains('imx-ref')) topoInfo.classList.add('imx-ref');
+        if (!corpo.querySelector('.imx-selo-linha')) topoInfo.appendChild(selo('imx-selo-linha', GOOGLE.curto));
+      }
     }
   }
 
