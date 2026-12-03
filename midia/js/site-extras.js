@@ -1,4 +1,4 @@
-/* iMartins - extras do site: titulo (H1) das paginas de listagem e selo da nota do Google.
+/* iMartins - extras do site: titulo (H1) das listagens, selo da nota do Google e contador de fotos do anuncio.
    Instalacao no Tecimob: <script defer src="https://link.imartins.imb.br/midia/js/site-extras.js"></script>
    Para atualizar a nota do Google, mude os valores de GOOGLE abaixo. */
 (function () {
@@ -34,7 +34,12 @@
   }
   function selos() {
     var topo = document.querySelector('.HeaderFullscreenSection');
-    if (topo && !topo.querySelector('.imx-selo')) topo.appendChild(selo('imx-selo-topo'));
+    if (topo && !topo.querySelector('.imx-selo')) {
+      /* no celular (modelo HeaderFs1) o selo fica logo abaixo do slogan, na primeira tela */
+      var sub = /HeaderFs1/.test(topo.className) ? topo.querySelector('.HeaderSubtitle') : null;
+      if (sub && sub.parentNode) sub.parentNode.insertBefore(selo('imx-selo-topo'), sub.nextSibling);
+      else topo.appendChild(selo('imx-selo-topo'));
+    }
     var aside = document.querySelector('.Detail__aside');
     var card = aside && aside.querySelector('.CardContact');
     if (card && !aside.querySelector('.imx-selo')) {
@@ -42,6 +47,34 @@
       while (bloco.parentElement && bloco.parentElement !== aside) bloco = bloco.parentElement;
       bloco.insertBefore(selo('imx-selo-imovel'), bloco.firstChild);
     }
+  }
+
+  /* ---------- Fotos do anuncio no celular: avisa quantas fotos ha (o toque na foto abre a galeria) ---------- */
+  function fotos() {
+    var img = document.querySelector('.Detail [class*="sc-oriifh-1"].mobile-only img') || document.querySelector('.Detail .mobile-only img');
+    var box = img && img.parentElement;
+    if (!box) return;
+    var n = 0;
+    try {
+      var d = window.__NEXT_REDUX_STORE__.getState().property.data;
+      if (d && d.images_extra) n = d.images_extra.length + 1;
+    } catch (e) {}
+    if (!n) {
+      var els = document.querySelectorAll('.Detail .desktop-only div');
+      for (var i = 0; i < els.length && !n; i++) {
+        var m = els[i].children.length ? null : (els[i].textContent || '').match(/^\+(\d+)$/);
+        if (m) n = Number(m[1]) + 5;
+      }
+    }
+    var old = box.querySelector('.imx-fotos');
+    if (n < 2) { if (old) box.removeChild(old); return; }
+    var txt = 'Ver ' + n + ' fotos';
+    if (old) { if (old.lastChild.textContent !== txt) old.lastChild.textContent = txt; return; }
+    var s = document.createElement('span'); s.className = 'imx-fotos';
+    s.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+      '<rect x="3" y="7" width="14" height="12" rx="2.5"/><path d="M7 4h11a2.500 2.500 0 0 1 2.500 2.500V16"/><path d="m3.500 16 3.500-3.500 3 3 2.500-2.500 4.500 4.500"/></svg><b></b>';
+    s.lastChild.textContent = txt;
+    box.appendChild(s);
   }
 
   /* ---------- Titulo das listagens ---------- */
@@ -64,6 +97,7 @@
   function tudo() {
     try { tituloLista(); } catch (e) {}
     try { selos(); } catch (e) {}
+    try { fotos(); } catch (e) {}
   }
   function serie() { [60, 500, 1500, 3500].forEach(function (t) { setTimeout(tudo, t); }); }
   if (document.readyState === 'complete') serie(); else window.addEventListener('load', serie);

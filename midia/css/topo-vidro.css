@@ -68,7 +68,7 @@
 #imv-bolha video{width:100%!important;height:100%!important;object-fit:cover!important}
 #imv-fechar{left:62px!important;top:auto!important;bottom:calc(124px + env(safe-area-inset-bottom,0px))!important;width:22px!important;height:22px!important;font-size:11px!important}
 }
-.HeaderFs1 .RealEstateLogo,.HeaderFs1 .HeaderLogo img{max-height:98px!important;width:auto!important;height:auto!important;max-width:62vw!important}
+.HeaderFs1 .RealEstateLogo,.HeaderFs1 .HeaderLogo img{max-height:78px!important;width:auto!important;height:auto!important;max-width:62vw!important}
 /* ===== Topo das paginas internas (Header3) ===== */
 .Header3 .HeaderBar{padding-top:8px!important;padding-bottom:8px!important}
 .Header3 .HeaderLogo,.Header3 .HeaderLogo img.RealEstateLogo{height:104px!important;width:auto!important}
@@ -115,6 +115,12 @@ a[href*="tecimob.com.br"][href*="rodape"]{display:none!important}
 .imx-selo-imovel{display:flex;justify-content:center;margin:0 0 12px;padding:11px 12px;border-radius:10px;background:#fff;border:1px solid rgba(21,21,20,.08);color:#3c4858!important;transition:border-color .2s}
 .imx-selo-imovel .imx-e{color:#F17100}
 .imx-selo-imovel:hover{border-color:#F17100}
+/* ===== Tarja dos anuncios: cor unica da marca ===== */
+strong[class*="sc-1vcncyg-0"],[class*="sc-oriifh-9"]{background:#F17100!important;color:#fff!important;font-weight:500!important}
+/* ===== Anuncio no celular: aviso de mais fotos ===== */
+.imx-fotos{position:absolute;right:12px;bottom:18px;z-index:2;display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border-radius:999px;background:rgba(21,21,20,.55);border:1px solid rgba(255,255,255,.38);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#fff;font:500 12.5px/1 Poppins,"Trebuchet MS",sans-serif;pointer-events:none}
+.imx-fotos svg{width:16px;height:16px}
+.imx-fotos b{font-weight:500}
 /* ===== Blog: coluna de leitura e respiro entre os blocos ===== */
 [class*="sc-1vd7j9d-3"],[class*="sc-1vd7j9d-4"]{max-width:760px;margin-left:auto!important;margin-right:auto!important}
 [class*="sc-1vd7j9d-4"] p{margin:0 0 14px}
@@ -130,5 +136,9 @@ a[href*="tecimob.com.br"][href*="rodape"]{display:none!important}
 html:has(link[rel="canonical"][href*="/imovel/"]) #imv-bolha,html:has(link[rel="canonical"][href*="/imovel/"]) #imv-fechar{display:none!important}
 .FooterSection [class*="sc-1kmwokc-0"]:first-child{column-count:2;column-gap:20px;width:100%}
 #imx-h1{font-size:21px;margin-top:18px;padding:0 15px}
-.HeaderFs1 .imx-selo-topo{position:relative;left:auto;bottom:auto;transform:none;margin:4px auto 22px;align-self:center}
+.HeaderFs1 .HeaderBar{height:auto!important;min-height:0!important;padding-top:16px!important;padding-bottom:12px!important}
+.HeaderFs1 .HeaderBar a,.HeaderFs1 .HeaderBar>div,.HeaderFs1 .HeaderBar .HeaderLogo{height:auto!important}
+.HeaderFs1 .HeaderBar .HeaderLogo{padding:0!important}
+.HeaderFs1 .imx-selo-topo{position:relative;left:auto;bottom:auto;transform:none;display:flex;width:max-content;max-width:100%;margin:14px auto 0;padding:8px 15px;font-size:12.5px}
+.HeaderFs1 .HeaderContent>div:first-child+div{margin-top:-10px}
 }
