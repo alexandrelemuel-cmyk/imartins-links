@@ -1,6 +1,6 @@
 #imx{--or:#F17100;--or2:#FF8A1F;--sf:#FFB063;--tx:#F6F2EC;--sub:rgba(255,255,255,.70);--mut:rgba(255,255,255,.50);--bd:rgba(255,255,255,.18);--ln:rgba(255,255,255,.12);position:relative;isolation:isolate;overflow:hidden;box-sizing:border-box;width:100%;margin:0;padding:72px 18px 72px;background:#120C09;color:var(--tx);font-family:Poppins,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-weight:400;line-height:1.6;-webkit-font-smoothing:antialiased}
-#imx:before{content:"";position:absolute;z-index:-2;top:-80px;left:-80px;right:-80px;height:860px;background:url(https://link.imartins.imb.br/midia/bio/fachada.jpg) center 35%/cover no-repeat;-webkit-filter:blur(34px) saturate(135%);filter:blur(34px) saturate(135%);opacity:.5;-webkit-mask-image:linear-gradient(#000 30%,transparent);mask-image:linear-gradient(#000 30%,transparent);pointer-events:none}
-#imx:after{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(560px 420px at 90% 4%,rgba(241,113,0,.30),transparent 70%),radial-gradient(520px 460px at 2% 34%,rgba(184,50,26,.22),transparent 70%),radial-gradient(560px 480px at 98% 74%,rgba(255,180,92,.12),transparent 70%),linear-gradient(180deg,rgba(18,12,9,.20),rgba(18,12,9,.55) 46%,rgba(18,12,9,.86));pointer-events:none}
+#imx:before{content:"";position:absolute;z-index:-2;top:-80px;left:-80px;right:-80px;height:860px;background:url(https://link.imartins.imb.br/midia/bio/fachada.jpg) center 35%/cover no-repeat;-webkit-filter:blur(48px) saturate(140%);filter:blur(48px) saturate(140%);opacity:.44;-webkit-mask-image:linear-gradient(#000 30%,transparent);mask-image:linear-gradient(#000 30%,transparent);pointer-events:none}
+#imx:after{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(560px 420px at 90% 4%,rgba(241,113,0,.30),transparent 70%),radial-gradient(520px 460px at 2% 34%,rgba(184,50,26,.22),transparent 70%),radial-gradient(560px 480px at 98% 74%,rgba(255,180,92,.12),transparent 70%),linear-gradient(180deg,rgba(13,13,13,.62),rgba(13,13,13,0) 150px),linear-gradient(180deg,rgba(18,12,9,.16),rgba(18,12,9,.55) 46%,rgba(18,12,9,.86));pointer-events:none}
 #imx *{box-sizing:border-box}
 #imx .w{max-width:780px;margin:0 auto}
 #imx .k{margin:0 0 16px;text-align:center;color:var(--sub);font-size:11.5px;font-weight:400;letter-spacing:.3em;text-transform:uppercase}
@@ -65,6 +65,7 @@
 #imx .disc{margin:24px 4px 0;color:var(--mut);font-size:12px;line-height:1.6}
 #imx .foot{margin:30px 0 0;padding:18px 0 0;border-top:1px solid var(--ln);color:var(--mut);font-size:12.5px;text-align:center}
 #imx .foot b{color:var(--sub);font-weight:500}
+#imx a:not(.btn){color:var(--sf);text-decoration:underline;text-underline-offset:2px}
 #imx .hide{display:none!important}
 #imx .err{margin:10px 0 0;color:#FFB7A1;font-size:13px}
-@media(max-width:720px){#imx{padding:44px 14px 52px}#imx:before{height:620px}#imx .lead{font-size:15px;margin-bottom:26px}#imx .grid{grid-template-columns:1fr}#imx .card{padding:20px 18px;border-radius:22px}#imx .seg{width:100%}#imx .seg button{padding:10px 8px}#imx .opts{grid-template-columns:1fr;gap:20px}#imx .btn{width:100%}}
+@media(max-width:720px){#imx{padding:44px 14px 52px}#imx:before{height:620px}#imx .lead{font-size:15px;margin-bottom:26px}#imx .grid{grid-template-columns:1fr}#imx .card{padding:20px 18px;border-radius:22px}#imx .lbl{letter-spacing:.14em}#imx .seg{width:100%}#imx .seg button{padding:10px 8px}#imx .opts{grid-template-columns:1fr;gap:20px}#imx .btn{width:100%}}
