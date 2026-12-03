@@ -68,4 +68,4 @@
 #imx a:not(.btn){color:var(--sf);text-decoration:underline;text-underline-offset:2px}
 #imx .hide{display:none!important}
 #imx .err{margin:10px 0 0;color:#FFB7A1;font-size:13px}
-@media(max-width:720px){#imx{padding:44px 14px 52px}#imx:before{height:620px}#imx .lead{font-size:15px;margin-bottom:26px}#imx .grid{grid-template-columns:1fr}#imx .card{padding:20px 18px;border-radius:22px}#imx .lbl{letter-spacing:.14em}#imx .seg{width:100%}#imx .seg button{padding:10px 8px}#imx .opts{grid-template-columns:1fr;gap:20px}#imx .btn{width:100%}}
+@media(max-width:720px){#imx{padding:44px 14px 52px}#imx:before{height:620px}#imx .lead{font-size:15px;margin-bottom:26px}#imx .grid{grid-template-columns:1fr}#imx .card{padding:20px 18px;border-radius:22px}#imx .lbl{letter-spacing:.14em}#imx .seg{width:100%}#imx .seg button{padding:10px 6px;font-size:13.5px;letter-spacing:0}#imx .opts{grid-template-columns:1fr;gap:20px}#imx .btn{width:100%}}
