@@ -1,7 +1,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-.WrapperSite header,.WrapperSite footer,body>nav,#imv-bolha,#imv-modal{display:none!important}
+.WrapperSite header,.WrapperSite footer,body>nav,[id^="imv-"]{display:none!important}
 #ims{--or:#F17100;--sf:#FFB063;--bd:rgba(255,255,255,.18);--tx:rgba(255,255,255,.74);position:relative;overflow:hidden;font-family:Poppins,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#fff;line-height:1.45;background:#120C09;min-height:100vh;padding:0 18px 44px;box-sizing:border-box;width:100%;-webkit-font-smoothing:antialiased}
 #ims *{box-sizing:border-box}
 #ims a{color:inherit;text-decoration:none}
@@ -124,7 +124,8 @@
   var elT = document.getElementById('ims-t'), elS = document.getElementById('ims-s'),
       elG = document.getElementById('ims-g'), elM = document.getElementById('ims-m'),
       elW = document.getElementById('ims-w');
-  var nome = '', busca = PADRAO, pagina = 1, paginas = 1, total = 0;
+  var nome = '', busca = PADRAO, pagina = 1, paginas = 1, total = 0, tituloAba = '';
+  function aba() { if (tituloAba && document.title !== tituloAba) document.title = tituloAba; }
 
   var meta = document.createElement('meta');
   meta.name = 'robots'; meta.content = 'noindex, nofollow';
@@ -176,7 +177,8 @@
       var em = el('em', '', nome);
       elT.appendChild(em);
       elT.appendChild(document.createTextNode(', separei ' + b.tipo[2] + ' ' + b.tipo[1] + ' para você.'));
-      document.title = nome + ', sua seleção de ' + b.tipo[1] + ' · iMartins';
+      tituloAba = nome + ', sua seleção de ' + b.tipo[1] + ' · iMartins';
+      aba(); setTimeout(aba, 1200); setTimeout(aba, 3500);
     } else {
       elT.textContent = 'Separei ' + b.tipo[2] + ' ' + b.tipo[1] + ' para você.';
     }
