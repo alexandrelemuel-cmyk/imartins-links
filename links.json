@@ -30,14 +30,8 @@
     "url": "https://imartins.imb.br/comprar/apartamento/araguari-mg?minValue=200.000%2C00&maxValue=350.000%2C00&by_type_or_subtype_slug%5B0%5D=apartamento&sort=-created_at%2Cid&limit=21&typeArea=private_area&floorComparision=equals",
     "titulo": "Jordane, sua seleção de apartamentos · iMartins",
     "descricao": "Apartamentos de R$ 200 mil a R$ 350 mil em Araguari. Toque para ver.",
-    "cliente": "Jordane"
-  },
-  "previa-selecao": {
-    "_nota": "Prévia do modelo de página de seleção, para o Lemuel aprovar. Apagar depois.",
     "cliente": "Jordane",
     "pagina": true,
-    "url": "https://imartins.imb.br/comprar/apartamento/araguari-mg?minValue=200.000%2C00&maxValue=350.000%2C00&by_type_or_subtype_slug%5B0%5D=apartamento&sort=-created_at%2Cid&limit=21&typeArea=private_area&floorComparision=equals",
-    "titulo": "Jordane, sua seleção de apartamentos · iMartins",
-    "descricao": "Apartamentos de R$ 200 mil a R$ 350 mil em Araguari. Toque para ver."
+    "criado": "2026-12-04"
   }
 }
