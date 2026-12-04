@@ -1,5 +1,12 @@
 #!/usr/bin/env python3
-"""Gera as páginas de redirecionamento de link.imartins.imb.br a partir de links.json."""
+"""Gera as páginas de redirecionamento de link.imartins.imb.br a partir de links.json.
+
+Campos de cada link: url (obrigatório), titulo e descricao (prévia do WhatsApp).
+Links de seleção para cliente:
+  cliente  primeiro nome (sem sobrenome). Liga a prévia com imagem da marca.
+  pagina   true = em vez de abrir a busca, abre imartins.imb.br/selecao?c=<link>,
+           a página que cumprimenta o cliente e lista os imóveis da busca em "url".
+"""
 import html
 import json
 import re
@@ -9,6 +16,8 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent
 DOMINIO = "link.imartins.imb.br"
 SITE = "https://imartins.imb.br"
+PAGINA_SELECAO = SITE + "/selecao?c="
+IMAGEM_SELECAO = f"https://{DOMINIO}/midia/selecao/previa.jpg"
 RESERVADOS = {".git", ".github", "CNAME", ".nojekyll", "links.json", "gerar.py",
               "README.md", "index.html", "404.html", "midia"}
 SLUG_OK = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
@@ -26,7 +35,7 @@ PAGINA = """<!DOCTYPE html>
 <meta property="og:title" content="{titulo}">
 <meta property="og:description" content="{descricao}">
 <meta property="og:url" content="https://{dominio}/{slug}">
-<meta http-equiv="refresh" content="0; url={url}">
+{og_imagem}<meta http-equiv="refresh" content="0; url={url}">
 <link rel="canonical" href="{url}">
 <script>location.replace({url_js});</script>
 <style>body{{font-family:system-ui,sans-serif;background:#fff;color:#222;display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0;text-align:center}}a{{color:#e8641b;font-weight:600}}</style>
@@ -42,11 +51,26 @@ def pagina(slug, dados):
     url = dados["url"]
     if not url.startswith(("https://", "http://")):
         raise ValueError(f"{slug}: url precisa começar com https://")
+    cliente = (dados.get("cliente") or "").strip()
+    og_imagem = ""
+    if cliente:
+        if " " in cliente:
+            raise ValueError(f"{slug}: em 'cliente' vai só o primeiro nome")
+        og_imagem = (f'<meta property="og:image" content="{IMAGEM_SELECAO}">\n'
+                     '<meta property="og:image:width" content="1200">\n'
+                     '<meta property="og:image:height" content="630">\n'
+                     '<meta name="twitter:card" content="summary_large_image">\n')
+        dados = dict(dados, titulo=dados.get("titulo") or f"{cliente}, sua seleção de imóveis · iMartins")
+    if dados.get("pagina"):
+        if not url.startswith(SITE + "/"):
+            raise ValueError(f"{slug}: com 'pagina', a url precisa ser uma busca do site")
+        url = PAGINA_SELECAO + slug
     return PAGINA.format(
         titulo=html.escape(dados.get("titulo") or "iMartins Imobiliária"),
         descricao=html.escape(dados.get("descricao") or "iMartins Imobiliária · Araguari/MG"),
         dominio=DOMINIO,
         slug=slug,
+        og_imagem=og_imagem,
         url=html.escape(url, quote=True),
         url_js=json.dumps(url),
     )
@@ -94,7 +118,8 @@ a{{display:inline-block;margin:8px;padding:14px 22px;border-radius:10px;text-dec
 
     print(f"{len(links)} links gerados:")
     for slug, dados in sorted(links.items()):
-        print(f"  https://{DOMINIO}/{slug}  ->  {dados['url']}")
+        destino = PAGINA_SELECAO + slug if dados.get("pagina") else dados["url"]
+        print(f"  https://{DOMINIO}/{slug}  ->  {destino}")
 
 
 if __name__ == "__main__":
