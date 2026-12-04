@@ -1,6 +1,6 @@
 {
   "_leia": "Lista de links curtos. Cada chave vira link.imartins.imb.br/<chave>. Depois de editar, rode: python3 gerar.py",
-  "_regra": "Link novo com o mesmo destino de um link já existente substitui o anterior: apagar o antigo da lista (pedido do Lemuel, 04/12/2026).",
+  "_regra": "Link novo com o mesmo destino de um link já existente substitui o anterior: apagar o antigo da lista (pedido do Lemuel, 04/12/2026). Link de cliente (com \"cliente\" e \"criado\") vale 30 dias: o gerar.py apaga os vencidos sozinho.",
   "whatsapp": {
     "url": "https://wa.me/5534988975948",
     "titulo": "Fale com a iMartins no WhatsApp",
@@ -33,5 +33,13 @@
     "cliente": "Jordane",
     "pagina": true,
     "criado": "2026-12-04"
+  },
+  "dhiego-maffei": {
+    "cliente": "Dhiego",
+    "pagina": true,
+    "criado": "2026-12-04",
+    "url": "https://imartins.imb.br/comprar/casa/araguari-mg?minValue=900.000%2C00&maxValue=1.200.000%2C00&by_type_or_subtype_slug%5B0%5D=casa&sort=-created_at%2Cid&limit=21",
+    "titulo": "Dhiego, sua seleção de casas · iMartins",
+    "descricao": "Casas de R$ 900 mil a R$ 1,2 milhão em Araguari. Toque para ver."
   }
 }

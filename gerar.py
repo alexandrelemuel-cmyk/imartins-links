@@ -4,9 +4,12 @@
 Campos de cada link: url (obrigatório), titulo e descricao (prévia do WhatsApp).
 Links de seleção para cliente:
   cliente  primeiro nome (sem sobrenome). Liga a prévia com imagem da marca.
+  criado   data AAAA-MM-DD. Link de cliente com mais de 30 dias é apagado sozinho
+           da lista quando este script roda (regra do Lemuel, 04/12/2026).
   pagina   true = em vez de abrir a busca, abre imartins.imb.br/selecao?c=<link>,
            a página que cumprimenta o cliente e lista os imóveis da busca em "url".
 """
+import datetime
 import html
 import json
 import re
@@ -20,6 +23,7 @@ PAGINA_SELECAO = SITE + "/selecao?c="
 IMAGEM_SELECAO = f"https://{DOMINIO}/midia/selecao/previa.jpg"
 RESERVADOS = {".git", ".github", "CNAME", ".nojekyll", "links.json", "gerar.py",
               "README.md", "index.html", "404.html", "midia"}
+VALIDADE_DIAS = 30
 SLUG_OK = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 
 PAGINA = """<!DOCTYPE html>
@@ -77,8 +81,17 @@ def pagina(slug, dados):
 
 
 def main():
-    links = json.loads((RAIZ / "links.json").read_text(encoding="utf-8"))
-    links = {k: v for k, v in links.items() if not k.startswith("_")}
+    bruto = json.loads((RAIZ / "links.json").read_text(encoding="utf-8"))
+    hoje = datetime.date.today()
+    vencidos = [k for k, v in bruto.items()
+                if isinstance(v, dict) and v.get("cliente") and v.get("criado")
+                and (hoje - datetime.date.fromisoformat(v["criado"])).days > VALIDADE_DIAS]
+    for k in vencidos:
+        del bruto[k]
+    if vencidos:
+        (RAIZ / "links.json").write_text(json.dumps(bruto, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print("Links de cliente vencidos, apagados:", ", ".join(vencidos))
+    links = {k: v for k, v in bruto.items() if not k.startswith("_")}
 
     for slug in links:
         if not SLUG_OK.match(slug):
