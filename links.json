@@ -21,12 +21,12 @@
     "titulo": "Imóveis para alugar em Araguari · iMartins",
     "descricao": "Casas e apartamentos para alugar em Araguari/MG. Fale com a iMartins."
   },
-  "ap-acima-600": {
+  "apes-francis": {
     "url": "https://imartins.imb.br/comprar/apartamento/araguari-mg?minValue=600.000%2C00&by_type_or_subtype_slug%5B0%5D=apartamento&sort=-created_at%2Cid&offset=1&limit=21&typeArea=private_area&floorComparision=equals",
     "titulo": "Apartamentos à venda em Araguari",
     "descricao": "Seleção da iMartins Imobiliária · Araguari/MG"
   },
-  "ap-200-350": {
+  "jordane-ferraresso": {
     "url": "https://imartins.imb.br/comprar/apartamento/araguari-mg?minValue=200.000%2C00&maxValue=350.000%2C00&by_type_or_subtype_slug%5B0%5D=apartamento&sort=-created_at%2Cid&limit=21&typeArea=private_area&floorComparision=equals",
     "titulo": "Apartamentos à venda em Araguari",
     "descricao": "Seleção da iMartins Imobiliária · Araguari/MG"
