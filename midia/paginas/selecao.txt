@@ -1,0 +1,317 @@
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+.WrapperSite header,.WrapperSite footer,body>nav,#imv-bolha,#imv-modal{display:none!important}
+#ims{--or:#F17100;--sf:#FFB063;--bd:rgba(255,255,255,.18);--tx:rgba(255,255,255,.74);position:relative;overflow:hidden;font-family:Poppins,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#fff;line-height:1.45;background:#120C09;min-height:100vh;padding:0 18px 44px;box-sizing:border-box;width:100%;-webkit-font-smoothing:antialiased}
+#ims *{box-sizing:border-box}
+#ims a{color:inherit;text-decoration:none}
+#ims p,#ims h1,#ims h2,#ims h3{margin:0;padding:0;color:inherit;font-family:inherit}
+#ims .bg{position:absolute;left:0;top:0;width:100%;height:560px;background:url(https://link.imartins.imb.br/midia/bio/fachada.jpg) center 30%/cover no-repeat;filter:blur(34px) saturate(140%);transform:scale(1.25);opacity:.58;-webkit-mask-image:linear-gradient(#000 30%,transparent);mask-image:linear-gradient(#000 30%,transparent)}
+#ims .o{position:absolute;border-radius:50%;filter:blur(90px);pointer-events:none}
+#ims .o1{width:420px;height:420px;background:#F17100;opacity:.42;top:-120px;right:-180px}
+#ims .o2{width:380px;height:380px;background:#B8321A;opacity:.34;top:520px;left:-220px}
+#ims .w{position:relative;z-index:1;max-width:1120px;margin:0 auto;padding-top:26px}
+
+#ims .glass{background:linear-gradient(140deg,rgba(255,255,255,.15),rgba(255,255,255,.05));border:1px solid var(--bd);-webkit-backdrop-filter:blur(22px) saturate(150%);backdrop-filter:blur(22px) saturate(150%);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 22px 44px -26px rgba(0,0,0,.7)}
+
+#ims .top{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+#ims .marca{display:block;width:132px;line-height:0}
+#ims .marca svg{display:block;width:100%;height:auto}
+#ims .nota{display:inline-flex;align-items:center;gap:7px;padding:8px 14px 8px 11px;border-radius:999px;font-size:12.5px;color:var(--tx);white-space:nowrap}
+#ims .nota svg{width:15px;height:15px;flex:none}
+#ims .nota b{color:#fff;font-weight:600}
+
+#ims .hero{padding:58px 0 34px;max-width:760px}
+#ims .rotulo{font-size:11.5px;font-weight:400;letter-spacing:.3em;text-transform:uppercase;color:var(--tx)}
+#ims h1{font-size:clamp(31px,7.2vw,54px);font-weight:500;letter-spacing:-.022em;line-height:1.1;margin-top:16px;text-wrap:balance}
+#ims h1 em{font-style:normal;color:var(--sf)}
+#ims .linha{display:block;width:54px;height:3px;border-radius:3px;background:var(--or);margin:24px 0 20px}
+#ims .sub{font-size:16px;color:var(--tx);max-width:560px}
+#ims .sub b{color:#fff;font-weight:500}
+#ims .ass{margin-top:18px;font-size:13px;color:rgba(255,255,255,.56)}
+#ims .ass b{color:rgba(255,255,255,.86);font-weight:500}
+
+#ims .grade{display:grid;grid-template-columns:1fr;gap:18px}
+@media (min-width:640px){#ims .grade{grid-template-columns:1fr 1fr}}
+@media (min-width:1000px){#ims .grade{grid-template-columns:1fr 1fr 1fr;gap:22px}#ims{padding-left:28px;padding-right:28px}}
+
+#ims .c{display:flex;flex-direction:column;border-radius:24px;overflow:hidden;transition:transform .25s ease,border-color .25s ease}
+#ims .c .f{position:relative;display:block;aspect-ratio:4/3;background:rgba(255,255,255,.06);overflow:hidden}
+#ims .c .f img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
+#ims .c .tarja{position:absolute;left:12px;top:12px;padding:5px 11px;border-radius:999px;font-size:11.5px;font-weight:500;color:#fff;background:rgba(18,12,9,.55);border:1px solid rgba(255,255,255,.28);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+#ims .c .b{display:flex;flex-direction:column;flex:1;padding:16px 18px 18px}
+#ims .c .loc{font-size:12.5px;color:var(--sf)}
+#ims .c h3{font-size:16px;font-weight:500;line-height:1.3;letter-spacing:-.01em;margin-top:5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#ims .c .car{font-size:13px;color:var(--tx);margin-top:8px}
+#ims .c .pe{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-top:auto;padding-top:14px}
+#ims .c .pr{font-size:21px;font-weight:600;letter-spacing:-.015em}
+#ims .c .ref{font-size:12px;color:rgba(255,255,255,.5)}
+#ims .c .ac{display:flex;gap:8px;margin-top:14px}
+#ims .c .ac a{flex:1;white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:0 12px;border-radius:14px;font-size:13.5px;font-weight:500;text-align:center;transition:background .2s ease,border-color .2s ease}
+#ims .c .ver{flex:0 0 auto!important;padding:0 18px!important;border:1px solid rgba(255,255,255,.26);background:rgba(255,255,255,.06)}
+#ims .c .int{background:var(--or);color:#fff;border:1px solid var(--or)}
+#ims .c .int svg{width:16px;height:16px;flex:none}
+@media (hover:hover){
+#ims .c:hover{transform:translateY(-3px);border-color:rgba(255,255,255,.34)}
+#ims .c:hover .f img{transform:scale(1.04)}
+#ims .c .ver:hover{background:rgba(255,255,255,.14)}
+#ims .c .int:hover{background:#ff8112}
+}
+#ims a:focus-visible,#ims button:focus-visible{outline:2px solid var(--sf);outline-offset:3px}
+
+#ims .sk{border-radius:24px;overflow:hidden}
+#ims .sk i{display:block;background:rgba(255,255,255,.07)}
+#ims .sk .a{aspect-ratio:4/3}
+#ims .sk .l{height:14px;border-radius:7px;margin:16px 18px 0}
+#ims .sk .l.s{width:45%}
+#ims .sk .l.e{height:44px;border-radius:14px;margin-bottom:18px}
+@keyframes imsp{50%{opacity:.5}}
+#ims .sk{animation:imsp 1.4s ease-in-out infinite}
+
+#ims .aviso{grid-column:1/-1;border-radius:24px;padding:26px 22px;font-size:15px;color:var(--tx)}
+#ims .aviso b{display:block;color:#fff;font-weight:500;font-size:18px;margin-bottom:6px}
+
+#ims .mais{text-align:center;margin-top:26px}
+#ims .mais button{font:inherit;font-size:14.5px;font-weight:500;color:#fff;cursor:pointer;min-height:48px;padding:0 26px;border-radius:999px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.07)}
+#ims .mais button[disabled]{opacity:.55;cursor:default}
+
+#ims .cta{margin-top:44px;border-radius:28px;padding:30px 24px;display:grid;gap:22px;align-items:center}
+#ims .cta h2{font-size:clamp(22px,4.6vw,30px);font-weight:500;letter-spacing:-.02em;line-height:1.15}
+#ims .cta p{font-size:15px;color:var(--tx);margin-top:8px;max-width:520px}
+#ims .cta .bt{display:grid;gap:10px}
+#ims .wa{display:flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 24px;border-radius:16px;background:var(--or);color:#fff;font-size:15.5px;font-weight:500}
+#ims .wa svg{width:21px;height:21px;flex:none}
+#ims .todos{display:flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border-radius:16px;border:1px solid rgba(255,255,255,.26);font-size:14.5px;color:rgba(255,255,255,.9)}
+@media (min-width:860px){#ims .cta{grid-template-columns:1fr auto;padding:38px 40px}#ims .cta .bt{min-width:300px}}
+
+#ims .pe2{margin-top:34px;text-align:center;font-size:12.5px;color:rgba(255,255,255,.5);line-height:1.7}
+#ims .pe2 .v{display:block;margin-top:6px;font-size:14px;color:rgba(255,255,255,.82)}
+#ims .pe2 .v b{color:var(--sf);font-weight:500}
+
+@media (prefers-reduced-motion:reduce){#ims .sk{animation:none}#ims .c,#ims .c .f img{transition:none}}
+</style>
+<div id="ims"><i class="bg"></i><i class="o o1"></i><i class="o o2"></i><div class="w">
+<div class="top">
+<a class="marca" href="/" aria-label="iMartins Negócios Imobiliários, página inicial"><svg xmlns="http://www.w3.org/2000/svg" viewBox="54 54 667.5 109" aria-hidden="true"><path fill="#F17100" d="M54,161.62V90.82H69.72v70.8ZM69.79,76.37H54.07V60.66H69.79Z"/><path fill="#fff" d="M185.12,55.42H202.4v106.2H186.25v-83L147,137.83l-38.8-59.19v83H92V55.42h17.41l37.81,56.21ZM300.24,161.62l-8.07-21.39H240.34l-8.21,21.39h-17.7l42.62-106.2h18.27l42.62,106.2Zm-54.8-35h41.49L266.26,72.12ZM378.26,114.18l26.34,47.44H386.33l-24.5-46.45H346.4v46.45H330.12V55.42H371a29.32,29.32,0,0,1,21.52,8.92,29.63,29.63,0,0,1,8.92,21.8,27.4,27.4,0,0,1-6.58,18.27A28.38,28.38,0,0,1,378.26,114.18ZM346.4,101.86h24.21a15.31,15.31,0,0,0,11.33-4.74,15.65,15.65,0,0,0,4.67-11.4,15.94,15.94,0,0,0-16-16H346.4ZM484,55.42v14.3H455.71v91.9H439.57V69.72H411.25V55.42ZM499,161.62V55.42h16.29v106.2ZM611.33,55.42h16.14v106.2H611.33l-59.9-80.86v80.86H535.15V55.42h16.14l60,80.85ZM683.83,163a52.18,52.18,0,0,1-24-5.66,43.63,43.63,0,0,1-17.2-15l11.75-11.75A25.17,25.17,0,0,0,665.91,143a37.43,37.43,0,0,0,18.48,4.61q9.21,0,14.66-3.54t5.59-10.77a17.23,17.23,0,0,0-1.84-8.07,17.5,17.5,0,0,0-5.95-6.3,52.43,52.43,0,0,0-7.57-4.32q-3.48-1.55-9.7-4-4.53-1.69-6.45-2.48t-5.94-2.62a39.7,39.7,0,0,1-6-3.18c-1.27-.9-2.86-2.13-4.74-3.69a17,17,0,0,1-4.11-4.6,31.69,31.69,0,0,1-2.34-5.45A21.32,21.32,0,0,1,649,81.89Q649,69,658.55,61.5T682.83,54q25.35,0,38.66,15.43l-10.9,10.91q-8.22-12.47-27.33-12.46-7.93,0-12.82,3.32a10.75,10.75,0,0,0-4.88,9.42,10.08,10.08,0,0,0,1.27,4.89,14.9,14.9,0,0,0,3,3.89,26.660,26.660,0,0,0,5,3.4,56.08,56.08,0,0,0,5.74,2.83l6.8,2.83c4.24,1.7,7.48,3.05,9.69,4a90.64,90.64,0,0,1,8.71,4.67,34.36,34.36,0,0,1,8.15,6.3,31.11,31.11,0,0,1,5,8.07,26.72,26.72,0,0,1,2.2,10.91q0,15.28-10.27,22.93T683.83,163Z"/></svg></a>
+<a class="nota glass" href="https://www.google.com/maps/search/?api=1&query=iMartins+Neg%C3%B3cios+Imobili%C3%A1rios+Araguari" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#FFC233" d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><span><b>4,9</b> no Google · mais de 500 avaliações</span></a>
+</div>
+<div class="hero">
+<p class="rotulo">Seleção para você</p>
+<h1 id="ims-t">Separei estes imóveis para você.</h1>
+<i class="linha"></i>
+<p class="sub" id="ims-s">Buscando os imóveis no nosso site…</p>
+<p class="ass"><b>Lemuel Martins</b> · corretor de imóveis, CRECI/MG 41.128</p>
+</div>
+<div class="grade" id="ims-g" aria-live="polite"></div>
+<div class="mais"><button type="button" id="ims-m" hidden>Mostrar mais imóveis</button></div>
+<div class="cta glass">
+<div><h2>Não achou o que procurava?</h2><p>Me conte o que é importante para você. Eu procuro e envio só o que faz sentido.</p></div>
+<div class="bt">
+<a class="wa" id="ims-w" href="https://wa.me/5534988975948" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.2a9.8 9.8 0 0 0-8.4 14.85L2.2 21.8l4.9-1.3A9.8 9.8 0 1 0 12 2.2zm0 1.8a8 8 0 1 1-4.1 14.87l-.3-.17-2.85.75.76-2.78-.19-.3A8 8 0 0 1 12 4zm-3.3 3.9c-.2 0-.5.07-.76.36-.26.29-1 1-1 2.4s1.02 2.78 1.17 2.97c.14.19 2 3.2 4.95 4.36 2.45.97 2.95.78 3.48.73.53-.05 1.72-.7 1.96-1.38.24-.68.24-1.26.17-1.38-.07-.12-.26-.19-.55-.34-.29-.15-1.72-.85-1.98-.95-.27-.1-.46-.15-.65.15-.19.29-.75.95-.92 1.14-.17.19-.34.22-.63.07-.29-.15-1.23-.45-2.34-1.44-.86-.77-1.45-1.72-1.62-2.01-.17-.29-.02-.45.13-.59.13-.13.29-.34.44-.51.15-.17.19-.29.29-.48.1-.19.05-.36-.02-.51-.07-.15-.64-1.58-.89-2.16-.23-.56-.47-.48-.65-.49z"/></svg>Falar no WhatsApp</a>
+<a class="todos" href="/">Ver todos os imóveis da iMartins</a>
+</div>
+</div>
+<p class="pe2">iMartins Negócios Imobiliários · CRECI PJ 8334 · Araguari/MG<span class="v">Viva o seu <b>melhor.</b></span></p>
+</div></div>
+<script>
+(function () {
+  var LINKS = 'https://link.imartins.imb.br/links.json';
+  var SITE = 'https://imartins.imb.br';
+  var WA = 'https://wa.me/5534988975948?text=';
+  var PADRAO = '/comprar/imoveis/araguari-mg?sort=-created_at%2Cid&limit=21';
+  var raiz = document.getElementById('ims');
+  if (!raiz) return;
+  var elT = document.getElementById('ims-t'), elS = document.getElementById('ims-s'),
+      elG = document.getElementById('ims-g'), elM = document.getElementById('ims-m'),
+      elW = document.getElementById('ims-w');
+  var nome = '', busca = PADRAO, pagina = 1, paginas = 1, total = 0;
+
+  var meta = document.createElement('meta');
+  meta.name = 'robots'; meta.content = 'noindex, nofollow';
+  document.head.appendChild(meta);
+
+  var TIPOS = {
+    apartamento: ['apartamento', 'apartamentos', 'estes'],
+    casa: ['casa', 'casas', 'estas'],
+    terreno: ['terreno', 'terrenos', 'estes'],
+    sobrado: ['sobrado', 'sobrados', 'estes'],
+    chacara: ['chácara', 'chácaras', 'estas'],
+    comercial: ['imóvel comercial', 'imóveis comerciais', 'estes']
+  };
+  var GERAL = ['imóvel', 'imóveis', 'estes'];
+
+  function el(tag, cls, txt) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (txt != null) e.textContent = txt;
+    return e;
+  }
+  function numero(s) {
+    var n = parseFloat(String(s || '').replace(/\./g, '').replace(',', '.'));
+    return isFinite(n) && n > 0 ? n : 0;
+  }
+  function reais(v) {
+    if (v >= 1e6) {
+      var m = (Math.round(v / 1e4) / 100).toString().replace('.', ',');
+      return 'R$ ' + m + (v < 2e6 ? ' milhão' : ' milhões');
+    }
+    if (v >= 1000 && v % 1000 === 0) return 'R$ ' + (v / 1000) + ' mil';
+    return 'R$ ' + Math.round(v).toLocaleString('pt-BR');
+  }
+  function lerBusca() {
+    var u = new URL(busca, location.origin);
+    var partes = u.pathname.split('/');
+    return {
+      aluguel: partes[1] === 'alugar',
+      tipo: TIPOS[partes[2]] || GERAL,
+      araguari: /araguari/.test(u.pathname),
+      min: numero(u.searchParams.get('minValue')),
+      max: numero(u.searchParams.get('maxValue'))
+    };
+  }
+  function titulo() {
+    var b = lerBusca();
+    elT.textContent = '';
+    if (nome) {
+      var em = el('em', '', nome);
+      elT.appendChild(em);
+      elT.appendChild(document.createTextNode(', separei ' + b.tipo[2] + ' ' + b.tipo[1] + ' para você.'));
+      document.title = nome + ', sua seleção de ' + b.tipo[1] + ' · iMartins';
+    } else {
+      elT.textContent = 'Separei ' + b.tipo[2] + ' ' + b.tipo[1] + ' para você.';
+    }
+    var msg = 'Olá! ' + (nome ? 'Sou ' + nome + '. ' : '') + 'Vi a minha seleção de ' + b.tipo[1] +
+      ' no site da iMartins e quero ajuda para encontrar o ideal.';
+    elW.href = WA + encodeURIComponent(msg);
+  }
+  function resumo() {
+    var b = lerBusca();
+    var faixa = b.min && b.max ? ', de ' + reais(b.min) + ' a ' + reais(b.max)
+      : b.min ? ', a partir de ' + reais(b.min)
+      : b.max ? ', até ' + reais(b.max) : '';
+    elS.textContent = '';
+    elS.appendChild(el('b', '', total + ' ' + (total === 1 ? b.tipo[0] : b.tipo[1])));
+    elS.appendChild(document.createTextNode(' ' + (b.aluguel ? 'para alugar' : 'à venda') +
+      (b.araguari ? ' em Araguari' : '') + faixa + '. A lista é atualizada na hora, direto do nosso site.'));
+  }
+  function esqueleto(n) {
+    for (var i = 0; i < n; i++) {
+      var s = el('div', 'sk glass');
+      s.appendChild(el('i', 'a')); s.appendChild(el('i', 'l')); s.appendChild(el('i', 'l s')); s.appendChild(el('i', 'l e'));
+      elG.appendChild(s);
+    }
+  }
+  function limpaEsqueleto() {
+    var s = elG.querySelectorAll('.sk');
+    for (var i = 0; i < s.length; i++) s[i].remove();
+  }
+  function aviso(forte, texto) {
+    var a = el('div', 'aviso glass');
+    a.appendChild(el('b', '', forte));
+    a.appendChild(document.createTextNode(texto));
+    elG.appendChild(a);
+  }
+  function caracteristicas(p) {
+    var r = p.rooms || {}, a = p.areas || {}, o = [];
+    function q(k, um, varios) {
+      var v = r[k] && +r[k].value;
+      if (v > 0) o.push(v + ' ' + (v === 1 ? um : varios));
+    }
+    q('bedroom', 'quarto', 'quartos'); q('suite', 'suíte', 'suítes'); q('garage', 'vaga', 'vagas');
+    var ar = a.primary_area || a.built_area;
+    if (ar && numero(ar.value)) o.push(String(ar.value).replace(/,00$/, '') + ' ' + (ar.measure || 'm²'));
+    return o.join(' · ');
+  }
+  function cartao(p) {
+    var link = '/imovel/' + String(p.url || '').replace(/^\/+/, '');
+    var nomeImovel = p.title_formatted || p.meta_title || 'Imóvel';
+    var c = el('article', 'c glass');
+    var f = el('a', 'f'); f.href = link;
+    var img0 = p.images && p.images[0] && p.images[0].file_url;
+    var src = img0 && (img0.medium || img0.large);
+    if (src && /^https:\/\//.test(src)) {
+      var im = el('img'); im.loading = 'lazy'; im.decoding = 'async'; im.alt = nomeImovel; im.src = src;
+      f.appendChild(im);
+    }
+    if (p.stripe_text && p.stripe_text !== 'Indefinido') f.appendChild(el('span', 'tarja', p.stripe_text));
+    c.appendChild(f);
+    var b = el('div', 'b');
+    b.appendChild(el('p', 'loc', String((p.address && p.address.formatted) || '').replace(' - ', ' · ')));
+    var h = el('h3'); var ha = el('a', '', nomeImovel); ha.href = link; h.appendChild(ha); b.appendChild(h);
+    var car = caracteristicas(p); if (car) b.appendChild(el('p', 'car', car));
+    var pe = el('div', 'pe');
+    pe.appendChild(el('b', 'pr', String(p.price || 'Consulte').replace(/^R\$\s*/, 'R$ ')));
+    if (p.reference) pe.appendChild(el('span', 'ref', 'Ref. ' + p.reference));
+    b.appendChild(pe);
+    var ac = el('div', 'ac');
+    var ver = el('a', 'ver', 'Ver fotos'); ver.href = link; ac.appendChild(ver);
+    var it = el('a', 'int'); it.target = '_blank'; it.rel = 'noopener';
+    it.href = WA + encodeURIComponent('Olá! ' + (nome ? 'Sou ' + nome + '. ' : '') + 'Tenho interesse no imóvel ref. ' +
+      (p.reference || '') + ' (' + nomeImovel + '), que vi na minha seleção da iMartins.');
+    it.innerHTML = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.2a9.8 9.8 0 0 0-8.4 14.85L2.2 21.8l4.9-1.3A9.8 9.8 0 1 0 12 2.2zm0 1.8a8 8 0 1 1-4.1 14.87l-.3-.17-2.85.75.76-2.78-.19-.3A8 8 0 0 1 12 4z"/></svg>';
+    it.appendChild(document.createTextNode('Tenho interesse'));
+    ac.appendChild(it); b.appendChild(ac);
+    c.appendChild(b);
+    return c;
+  }
+  function carregar() {
+    var u = new URL(busca, location.origin);
+    u.searchParams.set('offset', pagina);
+    if (!u.searchParams.get('limit')) u.searchParams.set('limit', '21');
+    return fetch(u.pathname + u.search, { credentials: 'omit' })
+      .then(function (r) { if (!r.ok) throw new Error('http ' + r.status); return r.text(); })
+      .then(function (h) {
+        var m = h.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/);
+        var P = JSON.parse(m[1]).props.initialState.properties;
+        var pg = (P.meta && P.meta.pagination) || {};
+        total = +pg.total || (P.data || []).length;
+        paginas = +pg.total_pages || 1;
+        return P.data || [];
+      });
+  }
+  function mostrar() {
+    elM.disabled = true;
+    esqueleto(pagina === 1 ? 6 : 3);
+    carregar().then(function (lista) {
+      limpaEsqueleto();
+      if (pagina === 1 && !lista.length) {
+        elT.textContent = (nome ? nome + ', ainda' : 'Ainda') + ' não encontrei o imóvel ideal.';
+        elS.textContent = 'No momento não há imóveis nessa faixa no site.';
+        aviso('Vou procurar para você.', 'Novos imóveis entram toda semana. Me chame no WhatsApp e eu aviso assim que aparecer um que combine.');
+      } else {
+        for (var i = 0; i < lista.length; i++) elG.appendChild(cartao(lista[i]));
+        resumo();
+      }
+      elM.hidden = pagina >= paginas;
+      elM.disabled = false;
+    }).catch(function () {
+      limpaEsqueleto();
+      elM.hidden = true;
+      elS.textContent = 'Não consegui carregar a lista agora.';
+      aviso('Abra a busca direto no site.', '');
+      var a = el('a', 'todos', 'Ver os imóveis no site'); a.href = busca; a.style.marginTop = '14px';
+      elG.lastChild.appendChild(a);
+    });
+  }
+  elM.addEventListener('click', function () { pagina++; mostrar(); });
+
+  function iniciar() { titulo(); mostrar(); }
+  var slug = (new URLSearchParams(location.search).get('c') || '').toLowerCase().replace(/[^a-z0-9-]/g, '');
+  esqueleto(0);
+  if (!slug) return iniciar();
+  fetch(LINKS, { cache: 'no-cache', credentials: 'omit' })
+    .then(function (r) { return r.json(); })
+    .then(function (L) {
+      var e = Object.prototype.hasOwnProperty.call(L, slug) ? L[slug] : null;
+      if (e && typeof e.url === 'string' && e.url.indexOf(SITE + '/') === 0) {
+        var caminho = e.url.slice(SITE.length);
+        if (/^\/(comprar|alugar)\//.test(caminho)) {
+          busca = caminho;
+          nome = String(e.cliente || '').replace(/[<>]/g, '').slice(0, 30);
+        }
+      }
+    })
+    .catch(function () {})
+    .then(iniciar);
+})();
+</script>
