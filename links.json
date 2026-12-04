@@ -49,5 +49,13 @@
     "url": "https://imartins.imb.br/comprar/casa/araguari-mg?minValue=350.000%2C00&maxValue=550.000%2C00&by_type_or_subtype_slug%5B0%5D=casa&sort=-created_at%2Cid&limit=21",
     "titulo": "Adelson, sua seleção de casas · iMartins",
     "descricao": "Casas de R$ 350 mil a R$ 550 mil em Araguari. Toque para ver."
+  },
+  "francielle": {
+    "cliente": "Francielle",
+    "pagina": true,
+    "criado": "2026-12-04",
+    "url": "https://imartins.imb.br/comprar/casa/araguari-mg+araguari-mg-rosario+araguari-mg-centro+araguari-mg-miranda+araguari-mg-industrial+araguari-mg-goias+araguari-mg-goias-parte-alta?minValue=500.000%2C00&maxValue=1.200.000%2C00&by_type_or_subtype_slug%5B0%5D=casa&sort=-created_at%2Cid&limit=21",
+    "titulo": "Francielle, sua seleção de casas · iMartins",
+    "descricao": "Casas de R$ 500 mil a R$ 1,2 milhão no Rosário, Centro, Miranda, Industrial e Goiás. Toque para ver."
   }
 }
