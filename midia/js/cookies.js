@@ -20,7 +20,7 @@
   window.__imxCk = true;
 
   var GA = 'G-X0HZWQMXWT';
-  var TEXTO = 'Usamos cookies do Google Analytics para medir as visitas e melhorar o site.';
+  var TEXTO = 'Ajude a iMartins a manter uma experi\u00eancia premium no site: aceite os cookies de medi\u00e7\u00e3o do Google Analytics.';
   var LINK = 'Política de privacidade';
   var POLITICA = '/politica-privacidade';
   var NAO_TXT = 'Recusar';

@@ -4,12 +4,49 @@
   "build": "tON1jqhpmoSnxvPmYJS_i",
   "avisoDeCookiesDoTecimobLigado": false,
   "scriptsPendentes": 0,
-  "blocos": [[1, 1303], [3, 83], [1, 84], [1, 82], [3, 82], [1, 927], [3, 3386], [1, 3638], [1, 216]],
+  "blocos": [
+    [
+      1,
+      1303
+    ],
+    [
+      3,
+      83
+    ],
+    [
+      1,
+      84
+    ],
+    [
+      1,
+      82
+    ],
+    [
+      3,
+      82
+    ],
+    [
+      1,
+      927
+    ],
+    [
+      3,
+      3386
+    ],
+    [
+      1,
+      3638
+    ],
+    [
+      1,
+      216
+    ]
+  ],
   "arquivos": {
     "css/topo-vidro.css": 22090,
     "js/site-extras.js": 7671,
     "js/seo-titulos.js": 11818,
-    "js/cookies.js": 10294,
+    "js/cookies.js": 10342,
     "video-flutuante.js": 9742,
     "fala-previa.mp4": 102901
   },
