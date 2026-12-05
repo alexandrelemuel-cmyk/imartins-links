@@ -65,5 +65,13 @@
     "url": "https://imartins.imb.br/comprar/casa/araguari-mg+araguari-mg-industrial+araguari-mg-centro+araguari-mg-goias+araguari-mg-goias-parte-alta?minValue=400.000%2C00&maxValue=650.000%2C00&by_type_or_subtype_slug%5B0%5D=casa&sort=-created_at%2Cid&limit=21",
     "titulo": "Ednaldo, sua seleção de casas · iMartins",
     "descricao": "Casas de R$ 400 mil a R$ 650 mil no Industrial, Centro e Goiás. Toque para ver."
+  },
+  "laurieli": {
+    "cliente": "Laurieli",
+    "pagina": true,
+    "criado": "2026-12-05",
+    "url": "https://imartins.imb.br/comprar/imoveis/araguari-mg+araguari-mg-bela-vista+araguari-mg-jardim-milenium+araguari-mg-parque-flamboyants+araguari-mg-aeroporto+araguari-mg-bosque+araguari-mg-amorim+araguari-mg-jardim-milani+araguari-mg-bonanza?minValue=300.000%2C00&maxValue=450.000%2C00&sort=-created_at%2Cid&limit=21",
+    "titulo": "Laurieli, sua seleção de imóveis · iMartins",
+    "descricao": "Imóveis de R$ 300 mil a R$ 450 mil no Milenium, Flamboyants, Bela Vista, Aeroporto, Bosque, Amorim, Milani e Bonanza. Toque para ver."
   }
 }
