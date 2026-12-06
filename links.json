@@ -73,5 +73,13 @@
     "url": "https://imartins.imb.br/comprar/casa/araguari-mg+araguari-mg-bela-vista+araguari-mg-jardim-milenium+araguari-mg-parque-flamboyants+araguari-mg-aeroporto+araguari-mg-bosque+araguari-mg-amorim+araguari-mg-jardim-milani+araguari-mg-bonanza?minValue=300.000%2C00&maxValue=450.000%2C00&by_type_or_subtype_slug%5B0%5D=casa&sort=-created_at%2Cid&limit=21",
     "titulo": "Laurieli, sua seleção de casas · iMartins",
     "descricao": "Casas de R$ 300 mil a R$ 450 mil no Milenium, Flamboyants, Bela Vista, Aeroporto, Bosque, Amorim, Milani e Bonanza. Toque para ver."
+  },
+  "denise": {
+    "cliente": "Denise",
+    "pagina": true,
+    "criado": "2026-12-06",
+    "url": "https://imartins.imb.br/comprar/casa/araguari-mg?minValue=250.000%2C00&maxValue=350.000%2C00&by_type_or_subtype_slug%5B0%5D=casa&sort=-created_at%2Cid&limit=21&bedrooms=3",
+    "titulo": "Denise, sua seleção de casas · iMartins",
+    "descricao": "Casas com 3 quartos ou mais, de R$ 250 mil a R$ 350 mil em Araguari. Toque para ver."
   }
 }
