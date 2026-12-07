@@ -1,4 +1,5 @@
-/* iMartins - extras do site: titulo (H1) das listagens, selo da nota do Google, contador de fotos e nomes dos botoes de icone.
+/* iMartins - extras do site: titulo (H1) das listagens, selo da nota do Google, contador de fotos, nomes dos botoes de icone
+   e conserto das fotos dos cartoes das paginas de SEO.
    Instalacao no Tecimob: <script defer src="https://link.imartins.imb.br/midia/js/site-extras.js"></script>
    Para atualizar a nota do Google, mude os valores de GOOGLE abaixo e o texto do selo sem script,
    no fim do css/topo-vidro.css (ele aparece para quem ainda nao aceitou os cookies). */
@@ -118,12 +119,55 @@
     wrap.insertBefore(h, wrap.firstChild);
   }
 
+  /* ---------- Fotos dos cartões das páginas de SEO (#iml) ----------
+     Os cartões guardam o endereço da foto do dia em que foram montados. Quando o Tecimob regera as fotos
+     de um anúncio (troca de foto, marca d'água), o endereço antigo some (404). Aqui a foto que falha é
+     trocada pela capa atual do anúncio (og:image da página do imóvel). Enquanto isso, ou se não houver
+     capa, o cartão fica com o fundo neutro, sem ícone de imagem quebrada. Só busca o que quebrou. */
+  var capaFila = [], capaAtivos = 0;
+  function capaCss() {
+    if (document.getElementById('imx-capa-css')) return;
+    var st = document.createElement('style'); st.id = 'imx-capa-css';
+    st.textContent = '.c img.imx-sem-foto{opacity:0}';
+    (document.head || document.documentElement).appendChild(st);
+  }
+  function capaProxima() {
+    while (capaAtivos < 3 && capaFila.length) {
+      capaAtivos++;
+      capaFila.shift()().then(fim, fim);
+    }
+    function fim() { capaAtivos--; capaProxima(); }
+  }
+  function capaConserta(img) {
+    if (img.__imxCapa) return; img.__imxCapa = 1;
+    capaCss(); img.classList.add('imx-sem-foto');
+    var a = img.closest && img.closest('a.c[href]'); if (!a) return;
+    var href = a.getAttribute('href');
+    capaFila.push(function () {
+      return fetch(href, { credentials: 'omit' }).then(function (r) { return r.ok ? r.text() : ''; }).then(function (h) {
+        var m = h.match(/<meta[^>]+property="og:image"[^>]+content="([^"]+)"/) || h.match(/<meta[^>]+content="([^"]+)"[^>]+property="og:image"/);
+        if (!m) return;
+        var u = m[1].replace(/&amp;/g, '&');
+        if (u === img.src) return;
+        img.addEventListener('load', function () { if (img.naturalWidth) img.classList.remove('imx-sem-foto'); });
+        img.src = u;
+      });
+    });
+    capaProxima();
+  }
+  function capaDoCartao(img) { return img && img.tagName === 'IMG' && img.closest && img.closest('#iml a.c'); }
+  document.addEventListener('error', function (e) { if (capaDoCartao(e.target)) capaConserta(e.target); }, true);
+  function capas() {
+    [].forEach.call(document.querySelectorAll('#iml a.c img'), function (i) { if (i.complete && !i.naturalWidth) capaConserta(i); });
+  }
+
   /* So mexe na pagina depois de carregada, para nao atrapalhar a montagem do site pelo Tecimob. */
   function tudo() {
     try { tituloLista(); } catch (e) {}
     try { selos(); } catch (e) {}
     try { fotos(); } catch (e) {}
     try { acessos(); } catch (e) {}
+    try { capas(); } catch (e) {}
   }
   function serie() { [60, 500, 1500, 3500].forEach(function (t) { setTimeout(tudo, t); }); }
   if (document.readyState === 'complete') serie(); else window.addEventListener('load', serie);
