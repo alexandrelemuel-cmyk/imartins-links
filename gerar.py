@@ -22,7 +22,8 @@ SITE = "https://imartins.imb.br"
 PAGINA_SELECAO = SITE + "/selecao?c="
 IMAGEM_SELECAO = f"https://{DOMINIO}/midia/selecao/previa.jpg"
 RESERVADOS = {".git", ".github", "CNAME", ".nojekyll", "links.json", "gerar.py",
-              "README.md", "index.html", "404.html", "midia"}
+              "README.md", "index.html", "404.html", "midia",
+              "premium"}  # premium = página de sites e artes (não é link curto; não apagar)
 VALIDADE_DIAS = 30
 SLUG_OK = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 
@@ -96,6 +97,8 @@ def main():
     for slug in links:
         if not SLUG_OK.match(slug):
             raise SystemExit(f"Nome inválido: '{slug}'. Use só letras minúsculas, números e hífen.")
+        if slug in RESERVADOS:
+            raise SystemExit(f"Nome reservado: '{slug}'. Escolha outro nome para o link.")
 
     # Remove pastas de links que saíram da lista
     for item in RAIZ.iterdir():
