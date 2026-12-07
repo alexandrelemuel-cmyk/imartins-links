@@ -107,7 +107,8 @@ html:not(.anim) .topo::before{display:none}
 .role i{position:relative;display:block;width:1px;height:34px;overflow:hidden;background:rgba(42,41,42,.24)}
 .role i::after{content:"";position:absolute;left:0;top:0;width:1px;height:14px;background:var(--tinta);animation:desce 1.9s cubic-bezier(.65,0,.35,1) infinite}
 @keyframes desce{0%{transform:translateY(-14px)}60%,100%{transform:translateY(34px)}}
-.retrato .apoio{max-width:calc(100vw - 2 * var(--mx) - 104px)}
+.retrato .apoio{max-width:calc(100vw - 2 * var(--mx) - 22px)}
+.retrato .role span{display:none}
 .retrato .sel .nome{right:auto;left:0}
 .baixo .cred,.baixo .sel .nome{display:none}
 .baixo .apoio{max-width:calc(100vw - 2 * var(--mx) - 120px)}
@@ -270,7 +271,7 @@ html:not(.anim) .topo::before{display:none}
 
     <p class="apoio" id="ap1">Você recebe o site no ar, com a sua marca, sem precisar montar nada.</p>
     <p class="apoio" id="ap2">A mesma página se ajusta ao celular, ao tablet e ao computador.</p>
-    <p class="role" id="role" aria-hidden="true">Role para ver<i></i></p>
+    <p class="role" id="role" aria-hidden="true"><span>Role para ver</span><i></i></p>
 
     <p class="cred" id="cred">Artes feitas para a iMartins</p>
     <div class="roda" id="roda">
@@ -447,7 +448,7 @@ function medir() {
   var baixo = !ret && Hs < 520;                      /* celular deitado ou janela muito baixa */
   var mx = Math.max(18, Math.min(58, vw * .04)), topo = ret ? 66 : baixo ? 58 : 84;
   var pe = Math.max(24, Math.min(52, H * .05));      /* distância das frases de apoio até o pé (igual ao CSS) */
-  var bw, bh, fs1, gap, fw, fh, fx, fy, fs2, fs3, b2, sw, sh, esc, pico, ih, iw, k, Ri, RB, folga, y0, linha, bloco, rp, rv, res, sobra;
+  var bw, bh, fs1, gap, fw, fh, fx, fy, fs2, fs3, b2, sw, sh, esc, pico, ih, iw, k, Ri, RB, folga, y0, linha, bloco, rp, rv, res, sobra, so = 0;
 
   palco.classList.toggle('retrato', ret); palco.classList.toggle('baixo', baixo);
   st(palco, '--sb', Math.round(H - Hs) + 'px');
@@ -465,18 +466,19 @@ function medir() {
     p1.style.height = Hs + 'px'; p1.style.paddingTop = '';
     p1.style.setProperty('--vao', f1(gap) + 'px');
   } else {
-    fs1 = Math.min((vw - 2 * mx) / L.b * 100, Hs * .17);
+    fs1 = Math.min((vw - 2 * mx) / L.b * 100, Hs * .15);
     linha = fs1 * .86;
-    res = (ap1.offsetHeight || 74) + pe + 16 + fs1 * .2;   /* frase de apoio, pé e a perna do "p" */
-    bh = Math.max(230, Math.min(Hs - topo - 2 * linha + fs1 * .2 - res, Hs * .6, vw * 1.22)); bw = bh * .48;
-    bloco = 2 * linha + bh - fs1 * .2;
+    res = (ap1.offsetHeight || 50) + pe + 16 + fs1 * .2;   /* frase de apoio, pé e a perna do "p" */
+    so = fs1 * .24;                                         /* quanto o celular entra nas palavras: .16 em "site", .08 em "pronto" */
+    bh = Math.max(230, Math.min(Hs - topo - res - 2 * linha + so, Hs * .6, vw * 1.22)); bw = bh * .48;
+    bloco = 2 * linha + bh - so;
     y0 = topo + Math.max(0, (Hs - topo - res - bloco) / 2);
     p1.style.height = ''; p1.style.paddingTop = f1(y0) + 'px';
-    p1.style.setProperty('--vao', f1(bh - fs1 * .2) + 'px');
+    p1.style.setProperty('--vao', f1(bh - so) + 'px');
   }
   p1.style.fontSize = f2(fs1) + 'px';
   rp = palco.getBoundingClientRect(); rv = vao.getBoundingClientRect();
-  S.hx = ret ? vw / 2 : rv.left - rp.left + rv.width / 2; S.hy = rv.top - rp.top + rv.height / 2;
+  S.hx = ret ? vw / 2 : rv.left - rp.left + rv.width / 2; S.hy = rv.top - rp.top + rv.height / 2 - (ret ? fs1 * .04 : 0);
   S.bw = bw; S.bh = bh; S.bb = bw * .035; S.br0 = bw * .165;
 
   /* 2. moldura de computador e a palavra "responsivo" por trás dela */
@@ -681,7 +683,7 @@ function desenhar(p, agora) {
 function quadro(agora) {
   W.requestAnimationFrame(quadro);
   if (!pronto) return;
-  var dt = Math.min(60, agora - ult), al = alvo();
+  var dt = Math.min(400, agora - ult), al = alvo();
   ult = agora;
   cur += (al - cur) * (1 - Math.exp(-dt / 85));
   if (Math.abs(al - cur) < .0004) cur = al;
