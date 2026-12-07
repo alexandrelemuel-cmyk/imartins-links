@@ -8,8 +8,9 @@ Encurtador de links próprio da iMartins Imobiliária, hospedado no GitHub Pages
 
 **Repositório público:** não use nome de cliente, CPF ou telefone no nome do link nem no título.
 
-## Página `premium/`
+## Página `studio/` (Studio iMartins)
 
-`https://link.imartins.imb.br/premium/` é a página de sites e artes premium (um HTML só, `premium/index.html`, com as imagens e fontes em `premium/a/`).
-Não é link curto: o nome `premium` está em `RESERVADOS` no `gerar.py`, para o gerador não apagar a pasta nem aceitar um link com esse nome.
+`https://link.imartins.imb.br/studio/` é a página do Studio iMartins, que vende site pronto e artes (um HTML só, `studio/index.html`, com as imagens e fontes em `studio/a/`).
+`premium/` é o endereço antigo e só leva para `/studio/`.
+Não são links curtos: os nomes `studio` e `premium` estão em `RESERVADOS` no `gerar.py`, para o gerador não apagar as pastas nem aceitar um link com esses nomes.
 As artes mostradas ali são só as que não têm nome de cliente.
