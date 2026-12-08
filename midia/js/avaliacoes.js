@@ -61,7 +61,14 @@
     '#imrh .sel .est{font-size:16px;display:block}',
     '#imrh .trilho{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 18px;scrollbar-width:none;-webkit-overflow-scrolling:touch}',
     '#imrh .trilho::-webkit-scrollbar{display:none}',
-    '#imrh .trilho .c{flex:0 0 340px;scroll-snap-align:start}',
+    '#imrh .trilho .c{flex:0 0 340px;scroll-snap-align:start;position:relative;margin-top:34px;padding-top:44px;text-align:center}',
+    '#imrh .trilho .c .ft,#imrh .trilho .c .ini{position:absolute;top:-32px;left:50%;margin-left:-32px;width:64px;height:64px;border:3px solid rgba(255,255,255,.55);box-shadow:0 10px 24px -8px rgba(0,0,0,.7);font-size:22px}',
+    '#imrh .trilho .c .ini{background:#5a2e12}',
+    '#imrh .trilho .ce{margin:6px 0 10px}',
+    '#imrh .trilho .rp{text-align:left}',
+    '#imrh .rosto{display:flex;margin-top:8px}',
+    '#imrh .rosto img{width:28px;height:28px;border-radius:50%;object-fit:cover;border:2px solid #120C09;margin-left:-8px;background:#3a2418}',
+    '#imrh .rosto img:first-child{margin-left:0}',
     '#imrh .tx.cort{-webkit-line-clamp:6}',
     '#imrh .pe{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:10px}',
     '#imrh .set{display:flex;gap:8px}',
@@ -89,6 +96,17 @@
     var foto = a.f ? '<img class="ft" src="' + esc(a.f) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML=\'' + ini.replace(/"/g, '&quot;') + '\'">' : ini;
     var longo = a.t.length > limite;
     return '<article class="c"><div class="ca">' + foto + '<div><div class="nm">' + esc(a.n) + '</div><div class="dt">' + quando(a.d) + ' · Google</div></div></div>' +
+      '<div class="ce" aria-label="' + a.e + ' de 5 estrelas">' + estrelas(a.e) + '</div>' +
+      '<p class="tx' + (longo ? ' cort' : '') + '">' + esc(a.t) + '</p>' +
+      (longo ? '<button class="lk" data-ler>Ler tudo</button>' : '') +
+      (a.r ? '<details class="rp"><summary class="lk" style="list-style:none">Resposta da iMartins</summary><b>iMartins</b>' + esc(a.r) + '</details>' : '') +
+      '</article>';
+  }
+  function cartaoTopo(a) {
+    var ini = '<span class="ini">' + esc((a.n || '?').charAt(0)) + '</span>';
+    var foto = a.f ? '<img class="ft" src="' + esc(a.f) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML=\'' + ini.replace(/"/g, '&quot;') + '\'">' : ini;
+    var longo = a.t.length > 240;
+    return '<article class="c">' + foto + '<div class="nm">' + esc(a.n) + '</div><div class="dt">' + quando(a.d) + ' · Google</div>' +
       '<div class="ce" aria-label="' + a.e + ' de 5 estrelas">' + estrelas(a.e) + '</div>' +
       '<p class="tx' + (longo ? ' cort' : '') + '">' + esc(a.t) + '</p>' +
       (longo ? '<button class="lk" data-ler>Ler tudo</button>' : '') +
@@ -135,8 +153,9 @@
     var sec = document.createElement('section');
     sec.id = 'imrh'; sec.className = 'imr'; sec.setAttribute('aria-label', 'Avaliações no Google');
     sec.innerHTML = '<div class="w"><div class="cab"><div><p class="rot">Avaliações no Google</p><h2>O que nossos clientes dizem</h2></div>' +
-      '<div class="sel"><b>' + nota() + '</b><div><span class="est">★★★★★</span><small>' + (dados.total || '') + ' avaliações</small></div></div></div>' +
-      '<div class="trilho" tabindex="0">' + lista.map(function (a) { return cartao(a, 260); }).join('') + '</div>' +
+      '<div class="sel"><b>' + nota() + '</b><div><span class="est">★★★★★</span><small>' + (dados.total || '') + ' avaliações</small>' +
+      '<div class="rosto" aria-hidden="true">' + dados.avaliacoes.filter(function (a) { return a.f; }).slice(NA_INICIAL, NA_INICIAL + 5).map(function (a) { return '<img src="' + esc(a.f) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">'; }).join('') + '</div></div></div></div>' +
+      '<div class="trilho" tabindex="0">' + lista.map(cartaoTopo).join('') + '</div>' +
       '<div class="pe">' + botoesGoogle('<a class="bt p" href="/depoimentos">Ver todas as avaliações</a>') +
       '<div class="set"><button type="button" data-ir="-1" aria-label="Anteriores">‹</button><button type="button" data-ir="1" aria-label="Próximas">›</button></div></div></div>';
     main.insertBefore(sec, alvo);
