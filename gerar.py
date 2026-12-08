@@ -23,7 +23,7 @@ PAGINA_SELECAO = SITE + "/selecao?c="
 IMAGEM_SELECAO = f"https://{DOMINIO}/midia/selecao/previa.jpg"
 RESERVADOS = {".git", ".github", "CNAME", ".nojekyll", "links.json", "gerar.py",
               "README.md", "index.html", "404.html", "midia",
-              "studio", "premium"}  # studio = página do Studio iMartins; premium = endereço antigo, que leva a ela (não são links curtos; não apagar)
+              "studio", "premium", "documentos"}  # studio = página do Studio iMartins; premium = endereço antigo, que leva a ela (não são links curtos; não apagar)
 VALIDADE_DIAS = 30
 SLUG_OK = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 

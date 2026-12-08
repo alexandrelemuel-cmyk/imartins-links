@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Daniela, seu documento está pronto · iMartins</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#120C09">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="iMartins Imobiliária">
+<meta property="og:title" content="Daniela, seu documento está pronto">
+<meta property="og:description" content="Matrícula atualizada do imóvel. Toque para baixar.">
+<meta property="og:image" content="https://link.imartins.imb.br/midia/selecao/previa.jpg">
+<style>
+@font-face{font-family:P;src:url(/studio/a/poppins-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:P;src:url(/studio/a/poppins-500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:P;src:url(/studio/a/poppins-300i.woff2) format("woff2");font-weight:300;font-style:italic;font-display:swap}
+:root{--or:#F17100;--sf:#FFB063}
+*{box-sizing:border-box;margin:0}
+html,body{min-height:100%}
+body{font-family:P,system-ui,sans-serif;background:#120C09;color:#fff;-webkit-font-smoothing:antialiased;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100vh;min-height:100dvh;padding:28px 18px calc(28px + env(safe-area-inset-bottom));overflow-x:hidden}
+.bg,.lu{position:fixed;inset:-12%;z-index:-2}
+.bg{background:url(/midia/bio/fachada.jpg) center 35%/cover no-repeat;filter:blur(70px) saturate(150%);opacity:.7}
+.lu{z-index:-1;inset:0;background:radial-gradient(620px 560px at 96% 8%,rgba(241,113,0,.42),transparent 70%),radial-gradient(560px 560px at 0% 96%,rgba(184,50,26,.32),transparent 70%),linear-gradient(180deg,rgba(18,12,9,.12),rgba(18,12,9,.6))}
+.marca{width:150px;color:#fff;margin-bottom:26px;opacity:0;animation:sobe .7s .05s cubic-bezier(.2,.8,.2,1) forwards}
+.marca svg{width:100%;height:auto;display:block}
+.card{width:100%;max-width:420px;background:linear-gradient(140deg,rgba(255,255,255,.22),rgba(255,255,255,.08));border:1px solid rgba(255,255,255,.32);border-radius:28px;-webkit-backdrop-filter:blur(26px) saturate(150%);backdrop-filter:blur(26px) saturate(150%);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 34px 70px -34px rgba(0,0,0,.7);padding:30px 26px 26px;opacity:0;animation:sobe .8s .15s cubic-bezier(.2,.8,.2,1) forwards}
+.rot{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.72)}
+h1{font-weight:500;font-size:30px;line-height:1.12;letter-spacing:-.022em;margin:12px 0 6px}
+h1 em{font-style:italic;font-weight:300;color:var(--sf)}
+.linha{width:56px;height:3px;border-radius:3px;background:var(--or);margin:18px 0 20px}
+.txt{font-size:15px;line-height:1.55;color:rgba(255,255,255,.86)}
+.doc{display:flex;gap:14px;align-items:center;margin:22px 0;padding:16px;border-radius:18px;background:rgba(0,0,0,.18);border:1px solid rgba(255,255,255,.14)}
+.ico{flex:none;width:46px;height:56px;border-radius:9px;background:#fff;position:relative;box-shadow:0 8px 18px -8px rgba(0,0,0,.6)}
+.ico:after{content:"PDF";position:absolute;left:0;right:0;bottom:7px;text-align:center;font-size:10px;font-weight:500;color:#fff;background:var(--or);margin:0 6px;border-radius:4px;padding:2px 0}
+.ico:before{content:"";position:absolute;top:9px;left:9px;right:9px;height:16px;background:repeating-linear-gradient(180deg,#d9d2cc 0 2px,transparent 2px 5px)}
+.doc b{display:block;font-weight:500;font-size:15px}
+.doc span{font-size:12.5px;color:rgba(255,255,255,.68)}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;border:0;border-radius:16px;padding:17px;font:500 16px P,system-ui,sans-serif;color:#fff;background:var(--or);cursor:pointer;text-decoration:none;box-shadow:0 14px 30px -12px rgba(241,113,0,.7);transition:transform .15s,filter .15s}
+.btn:active{transform:scale(.98)}
+.btn[disabled]{filter:saturate(.4) brightness(.8);cursor:default}
+.btn svg{width:20px;height:20px}
+.sec{margin-top:10px;background:rgba(255,255,255,.1);box-shadow:none;border:1px solid rgba(255,255,255,.22)}
+.msg{font-size:13px;color:rgba(255,255,255,.7);text-align:center;margin-top:14px;min-height:18px}
+.selo{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:22px;font-size:13px;color:rgba(255,255,255,.82);opacity:0;animation:sobe .8s .3s cubic-bezier(.2,.8,.2,1) forwards}
+.selo .est{color:var(--sf);letter-spacing:2px}
+.ass{margin-top:8px;font-size:13px;color:rgba(255,255,255,.6);text-align:center;opacity:0;animation:sobe .8s .38s cubic-bezier(.2,.8,.2,1) forwards}
+.ass b{color:var(--sf);font-weight:500}
+.ass a{color:rgba(255,255,255,.75);text-decoration:none;border-bottom:1px solid rgba(255,255,255,.25)}
+@keyframes sobe{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important}}
+</style>
+</head>
+<body>
+<div class="bg"></div><div class="lu"></div>
+<svg width="0" height="0" style="position:absolute"><symbol id="im" viewBox="54 54 667.5 109"><path style="fill:var(--ci,#F17100);transition:fill .25s" d="M54,161.62V90.82H69.72v70.8ZM69.79,76.37H54.07V60.66H69.79Z"/><path fill="currentColor" d="M185.12,55.42H202.4v106.2H186.25v-83L147,137.83l-38.8-59.19v83H92V55.42h17.41l37.81,56.21ZM300.24,161.62l-8.07-21.39H240.34l-8.21,21.39h-17.7l42.62-106.2h18.27l42.62,106.2Zm-54.8-35h41.49L266.26,72.12ZM378.26,114.18l26.34,47.44H386.33l-24.5-46.45H346.4v46.45H330.12V55.42H371a29.32,29.32,0,0,1,21.52,8.92,29.63,29.63,0,0,1,8.92,21.8,27.4,27.4,0,0,1-6.58,18.27A28.38,28.38,0,0,1,378.26,114.18ZM346.4,101.86h24.21a15.31,15.31,0,0,0,11.33-4.74,15.65,15.65,0,0,0,4.67-11.4,15.94,15.94,0,0,0-16-16H346.4ZM484,55.42v14.3H455.71v91.9H439.57V69.72H411.25V55.42ZM499,161.62V55.42h16.29v106.2ZM611.33,55.42h16.14v106.2H611.33l-59.9-80.86v80.86H535.15V55.42h16.14l60,80.85ZM683.83,163a52.18,52.18,0,0,1-24-5.66,43.63,43.63,0,0,1-17.2-15l11.75-11.75A25.17,25.17,0,0,0,665.91,143a37.43,37.43,0,0,0,18.48,4.61q9.21,0,14.66-3.54t5.59-10.77a17.23,17.23,0,0,0-1.84-8.07,17.5,17.5,0,0,0-5.95-6.3,52.43,52.43,0,0,0-7.57-4.32q-3.48-1.55-9.7-4-4.53-1.69-6.45-2.48t-5.94-2.62a39.7,39.7,0,0,1-6-3.18c-1.27-.9-2.86-2.13-4.74-3.69a17,17,0,0,1-4.11-4.6,31.69,31.69,0,0,1-2.34-5.45A21.32,21.32,0,0,1,649,81.89Q649,69,658.55,61.5T682.83,54q25.35,0,38.66,15.43l-10.9,10.91q-8.22-12.47-27.33-12.46-7.93,0-12.82,3.32a10.75,10.75,0,0,0-4.88,9.42,10.08,10.08,0,0,0,1.27,4.89,14.9,14.9,0,0,0,3,3.89,26.66,26.66,0,0,0,5,3.4,56.08,56.08,0,0,0,5.74,2.83l6.8,2.83c4.24,1.7,7.48,3.05,9.69,4a90.64,90.64,0,0,1,8.71,4.67,34.36,34.36,0,0,1,8.15,6.3,31.11,31.11,0,0,1,5,8.07,26.72,26.72,0,0,1,2.2,10.91q0,15.28-10.27,22.93T683.83,163Z"/></symbol></svg>
+<div class="marca"><svg viewBox="0 0 667.5 109" role="img" aria-label="iMartins"><use href="#im"/></svg></div>
+<main class="card">
+  <p class="rot">Entrega de documento</p>
+  <h1>Daniela, seu documento <em>está pronto.</em></h1>
+  <div class="linha"></div>
+  <p class="txt">Aqui está o documento que você solicitou à iMartins. É só tocar no botão para baixar.</p>
+  <div class="doc">
+    <div class="ico" aria-hidden="true"></div>
+    <div><b>Matrícula atualizada do imóvel</b><span>PDF · 5 páginas · 540 KB · emitida em 08/12/2026</span></div>
+  </div>
+  <button class="btn" id="baixar" disabled>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+    <span>Preparando…</span>
+  </button>
+  <button class="btn sec" id="ver" disabled>Ver o documento</button>
+  <p class="msg" id="msg"></p>
+</main>
+<p class="selo"><span class="est">★★★★★</span> 4,9 no Google · mais de 500 avaliações</p>
+<p class="ass">Viva o seu <b>melhor.</b> · <a href="https://link.imartins.imb.br/whatsapp">Falar com a iMartins</a></p>
+<script>
+(async function(){
+  var b=document.getElementById('baixar'),v=document.getElementById('ver'),m=document.getElementById('msg'),nome='Matricula-atualizada-iMartins.pdf',url;
+  function erro(t){b.querySelector('span').textContent='Indisponível';m.textContent=t}
+  try{
+    var k=location.hash.slice(1);
+    if(!k){erro('Link incompleto. Peça o link de novo à iMartins pelo WhatsApp.');return}
+    k=k.replace(/-/g,'+').replace(/_/g,'/');while(k.length%4)k+='=';
+    var raw=Uint8Array.from(atob(k),function(c){return c.charCodeAt(0)});
+    var key=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);
+    var r=await fetch('doc.bin',{cache:'no-store'});
+    if(!r.ok){erro('Este documento não está mais disponível. Fale com a iMartins.');return}
+    var d=new Uint8Array(await r.arrayBuffer());
+    var pdf=await crypto.subtle.decrypt({name:'AES-GCM',iv:d.slice(0,12)},key,d.slice(12));
+    url=URL.createObjectURL(new Blob([pdf],{type:'application/pdf'}));
+    b.disabled=v.disabled=false;b.querySelector('span').textContent='Baixar o documento';
+    b.onclick=function(){var a=document.createElement('a');a.href=url;a.download=nome;document.body.appendChild(a);a.click();a.remove();m.textContent='Download iniciado.'};
+    v.onclick=function(){window.open(url,'_blank')};
+  }catch(e){erro('Não foi possível abrir o documento neste link. Fale com a iMartins.')}
+})();
+</script>
+</body>
+</html>
