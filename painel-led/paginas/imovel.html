@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=336,height=672,initial-scale=1">
+<title>Imóvel da semana · iMartins</title>
+<style>
+  html,body{margin:0;padding:0;width:336px;height:672px;overflow:hidden;background:#111;}
+  body{font-family:"Poppins","Roboto","Noto Sans","Helvetica Neue",Arial,sans-serif;color:#fff;-webkit-font-smoothing:antialiased;}
+  #app{position:relative;width:336px;height:672px;overflow:hidden;background:#111;}
+  .ph{position:absolute;left:-30px;top:0;width:396px;height:430px;background-size:cover;background-position:center;opacity:0;
+    -webkit-transition:opacity 1s ease;transition:opacity 1s ease;}
+  .ph.on{opacity:1;-webkit-animation:kb 6s linear forwards;animation:kb 6s linear forwards;}
+  @-webkit-keyframes kb{from{-webkit-transform:scale(1) translateX(0)}to{-webkit-transform:scale(1.08) translateX(-10px)}}
+  @keyframes kb{from{transform:scale(1) translateX(0)}to{transform:scale(1.08) translateX(-10px)}}
+  .fade{position:absolute;left:0;right:0;top:300px;height:140px;background:linear-gradient(180deg,rgba(17,17,17,0) 0%,#111 100%);}
+  .tag{position:absolute;left:16px;top:16px;padding:7px 12px;border-radius:12px;background:#F17100;font-size:13px;font-weight:800;letter-spacing:1.5px;}
+  .brand{position:absolute;right:16px;top:18px;font-weight:700;font-size:18px;text-shadow:0 1px 6px rgba(0,0,0,.6);}
+  .brand b{color:#F17100;}
+  .info{position:absolute;left:18px;right:18px;top:410px;}
+  .bairro{font-size:14px;font-weight:700;letter-spacing:2px;color:#F17100;}
+  .tit{font-size:21px;font-weight:700;line-height:26px;margin-top:4px;}
+  .price{font-size:44px;font-weight:800;line-height:50px;margin-top:8px;letter-spacing:-1px;}
+  .price small{font-size:20px;font-weight:700;letter-spacing:0;}
+  .cta{position:absolute;left:16px;right:16px;bottom:16px;border-radius:16px;padding:10px 12px;box-sizing:border-box;text-align:center;
+    background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);}
+  .cta .a{font-size:20px;font-weight:800;}
+  .cta .b{font-size:13px;font-weight:600;color:rgba(255,255,255,.8);margin-top:2px;}
+  .creci{position:absolute;right:18px;top:394px;font-size:10px;color:rgba(255,255,255,.55);font-weight:600;}
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="fotos"></div>
+  <div class="fade"></div>
+  <div class="tag">IMÓVEL DA SEMANA</div>
+  <div class="brand"><b>i</b>MARTINS</div>
+  <div class="creci" id="ref"></div>
+  <div class="info">
+    <div class="bairro" id="bairro"></div>
+    <div class="tit" id="tit"></div>
+    <div class="price" id="preco"></div>
+  </div>
+  <div class="cta"><div class="a">(34) 98897-5948</div><div class="b">link.imartins.imb.br/painel</div></div>
+</div>
+<script>
+// === DADOS DO IMÓVEL DA SEMANA (a rotina semanal troca este bloco) ===
+var IMOVEL={
+  ref:"17380",
+  bairro:"CENTRO · ARAGUARI",
+  titulo:"Casa 3 quartos, suíte, escritório e área gourmet",
+  preco:"R$ 550 mil",
+  fotos:[
+    "https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/8add3778-eaf0-4090-aae7-9a883f9959f0/images/2d655343-b45d-444c-8d5e-537e4526cfd717965718455z1I.jpg",
+    "https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/8add3778-eaf0-4090-aae7-9a883f9959f0/images/da64b7cc-3ddb-4779-80d2-087120f383ff1796571859PVLG.jpg",
+    "https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/8add3778-eaf0-4090-aae7-9a883f9959f0/images/d705dc3b-4f0f-4ac6-8b48-3a577de2e0201796571859gh4D.jpg"
+  ]
+};
+// === FIM DOS DADOS ===
+(function(){
+  function $(id){return document.getElementById(id);}
+  $("bairro").innerHTML=IMOVEL.bairro;
+  $("tit").innerHTML=IMOVEL.titulo;
+  $("preco").innerHTML=IMOVEL.preco.replace(/ (mil|milhão|milhões)$/,' <small>$1</small>');
+  $("ref").innerHTML="Ref. "+IMOVEL.ref+" · CRECI PJ 8334";
+  var box=$("fotos"), els=[], i;
+  for(i=0;i<IMOVEL.fotos.length;i++){ var d=document.createElement("div"); d.className="ph"; d.style.backgroundImage="url('"+IMOVEL.fotos[i]+"')"; box.appendChild(d); els.push(d); }
+  var cur=0;
+  function show(){ for(var j=0;j<els.length;j++) els[j].className="ph"+(j===cur?" on":""); cur=(cur+1)%els.length; }
+  show(); setInterval(show,5000);
+  setTimeout(function(){location.reload();},6*60*60*1000);
+})();
+</script>
+</body>
+</html>

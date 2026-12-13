@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=336,height=672,initial-scale=1">
+<title>Clima Araguari · iMartins</title>
+<style>
+  html,body{margin:0;padding:0;width:336px;height:672px;overflow:hidden;background:#141414;}
+  body{font-family:"Poppins","Roboto","Noto Sans","Helvetica Neue",Arial,sans-serif;color:#fff;-webkit-font-smoothing:antialiased;}
+  #app{position:relative;width:336px;height:672px;overflow:hidden;
+    background:linear-gradient(180deg,#26211c 0%,#151413 55%,#101010 100%);}
+  .glow{position:absolute;border-radius:50%;opacity:.55;}
+  #g1{width:320px;height:320px;left:-90px;top:-80px;background:radial-gradient(circle,rgba(241,113,0,.55) 0%,rgba(241,113,0,0) 70%);}
+  #g2{width:300px;height:300px;right:-120px;bottom:-60px;background:radial-gradient(circle,rgba(255,170,60,.28) 0%,rgba(255,170,60,0) 70%);}
+  .night #g1{background:radial-gradient(circle,rgba(90,120,200,.45) 0%,rgba(90,120,200,0) 70%);}
+  .night{background:linear-gradient(180deg,#0d1424 0%,#121318 60%,#0e0e10 100%)!important;}
+  .top{position:absolute;left:0;right:0;top:22px;text-align:center;}
+  .brand{font-weight:700;font-size:22px;letter-spacing:.3px;}
+  .brand b{color:#F17100;}
+  .city{margin-top:2px;font-size:13px;letter-spacing:2.5px;color:rgba(255,255,255,.72);font-weight:600;}
+  #icon{position:absolute;left:50%;top:70px;width:130px;height:130px;margin-left:-65px;}
+  .temp{position:absolute;left:0;right:0;top:196px;text-align:center;font-weight:700;font-size:104px;line-height:104px;letter-spacing:-3px;}
+  .temp sup{font-size:46px;vertical-align:top;position:relative;top:10px;letter-spacing:0;}
+  .cond{position:absolute;left:0;right:0;top:302px;text-align:center;font-size:24px;font-weight:700;}
+  .feels{position:absolute;left:0;right:0;top:333px;text-align:center;font-size:15px;color:rgba(255,255,255,.72);font-weight:600;}
+  .card{position:absolute;left:16px;right:16px;top:362px;height:168px;border-radius:22px;
+    background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);}
+  .row{display:flex;justify-content:space-around;padding:14px 10px 6px;}
+  .stat{text-align:center;}
+  .stat .l{font-size:12px;letter-spacing:1.5px;color:rgba(255,255,255,.65);font-weight:700;}
+  .stat .v{font-size:26px;font-weight:700;margin-top:2px;}
+  .stat .v.rain{color:#5cc8ff;}
+  .bars{display:flex;justify-content:space-between;align-items:flex-end;height:62px;padding:4px 16px 0;}
+  .bar{width:30px;text-align:center;font-size:11px;font-weight:700;color:rgba(255,255,255,.75);}
+  .bar i{display:block;margin:0 auto 3px;width:16px;border-radius:5px;background:#5cc8ff;min-height:3px;}
+  .bar span{display:block;}
+  .bars-title{font-size:11px;letter-spacing:1.5px;color:rgba(255,255,255,.6);font-weight:700;text-align:center;margin-top:6px;}
+  #alert{position:absolute;left:0;right:0;bottom:0;height:92px;display:none;color:#1a1a1a;padding:12px 16px 0;box-sizing:border-box;}
+  #alert .t{font-size:20px;font-weight:800;line-height:22px;}
+  #alert .s{font-size:13px;font-weight:700;margin-top:4px;line-height:16px;}
+  #alert.pulse{animation:pulse 1.6s ease-in-out infinite;}
+  @keyframes pulse{0%,100%{filter:brightness(1)}50%{filter:brightness(1.25)}}
+  #next{position:absolute;left:16px;right:16px;bottom:44px;display:none;border-radius:14px;padding:9px 12px;
+    background:rgba(255,200,0,.14);border:1px solid rgba(255,210,60,.55);font-size:13px;font-weight:700;line-height:17px;text-align:center;}
+  .foot{position:absolute;left:0;right:0;bottom:14px;text-align:center;font-size:11px;color:rgba(255,255,255,.5);font-weight:600;}
+  .has-alert .foot{display:none;}
+  .has-alert #next{bottom:104px;}
+  .spin{animation:spin 30s linear infinite;transform-origin:75px 75px;}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .drift{animation:drift 6s ease-in-out infinite;}
+  @keyframes drift{0%,100%{transform:translateX(0)}50%{transform:translateX(6px)}}
+  .drop{animation:drop 1.1s linear infinite;}
+  @keyframes drop{0%{transform:translateY(-6px);opacity:0}30%{opacity:1}100%{transform:translateY(14px);opacity:0}}
+  .flash{animation:flash 2.4s steps(1) infinite;}
+  @keyframes flash{0%,100%{opacity:1}88%{opacity:.2}92%{opacity:1}}
+  #msg{position:absolute;left:16px;right:16px;bottom:12px;height:72px;border-radius:16px;box-sizing:border-box;padding:10px 12px 0;
+    background:rgba(241,113,0,.16);border:1px solid rgba(241,113,0,.55);text-align:center;}
+  #msg .m1{font-size:17px;font-weight:800;line-height:21px;}
+  #msg .m2{font-size:13px;font-weight:600;line-height:17px;margin-top:3px;color:rgba(255,255,255,.85);}
+  .has-alert #msg{display:none;}
+  .foot{display:none;}
+  #next{bottom:94px!important;padding:7px 10px!important;font-size:13px!important;white-space:nowrap;}
+  .has-alert #next{bottom:104px!important;}
+</style>
+</head>
+<body>
+<div id="app">
+  <div class="glow" id="g1"></div><div class="glow" id="g2"></div>
+  <div class="top"><div class="brand"><b>i</b>MARTINS</div><div class="city">ARAGUARI AGORA</div></div>
+  <svg id="icon" viewBox="0 0 150 150"></svg>
+  <div class="temp" id="temp">--<sup>°</sup></div>
+  <div class="cond" id="cond">Carregando…</div>
+  <div class="feels" id="feels">&nbsp;</div>
+  <div class="card">
+    <div class="row">
+      <div class="stat"><div class="l">MÍN</div><div class="v" id="tmin">--°</div></div>
+      <div class="stat"><div class="l">MÁX</div><div class="v" id="tmax">--°</div></div>
+      <div class="stat"><div class="l">CHUVA HOJE</div><div class="v rain" id="pop">--%</div></div>
+    </div>
+    <div class="bars-title">CHANCE DE CHUVA NAS PRÓXIMAS HORAS</div>
+    <div class="bars" id="bars"></div>
+  </div>
+  <div id="next"></div>
+  <div id="alert"><div class="t" id="at"></div><div class="s" id="as"></div></div>
+  <div id="msg"><div class="m1" id="m1"></div><div class="m2" id="m2"></div></div>
+  <div class="foot" id="foot">Fontes: INMET · Open-Meteo</div>
+</div>
+<script>
+(function(){
+  var LAT=-18.6489, LON=-48.1869, IBGE="3103504";
+  var OM="https://api.open-meteo.com/v1/forecast?latitude="+LAT+"&longitude="+LON+
+    "&current=temperature_2m,apparent_temperature,weather_code,is_day"+
+    "&hourly=precipitation_probability&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max"+
+    "&timezone=America%2FSao_Paulo&forecast_days=2";
+  var INMET="https://apiprevmet3.inmet.gov.br/avisos/ativos";
+  var DIAS=["domingo","segunda","terça","quarta","quinta","sexta","sábado"];
+
+  function get(url,cb){
+    var x=new XMLHttpRequest();
+    x.open("GET",url,true); x.timeout=20000;
+    x.onload=function(){ if(x.status>=200&&x.status<300){ try{cb(null,JSON.parse(x.responseText));}catch(e){cb(e);} } else cb(new Error(x.status)); };
+    x.onerror=function(){cb(new Error("rede"));}; x.ontimeout=function(){cb(new Error("tempo"));};
+    x.send();
+  }
+  function cache(k,v){ try{ if(v===undefined){var s=localStorage.getItem(k);return s?JSON.parse(s):null;} localStorage.setItem(k,JSON.stringify(v)); }catch(e){return null;} }
+  function $(id){return document.getElementById(id);}
+  function pad(n){return (n<10?"0":"")+n;}
+
+  function kind(code){
+    if(code===0) return "sol";
+    if(code<=2) return "parcial";
+    if(code===3) return "nublado";
+    if(code===45||code===48) return "nevoa";
+    if(code>=95) return "tempestade";
+    if((code>=51&&code<=67)||(code>=80&&code<=82)) return "chuva";
+    return "nublado";
+  }
+  var TXT={0:"Céu limpo",1:"Poucas nuvens",2:"Parcialmente nublado",3:"Nublado",45:"Neblina",48:"Neblina",
+    51:"Garoa fraca",53:"Garoa",55:"Garoa forte",61:"Chuva fraca",63:"Chuva",65:"Chuva forte",
+    66:"Chuva congelada",67:"Chuva congelada",80:"Pancadas de chuva",81:"Pancadas de chuva",82:"Pancadas fortes",
+    95:"Trovoadas",96:"Trovoadas com granizo",99:"Trovoadas com granizo"};
+
+  function svgSun(cx,cy,r,spin){
+    var s='<g class="'+(spin?"spin":"")+'">';
+    for(var i=0;i<8;i++){var a=i*Math.PI/4, x1=cx+Math.cos(a)*(r+10), y1=cy+Math.sin(a)*(r+10), x2=cx+Math.cos(a)*(r+24), y2=cy+Math.sin(a)*(r+24);
+      s+='<line x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'" stroke="#FFB23F" stroke-width="7" stroke-linecap="round"/>';}
+    return s+'</g><circle cx="'+cx+'" cy="'+cy+'" r="'+r+'" fill="#FFB23F"/>';
+  }
+  function svgMoon(cx,cy,r){ return '<circle cx="'+cx+'" cy="'+cy+'" r="'+r+'" fill="#E8EEFF"/><circle cx="'+(cx+r*.45)+'" cy="'+(cy-r*.3)+'" r="'+r*.85+'" fill="#121521"/>'; }
+  function svgCloud(dx,dy,fill,cls){
+    return '<g class="'+(cls||"")+'" transform="translate('+dx+','+dy+')"><path d="M38 96h66a24 24 0 0 0 0-48 34 34 0 0 0-64-6 26 26 0 0 0-2 54z" fill="'+fill+'"/></g>';
+  }
+  function icon(k,day){
+    var s="";
+    if(k==="sol") s=day?svgSun(75,75,30,true):svgMoon(75,72,34);
+    else if(k==="parcial") s=(day?svgSun(56,52,22,true):svgMoon(56,50,24))+svgCloud(8,22,"#E9E9E9","drift");
+    else if(k==="nublado") s=svgCloud(-10,6,"#8a8a8a","")+svgCloud(8,22,"#E2E2E2","drift");
+    else if(k==="nevoa") s=svgCloud(4,4,"#cfcfcf","")+'<g stroke="#bdbdbd" stroke-width="6" stroke-linecap="round"><line x1="30" y1="122" x2="120" y2="122"/><line x1="44" y1="138" x2="108" y2="138"/></g>';
+    else if(k==="chuva"){ s=svgCloud(4,0,"#D7D7D7","");
+      for(var i=0;i<4;i++) s+='<line class="drop" style="animation-delay:'+(i*.27)+'s" x1="'+(46+i*18)+'" y1="110" x2="'+(40+i*18)+'" y2="126" stroke="#5cc8ff" stroke-width="6" stroke-linecap="round"/>';}
+    else if(k==="tempestade"){ s=svgCloud(4,0,"#9b9b9b","")+'<polygon class="flash" points="80,96 62,124 76,124 66,148 94,114 79,114 88,96" fill="#FFD23F"/>';
+      for(var j=0;j<2;j++) s+='<line class="drop" style="animation-delay:'+(j*.4)+'s" x1="'+(44+j*58)+'" y1="110" x2="'+(38+j*58)+'" y2="126" stroke="#5cc8ff" stroke-width="6" stroke-linecap="round"/>';}
+    $("icon").innerHTML=s;
+  }
+
+  function drawWeather(d){
+    var c=d.current, now=new Date();
+    var day=c.is_day===1, k=kind(c.weather_code);
+    $("app").className=(day?"":"night")+($("app").className.indexOf("has-alert")>=0?" has-alert":"");
+    icon(k,day);
+    $("temp").innerHTML=Math.round(c.temperature_2m)+"<sup>°</sup>";
+    $("cond").innerHTML=TXT[c.weather_code]||"—";
+    $("feels").innerHTML="Sensação de "+Math.round(c.apparent_temperature)+"°";
+    $("tmin").innerHTML=Math.round(d.daily.temperature_2m_min[0])+"°";
+    $("tmax").innerHTML=Math.round(d.daily.temperature_2m_max[0])+"°";
+    $("pop").innerHTML=d.daily.precipitation_probability_max[0]+"%";
+    // próximas 6 horas
+    var t=d.hourly.time, p=d.hourly.precipitation_probability, curH=c.time.slice(0,13), start=0;
+    for(var i=0;i<t.length;i++){ if(t[i].slice(0,13)===curH){start=i;break;} }
+    var h="";
+    for(var j=1;j<=6;j++){ var idx=start+j; if(idx>=t.length)break;
+      var v=p[idx]||0; h+='<div class="bar"><span>'+v+'%</span><i style="height:'+Math.max(3,Math.round(v*0.36))+'px;opacity:'+(v<20?.45:1)+'"></i>'+t[idx].slice(11,13)+'h</div>'; }
+    $("bars").innerHTML=h;
+    $("foot").innerHTML="Fontes: INMET · Open-Meteo · "+pad(now.getHours())+":"+pad(now.getMinutes());
+  }
+
+  function parseDay(a){ return a.inicio ? a.inicio.slice(0,10) : (a.data_inicio||"").slice(0,10); }
+  function drawAlerts(d){
+    var app=$("app"), list=[], k, i;
+    for(k in d){ if(!d.hasOwnProperty(k))continue; for(i=0;i<d[k].length;i++){ var a=d[k][i];
+      if(a.encerrado) continue;
+      if((","+(a.geocodes||"")+",").indexOf(","+IBGE+",")>=0) list.push(a); } }
+    var nowS=new Date(), today=nowS.getFullYear()+"-"+pad(nowS.getMonth()+1)+"-"+pad(nowS.getDate());
+    var active=null, future=null;
+    for(i=0;i<list.length;i++){ var a2=list[i], ini=(a2.inicio||"").replace(" ","T"), fim=(a2.fim||"").replace(" ","T");
+      if(ini<=today+"T"+pad(nowS.getHours())+":"+pad(nowS.getMinutes()) && fim>=today){ if(!active||a2.id_severidade>active.id_severidade) active=a2; }
+      else if(ini>today){ if(!future||ini<future.inicio.replace(" ","T")) future=a2; } }
+    var al=$("alert");
+    if(active){
+      var col=active.aviso_cor||"#FFD23F";
+      al.style.display="block"; al.style.background=col; al.className=(active.id_severidade>=6?"pulse":"");
+      al.style.color=(col.toUpperCase()==="#FF0000"?"#fff":"#1a1a1a");
+      $("at").innerHTML="⚠ AVISO DE "+active.descricao.toUpperCase();
+      $("as").innerHTML=active.severidade+" · até "+active.fim.slice(11,16)+" · INMET<br>Defesa Civil 199 · Bombeiros 193";
+      if(app.className.indexOf("has-alert")<0) app.className+=" has-alert";
+    } else { al.style.display="none"; app.className=app.className.replace(" has-alert","").replace("has-alert",""); }
+    var nx=$("next");
+    if(future){ var dt=new Date(future.inicio.slice(0,10)+"T12:00:00");
+      nx.style.display="block";
+      nx.innerHTML="⚠ Previsão de "+future.descricao.toLowerCase()+": "+DIAS[dt.getDay()]+" ("+pad(dt.getDate())+"/"+pad(dt.getMonth()+1)+")";
+    } else nx.style.display="none";
+  }
+
+  function update(){
+    get(OM,function(e,d){ if(!e){cache("om",d); drawWeather(d);} else { var c=cache("om"); if(c) drawWeather(c); else $("cond").innerHTML="Sem conexão"; } });
+    get(INMET,function(e,d){ if(!e){cache("inmet",d); drawAlerts(d);} else { var c=cache("inmet"); if(c) drawAlerts(c); } });
+  }
+  // Mensagem do dia (dia da semana e datas especiais)
+  var SEMANA=[["Bom domingo, Araguari!","Seu próximo imóvel está na iMartins."],
+    ["Boa semana, Araguari!","Seu imóvel novo começa aqui."],
+    ["Use o FGTS na entrada!","Simule seu financiamento na iMartins."],
+    ["Quer vender seu imóvel?","Saiba quanto ele vale com a iMartins."],
+    ["Compra segura, Araguari!","A iMartins cuida da documentação."],
+    ["Sextou, Araguari!","Agende sua visita para o fim de semana."],
+    ["Sábado é dia de visitar imóvel.","WhatsApp (34) 98897-5948"]];
+  var FIXAS={"01-01":["Feliz Ano-Novo, Araguari!","Que 2027 traga a sua casa nova."],
+    "21-04":["Feriado de Tiradentes","Bom descanso, Araguari!"],
+    "01-05":["Feliz Dia do Trabalhador!","Bom feriado, Araguari!"],
+    "06-08":["Bom Jesus da Cana Verde","Padroeiro de Araguari. Bom feriado!"],
+    "15-08":["Nossa Senhora da Abadia","Bom feriado, Araguari!"],
+    "27-08":["Dia do Corretor de Imóveis","Obrigado pela confiança, Araguari."],
+    "28-08":["Parabéns, Araguari!","Feliz aniversário da nossa cidade."],
+    "07-09":["Feliz Dia da Independência!","Bom feriado, Araguari!"],
+    "15-09":["Feliz Dia do Cliente!","Obrigado por escolher a iMartins."],
+    "12-10":["Feliz Dia das Crianças!","Lar é onde a infância acontece."],
+    "02-11":["Finados","Um dia de memória e respeito."],
+    "15-11":["Proclamação da República","Bom feriado, Araguari!"],
+    "20-11":["Dia da Consciência Negra","Respeito e igualdade, sempre."],
+    "24-12":["Feliz véspera de Natal!","Boas festas da família iMartins."],
+    "25-12":["Feliz Natal, Araguari!","Boas festas da família iMartins."],
+    "31-12":["Feliz Ano-Novo!","Obrigado por 2026. Até 2027!"]};
+  function domingoN(ano,mes,n){ var d=new Date(ano,mes,1), c=0; while(true){ if(d.getDay()===0){c++; if(c===n) return d.getDate();} d.setDate(d.getDate()+1);} }
+  function drawMsg(){
+    var d=new Date(), key=pad(d.getDate())+"-"+pad(d.getMonth()+1), m=FIXAS[key];
+    if(!m && d.getMonth()===4 && d.getDate()===domingoN(d.getFullYear(),4,2)) m=["Feliz Dia das Mães!","Todo lar começa com o amor de mãe."];
+    if(!m && d.getMonth()===7 && d.getDate()===domingoN(d.getFullYear(),7,2)) m=["Feliz Dia dos Pais!","Homenagem da família iMartins."];
+    if(!m) m=SEMANA[d.getDay()];
+    $("m1").innerHTML=m[0]; $("m2").innerHTML=m[1];
+  }
+  drawMsg(); setInterval(drawMsg,60*1000);
+  update();
+  setInterval(update,15*60*1000);
+  setTimeout(function(){location.reload();},6*60*60*1000);
+})();
+</script>
+</body>
+</html>

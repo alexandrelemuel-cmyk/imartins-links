@@ -14,3 +14,7 @@ Encurtador de links próprio da iMartins Imobiliária, hospedado no GitHub Pages
 `premium/` é o endereço antigo e só leva para `/studio/`.
 Não são links curtos: os nomes `studio` e `premium` estão em `RESERVADOS` no `gerar.py`, para o gerador não apagar as pastas nem aceitar um link com esses nomes.
 As artes mostradas ali são só as que não têm nome de cliente.
+
+## Pasta `painel-led/`
+
+Ferramentas do painel de LED do escritório (modelo de vídeo de imóvel e cópia das páginas de clima e imóvel da semana). Não é link curto: `painel-led` está em `RESERVADOS` no `gerar.py`. Veja `painel-led/LEIA.md`.
