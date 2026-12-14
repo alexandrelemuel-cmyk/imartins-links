@@ -134,5 +134,13 @@
     "url": "https://imartins.imb.br/comprar/imoveis/araguari-mg-jardim-interlagos+araguari-mg-interlagos+araguari-mg-granville+araguari-mg-miranda+araguari-mg-sibipiruna+araguari-mg-paineiras+araguari-mg-centro+araguari-mg-rosario?minValue=450.000%2C00&maxValue=750.000%2C00&by_type_or_subtype_slug%5B0%5D=casa&by_type_or_subtype_slug%5B1%5D=apartamento&sort=-created_at%2Cid&limit=21",
     "titulo": "Edilaine, sua seleção de imóveis · iMartins",
     "descricao": "Casas e apartamentos de R$ 450 mil a R$ 750 mil nos melhores bairros de Araguari. Toque para ver."
+  },
+  "beatriz": {
+    "cliente": "Beatriz",
+    "pagina": true,
+    "criado": "2026-12-14",
+    "url": "https://imartins.imb.br/comprar/casa/araguari-mg?minValue=180.000%2C00&maxValue=280.000%2C00&by_type_or_subtype_slug%5B0%5D=casa&sort=-created_at%2Cid&limit=21",
+    "titulo": "Beatriz, sua seleção de casas · iMartins",
+    "descricao": "Casas de R$ 180 mil a R$ 280 mil em Araguari. Toque para ver."
   }
 }
