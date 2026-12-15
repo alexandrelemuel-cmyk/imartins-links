@@ -142,5 +142,13 @@
     "url": "https://imartins.imb.br/comprar/casa/araguari-mg?minValue=180.000%2C00&maxValue=280.000%2C00&by_type_or_subtype_slug%5B0%5D=casa&sort=-created_at%2Cid&limit=21",
     "titulo": "Beatriz, sua seleção de casas · iMartins",
     "descricao": "Casas de R$ 180 mil a R$ 280 mil em Araguari. Toque para ver."
+  },
+  "alexsandro": {
+    "cliente": "Alexsandro",
+    "pagina": true,
+    "criado": "2026-12-15",
+    "url": "https://imartins.imb.br/comprar/casa/araguari-mg?minValue=280.000%2C00&maxValue=450.000%2C00&by_type_or_subtype_slug%5B0%5D=casa&sort=-created_at%2Cid&limit=21",
+    "titulo": "Alexsandro, sua seleção de casas · iMartins",
+    "descricao": "Casas de R$ 280 mil a R$ 450 mil em Araguari. Toque para ver."
   }
 }
