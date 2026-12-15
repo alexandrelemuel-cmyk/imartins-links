@@ -176,6 +176,8 @@ input[type="text"]:not(.imc-in),input[type="tel"]:not(.imc-in),input[type="email
 [class*="sc-gt9y76-1"] button{height:32px!important;line-height:30px!important;padding:0 16px!important;font-size:12.5px!important}
 /* sem faixa branca entre o rodape e "Buscas populares" (espaco que o Tecimob reserva para a barra fixa de baixo) */
 nav[aria-label="Buscas populares"]{box-shadow:0 -60px 0 #121211}
+/* fim da pagina: "Cookies" e o credito do Studio acima da bolha do video e do botao do WhatsApp (o bloco 03 traz 88px) */
+nav[aria-label="Buscas populares"]{padding-bottom:160px!important}
 }
 /* ===== Selo do Google sem script: aparece para todo visitante, sem empurrar a pagina.
    O selo clicavel do js/site-extras.js toma o lugar dele quando o script roda (mesma altura).
