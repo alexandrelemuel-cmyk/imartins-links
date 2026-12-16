@@ -69,11 +69,18 @@
 
   window.__lstOpen = function (label) {
     if (document.querySelector('.ReactModal__Content')) return 'já existe uma janela aberta: recarregue a tela antes';
-    var b = [].slice.call(document.querySelectorAll('button')).filter(function (x) { return x.innerText.trim() === 'Editar'; });
-    var labels = b.map(function (x) { var p = x; for (var i = 0; i < 6; i++) { p = p.parentElement; if (p.innerText.split('\n').length > 1) break; } return p.innerText.split('\n')[0]; });
-    var i = labels.indexOf(label); if (i < 0) return 'não achei "' + label + '"';
-    if (labels.lastIndexOf(label) !== i) return 'título repetido: ' + label;
-    b[i].click(); return 'abrindo ' + label;
+    /* Desde a versão de 15/12/2026 do painel, "Editar" é um botão só com ícone (aria-label="Editar"), ao lado de "Excluir". */
+    var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT), n, rows = [];
+    while ((n = w.nextNode())) {
+      if (n.nodeValue.trim() !== label) continue;
+      var r = n.parentElement;
+      for (var i = 0; i < 8 && r && r.parentElement; i++) { r = r.parentElement; if (r.querySelectorAll('input[type=checkbox]').length >= 2) break; }
+      if (r && r.querySelectorAll('input[type=checkbox]').length === 2 && rows.indexOf(r) < 0) rows.push(r);
+    }
+    if (rows.length !== 1) return 'não achei "' + label + '" (linhas: ' + rows.length + ')';
+    var b = [].slice.call(rows[0].querySelectorAll('button')).filter(function (x) { return x.getAttribute('aria-label') === 'Editar' || x.getAttribute('title') === 'Editar' || x.innerText.trim() === 'Editar'; });
+    if (b.length !== 1) return 'botões Editar na linha: ' + b.length;
+    b[0].click(); return 'abrindo ' + label;
   };
 
   window.__lstApply = async function (label) {
