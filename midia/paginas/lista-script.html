@@ -1,0 +1,24 @@
+<script>/*LISTA v1 · iMartins: entre uma geração e outra, tira da página o anúncio que saiu do site e acerta os números*/(function(){
+var R=document.getElementById('iml');if(!R)return;
+var ls=document.getElementById('iml-ls');
+R.addEventListener('click',function(e){var a=e.target.closest?e.target.closest('#iml-ch a'):null;if(!a)return;var d=document.getElementById((a.getAttribute('href')||'').slice(1));if(d)d.open=true;});
+fetch('/sitemap.xml').then(function(r){return r.text()}).then(function(t){
+ var refs={},n=0,m,re=/<loc>https?:\/\/[^\/]+\/imovel\/[^<]*\/([^\/<]+)<\/loc>/g;
+ while((m=re.exec(t))){refs[m[1]]=1;n++}
+ if(n<50)return;
+ [].forEach.call(R.querySelectorAll('.c[data-ref]'),function(c){if(!refs[c.getAttribute('data-ref')])c.parentNode.removeChild(c)});
+ if(!ls)return;
+ var tirou=0;
+ [].forEach.call(ls.querySelectorAll('li[data-r]'),function(li){if(!refs[li.getAttribute('data-r')]){li.parentNode.removeChild(li);tirou++}});
+ if(!tirou)return;
+ var tot=0;
+ [].forEach.call(ls.querySelectorAll('details'),function(d){
+  var k=d.querySelectorAll('li').length,ch=R.querySelector('#iml-ch a[href="#'+d.id+'"]');tot+=k;
+  if(!k){d.parentNode.removeChild(d);if(ch)ch.parentNode.removeChild(ch);return}
+  var s=d.querySelector('summary small');if(s)s.textContent=k;
+  if(ch){var c=ch.querySelector('small');if(c)c.textContent=k}
+ });
+ [].forEach.call(R.querySelectorAll('.iml-n'),function(x){x.textContent=tot});
+ if(/^\d+ /.test(document.title))document.title=document.title.replace(/^\d+/,tot);
+}).catch(function(){});
+})();</script>
