@@ -2,7 +2,7 @@
   "_leia": "Lista de links curtos. Cada chave vira link.imartins.imb.br/<chave>. Depois de editar, rode: python3 gerar.py",
   "_regra": "Link novo com o mesmo destino de um link já existente substitui o anterior: apagar o antigo da lista (pedido do Lemuel, 04/12/2026). Link de cliente (com \"cliente\" e \"criado\") vale 30 dias: o gerar.py apaga os vencidos sozinho.",
   "whatsapp": {
-    "url": "https://wa.me/5534988975948",
+    "url": "https://wa.me/553432490430",
     "titulo": "Fale com a iMartins no WhatsApp",
     "descricao": "Atendimento iMartins Imobiliária · Araguari/MG"
   },
@@ -115,7 +115,7 @@
     "descricao": "Casas à venda no bairro Goiás, em Araguari. Toque para ver."
   },
   "painel": {
-    "url": "https://wa.me/5534988975948?text=Ol%C3%A1%21%20Vi%20o%20painel%20de%20LED%20da%20iMartins%20e%20quero%20atendimento.",
+    "url": "https://wa.me/553432490430?text=Ol%C3%A1%21%20Vi%20o%20painel%20de%20LED%20da%20iMartins%20e%20quero%20atendimento.",
     "titulo": "iMartins · atendimento pelo WhatsApp",
     "descricao": "Você viu o painel da iMartins? Fale com a gente · Araguari/MG"
   },

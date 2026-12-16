@@ -107,7 +107,7 @@
 <div class="cta glass">
 <div><h2>Não achou o que procurava?</h2><p>Me conte o que é importante para você. Eu procuro e envio só o que faz sentido.</p></div>
 <div class="bt">
-<a class="wa" id="ims-w" href="https://wa.me/5534988975948" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.2a9.8 9.8 0 0 0-8.4 14.85L2.2 21.8l4.9-1.3A9.8 9.8 0 1 0 12 2.2zm0 1.8a8 8 0 1 1-4.1 14.87l-.3-.17-2.85.75.76-2.78-.19-.3A8 8 0 0 1 12 4zm-3.3 3.9c-.2 0-.5.07-.76.36-.26.29-1 1-1 2.4s1.02 2.78 1.17 2.97c.14.19 2 3.2 4.95 4.36 2.45.97 2.95.78 3.48.73.53-.05 1.72-.7 1.96-1.38.24-.68.24-1.26.17-1.38-.07-.12-.26-.19-.55-.34-.29-.15-1.72-.85-1.98-.95-.27-.1-.46-.15-.65.15-.19.29-.75.95-.92 1.14-.17.19-.34.22-.63.07-.29-.15-1.23-.45-2.34-1.44-.86-.77-1.45-1.72-1.62-2.01-.17-.29-.02-.45.13-.59.13-.13.29-.34.44-.51.15-.17.19-.29.29-.48.1-.19.05-.36-.02-.51-.07-.15-.64-1.58-.89-2.16-.23-.56-.47-.48-.65-.49z"/></svg>Falar no WhatsApp</a>
+<a class="wa" id="ims-w" href="https://wa.me/553432490430" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.2a9.8 9.8 0 0 0-8.4 14.85L2.2 21.8l4.9-1.3A9.8 9.8 0 1 0 12 2.2zm0 1.8a8 8 0 1 1-4.1 14.87l-.3-.17-2.85.75.76-2.78-.19-.3A8 8 0 0 1 12 4zm-3.3 3.9c-.2 0-.5.07-.76.36-.26.29-1 1-1 2.4s1.02 2.78 1.17 2.97c.14.19 2 3.2 4.95 4.36 2.45.97 2.95.78 3.48.73.53-.05 1.72-.7 1.96-1.38.24-.68.24-1.26.17-1.38-.07-.12-.26-.19-.55-.34-.29-.15-1.72-.85-1.98-.95-.27-.1-.46-.15-.65.15-.19.29-.75.95-.92 1.14-.17.19-.34.22-.63.07-.29-.15-1.23-.45-2.34-1.44-.86-.77-1.45-1.72-1.62-2.01-.17-.29-.02-.45.13-.59.13-.13.29-.34.44-.51.15-.17.19-.29.29-.48.1-.19.05-.36-.02-.51-.07-.15-.64-1.58-.89-2.16-.23-.56-.47-.48-.65-.49z"/></svg>Falar no WhatsApp</a>
 <a class="todos" href="/">Ver todos os imóveis da iMartins</a>
 </div>
 </div>
@@ -117,7 +117,7 @@
 (function () {
   var LINKS = 'https://link.imartins.imb.br/links.json';
   var SITE = 'https://imartins.imb.br';
-  var WA = 'https://wa.me/5534988975948?text=';
+  var WA = 'https://wa.me/553432490430?text=';
   var FORM = '__IMX_FORM__'; // endereço do Web App: trocado só na hora de publicar no Tecimob (não fica neste repositório público)
   var PADRAO = '/comprar/imoveis/araguari-mg?sort=-created_at%2Cid&limit=21';
   var raiz = document.getElementById('ims');

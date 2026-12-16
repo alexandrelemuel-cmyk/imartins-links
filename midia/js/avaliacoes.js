@@ -130,7 +130,7 @@
       '<p class="rot">Avaliações no Google</p><h1>O que nossos clientes dizem</h1>' +
       '<p class="sub">' + (dados.total || '') + ' avaliações de quem comprou, vendeu, alugou ou financiou com a iMartins em Araguari. Os textos vêm direto do Google, sem edição.</p>' +
       botoesGoogle('') + '</div></div><div class="grade"></div><div class="mais"></div>' +
-      '<p class="ass">Viva o seu <span>melhor.</span> · <a href="https://wa.me/5534988975948" target="_blank" rel="noopener">Fale com a iMartins no WhatsApp</a></p></div>';
+      '<p class="ass">Viva o seu <span>melhor.</span> · <a href="https://wa.me/553432490430" target="_blank" rel="noopener">Fale com a iMartins no WhatsApp</a></p></div>';
     var cab = main.querySelector(':scope>header');
     if (cab && cab.nextSibling) main.insertBefore(sec, cab.nextSibling); else main.appendChild(sec);
     document.body.classList.add('imr-on');

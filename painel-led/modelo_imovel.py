@@ -79,7 +79,7 @@ def overlay(a):
     # CTA
     d.rounded_rectangle([16, 566, W - 16, 624], 16, fill=(255, 255, 255, 22), outline=(255, 255, 255, 60))
     t = "Chame no WhatsApp"; f = M(13); d.text(((W - d.textlength(t, font=f)) / 2, 572), t, font=f, fill=(220, 220, 220))
-    t = "(34) 98897-5948"; f = B(21); d.text(((W - d.textlength(t, font=f)) / 2, 590), t, font=f, fill="white")
+    t = "(34) 3249-0430"; f = B(21); d.text(((W - d.textlength(t, font=f)) / 2, 590), t, font=f, fill="white")
     if a.selo:
         st = Image.new("RGBA", (W, H), (0, 0, 0, 0)); sd = ImageDraw.Draw(st)
         f = B(48); t = a.selo; tw = sd.textlength(t, font=f)

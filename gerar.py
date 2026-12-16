@@ -128,7 +128,7 @@ a{{display:inline-block;margin:8px;padding:14px 22px;border-radius:10px;text-dec
 .w{{background:#25d366;color:#fff}}.s{{background:#e8641b;color:#fff}}</style></head>
 <body><h2>Este link expirou ou não existe</h2>
 <p>O imóvel pode já ter sido vendido ou alugado. Fale com a gente:</p>
-<div><a class="w" href="https://wa.me/5534988975948">WhatsApp iMartins</a>
+<div><a class="w" href="https://wa.me/553432490430">WhatsApp iMartins</a>
 <a class="s" href="{SITE}">Ver imóveis</a></div></body></html>
 """, encoding="utf-8")
 

@@ -45,7 +45,7 @@
 <p class="k">Venda · Araguari/MG</p>
 <h1>Terrenos à venda em <em>Araguari</em></h1>
 <p class="lead">A iMartins tem <strong id="iml-n">mais de 180</strong> terrenos e lotes à venda em Araguari/MG, para construir a sua casa ou investir. Escolha pelo bairro, veja a localização e fale com a gente pelo WhatsApp.</p>
-<div class="cta"><a class="b" href="/comprar/terreno/araguari-mg">Ver todos com fotos</a><a class="b o" href="https://wa.me/5534988975948?text=Ol%C3%A1%21%20Procuro%20terrenos%20%C3%A0%20venda%20em%20Araguari.">Falar no WhatsApp</a></div>
+<div class="cta"><a class="b" href="/comprar/terreno/araguari-mg">Ver todos com fotos</a><a class="b o" href="https://wa.me/553432490430?text=Ol%C3%A1%21%20Procuro%20terrenos%20%C3%A0%20venda%20em%20Araguari.">Falar no WhatsApp</a></div>
 <h2>Últimos terrenos cadastrados</h2>
 <div class="g" id="iml-g"><!--CARDS--></div>
 <h2>Terrenos à venda por bairro</h2>
@@ -62,7 +62,7 @@
 </div>
 <h2>Perguntas frequentes</h2>
 <details><summary>Posso financiar a compra de um terreno?</summary><p>Sim. Há linhas de crédito para compra de terreno e para terreno com construção. As condições dependem do banco e da análise de crédito, e a iMartins orienta em cada etapa.</p></details><details><summary>O que conferir antes de comprar um terreno?</summary><p>A matrícula atualizada no cartório, a existência de dívidas de IPTU, as medidas do lote e o que a prefeitura permite construir no local.</p></details><details><summary>A iMartins ajuda com a documentação?</summary><p>Sim. A iMartins cuida do contrato, acompanha a escritura e o registro e, se houver financiamento, o processo no banco.</p></details>
-<div class="fim"><h2>Não achou o que procura?</h2><p>Diga o bairro e a faixa de valor. A iMartins procura na carteira completa e avisa quando entrar um imóvel no seu perfil.</p><div class="cta"><a class="b" href="https://wa.me/5534988975948?text=Ol%C3%A1%21%20Procuro%20terrenos%20%C3%A0%20venda%20em%20Araguari.">Enviar meu perfil pelo WhatsApp</a><a class="b o" href="/negocie">Quero vender meu imóvel</a></div></div>
+<div class="fim"><h2>Não achou o que procura?</h2><p>Diga o bairro e a faixa de valor. A iMartins procura na carteira completa e avisa quando entrar um imóvel no seu perfil.</p><div class="cta"><a class="b" href="https://wa.me/553432490430?text=Ol%C3%A1%21%20Procuro%20terrenos%20%C3%A0%20venda%20em%20Araguari.">Enviar meu perfil pelo WhatsApp</a><a class="b o" href="/negocie">Quero vender meu imóvel</a></div></div>
 </div></div>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Posso financiar a compra de um terreno?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Há linhas de crédito para compra de terreno e para terreno com construção. As condições dependem do banco e da análise de crédito, e a iMartins orienta em cada etapa."}}, {"@type": "Question", "name": "O que conferir antes de comprar um terreno?", "acceptedAnswer": {"@type": "Answer", "text": "A matrícula atualizada no cartório, a existência de dívidas de IPTU, as medidas do lote e o que a prefeitura permite construir no local."}}, {"@type": "Question", "name": "A iMartins ajuda com a documentação?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. A iMartins cuida do contrato, acompanha a escritura e o registro e, se houver financiamento, o processo no banco."}}]}</script>
 <script>(function(){
