@@ -1,7 +1,7 @@
 /* iMartins · coletor da lista completa por bairro (desde 15/12/2026).
    Rodar numa aba de https://imartins.imb.br. Lê as listagens públicas do próprio site
    (/comprar/<tipo>/araguari-mg, 21 por página, parâmetro offset) e guarda em window.__lst:
-   { em: 'AAAA-MM-DD', d: { casa: [[ref, preço, título, endereço do anúncio, bairro], ...], apartamento: [...], terreno: [...] } }.
+   { em: 'AAAA-MM-DD', d: { casa: [[ref, preço, título, endereço do anúncio, bairro, quartos, suítes, área do terreno, área construída], ...], apartamento: [...], terreno: [...] } }.
    Só entram anúncios de VENDA. Ao terminar, window.__lstDone = true; window.__lstResumo() mostra o andamento.
    Depois chame await window.__lstGo(): os dados vão para o painel do Tecimob no endereço (depois de #LST),
    onde o lista-aplicador.js monta a seção "por bairro" de cada página. */
@@ -23,7 +23,9 @@
           var ref = String(p.reference || '');
           if (!ref || vistos[ref] || p.transaction !== 'VENDA' || !p.url) return;
           vistos[ref] = 1;
-          d[k].push([ref, p.price || '', p.title_formatted || '', p.url, (p.address && p.address.formatted) || '']);
+          var rm = p.rooms || {}, ar = p.areas || {};
+          function val(o, n) { return (o[n] && o[n].value) || ''; }
+          d[k].push([ref, p.price || '', p.title_formatted || '', p.url, (p.address && p.address.formatted) || '', val(rm, 'bedroom'), val(rm, 'suite'), val(ar, 'total_area'), val(ar, 'built_area')]);
         });
         window.__lstLog.push(k + ' ' + page + '/' + tp + ': ' + d[k].length + ' de ' + total);
         page++;
