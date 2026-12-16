@@ -9,9 +9,9 @@
 (function () {
   var BASE = 'https://link.imartins.imb.br/';
   var CFG = {
-    'Casas à venda': { k: 'casa', pl: 'casas', PL: 'Casas', min: 100, fim: 'Fotos, preços, simulação Caixa e visita pelo WhatsApp.' },
-    'Apartamentos à venda': { k: 'apartamento', pl: 'apartamentos', PL: 'Apartamentos', min: 8, fim: 'Fotos, preços, simulação Caixa e visita pelo WhatsApp.' },
-    'Terrenos à venda': { k: 'terreno', pl: 'terrenos', PL: 'Terrenos', tit: 'terrenos e lotes', min: 50, fim: 'Medidas, preços e visita pelo WhatsApp.' }
+    'Casas à venda': { k: 'casa', um: 'Casa', pl: 'casas', PL: 'Casas', min: 100, fim: 'Fotos, preços, simulação Caixa e visita pelo WhatsApp.' },
+    'Apartamentos à venda': { k: 'apartamento', um: 'Apartamento', pl: 'apartamentos', PL: 'Apartamentos', min: 8, fim: 'Fotos, preços, simulação Caixa e visita pelo WhatsApp.' },
+    'Terrenos à venda': { k: 'terreno', um: 'Terreno', pl: 'terrenos', PL: 'Terrenos', tit: 'terrenos e lotes', min: 50, fim: 'Medidas, preços e visita pelo WhatsApp.' }
   };
   var NOMES = { 'Jardim Botanico': 'Jardim Botânico', 'GranVille': 'Granville' };
   var OUTRAS = 'Outras regiões';
@@ -22,6 +22,17 @@
   function bairro(end) { var b = String(end || '').replace(/\s*-\s*Araguari(\/MG)?\s*$/i, '').trim(); if (!b || /^araguari$/i.test(b)) return OUTRAS; return NOMES[b] || b; }
   function preco(p) { var m = String(p || '').match(/^R\$\s?([\d.]+)/); if (!m) return 'Consulte o valor'; var n = parseInt(m[1].replace(/\./g, ''), 10); if (!n || n < 20000) return 'Consulte o valor'; return 'R$ ' + m[1]; }
   function titulo(t) { t = String(t || '').replace(/\s+/g, ' ').trim(); if (t.length <= 90) return t; t = t.slice(0, 88); var i = t.lastIndexOf(' '); return (i > 50 ? t.slice(0, i) : t) + '…'; }
+  function area(v) { var n = parseFloat(String(v || '').replace(/\./g, '').replace(',', '.')); if (!n || n < 10 || n === 5555) return ''; return String(Math.round(n * 100) / 100).replace('.', ','); }
+  /* Título curto demais ("Casa", "Terreno") não diz nada na lista: monta um com os dados do cadastro. */
+  function texto(c, x, b) {
+    var t = titulo(x[2]); if (t.length >= 22) return t;
+    var q = parseInt(x[5], 10) || 0, su = parseInt(x[6], 10) || 0, at = area(x[7]), ac = area(x[8]), s = c.um;
+    if (/alto padr/i.test(t)) s += ' de alto padrão';
+    if (c.k === 'terreno') s += at ? ' de ' + at + ' m²' : '';
+    else if (q) s += ' com ' + q + (q === 1 ? ' quarto' : ' quartos') + (su ? ' (' + su + (su === 1 ? ' suíte' : ' suítes') + ')' : '');
+    else if (ac) s += ' de ' + ac + ' m²';
+    return s + (b === OUTRAS ? '' : /^zona rural$/i.test(b) ? ' na zona rural' : ' no bairro ' + b) + ' · Ref. ' + x[0];
+  }
   function paginaDe(s, paginas) { var achou = ''; paginas.forEach(function (p) { if ((s === p || s.indexOf(p + '-') === 0) && p.length > achou.length) achou = p; }); return achou ? '/imoveis-a-venda-' + achou + '-araguari' : ''; }
   async function sha(s) { var b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s)); return [].map.call(new Uint8Array(b), function (x) { return ('0' + x.toString(16)).slice(-2); }).join('').slice(0, 16); }
   function setF(name, val) {
@@ -42,7 +53,7 @@
     var det = ordem.map(function (b) {
       var pg = b === OUTRAS ? '' : paginaDe(slug(b), paginas);
       var nome = b === OUTRAS ? c.PL + ' à venda em outras regiões de Araguari' : /^zona rural$/i.test(b) ? c.PL + ' à venda na zona rural de Araguari' : c.PL + ' à venda no bairro ' + esc(b);
-      var lis = by[b].map(function (x) { return '<li data-r="' + esc(x[0]) + '"><a href="/imovel/' + esc(x[3]) + '">' + esc(titulo(x[2])) + '</a><span>' + preco(x[1]) + '</span></li>'; }).join('');
+      var lis = by[b].map(function (x) { return '<li data-r="' + esc(x[0]) + '"><a href="/imovel/' + esc(x[3]) + '">' + esc(texto(c, x, b)) + '</a><span>' + preco(x[1]) + '</span></li>'; }).join('');
       return '<details id="b-' + ids[b] + '"><summary>' + nome + '<small>' + by[b].length + '</small></summary><ul>' + lis + '</ul>' + (pg ? '<p><a href="' + pg + '">Ver todos os imóveis à venda no bairro ' + esc(b) + '</a></p>' : '') + '</details>';
     }).join('');
     var html = '<h2>' + c.PL + ' à venda por bairro</h2>\n<p>São <strong class="iml-n">' + itens.length + '</strong> ' + (c.tit || c.pl) + ' à venda em ' + nb + ' bairros de Araguari. Toque no bairro para abrir a lista.</p>\n<div class="ch" id="iml-ch">' + chips + '</div>\n<div class="bl" id="iml-ls" data-em="' + esc(em) + '">' + det + '</div>\n\n';
