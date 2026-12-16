@@ -1,0 +1,14 @@
+<script>
+(function(){
+  if(location.pathname!=="/")return;
+  var ID="iml-atalhos";
+  var tipos=[["/casas-a-venda-araguari","Casas à venda em Araguari"],["/casas-para-alugar-araguari","Casas para alugar em Araguari"],["/apartamentos-a-venda-araguari","Apartamentos à venda em Araguari"],["/terrenos-a-venda-araguari","Terrenos à venda em Araguari"],["/imoveis-comerciais-para-alugar-araguari","Imóveis comerciais para alugar"],["/avaliacao-de-imoveis-araguari","Avaliação de imóveis em Araguari"]];
+  var bairros=[["centro","Centro"],["jardim-interlagos","Jardim Interlagos"],["santiago","Santiago"],["miranda","Miranda"],["industrial","Industrial"],["sibipiruna","Sibipiruna"],["jardim-botanico","Jardim Botânico"],["goias","Goiás"]];
+  var chip="display:inline-block;padding:9px 16px;border:1px solid rgba(241,113,0,.35);border-radius:999px;color:#1d1d1b;background:#fff;font-size:14px;line-height:1.2;text-decoration:none";
+  function lista(t,itens){var h='<h2 style="margin:0 0 12px;font-size:18px;font-weight:600;color:#1d1d1b">'+t+'</h2><div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px">';for(var i=0;i<itens.length;i++)h+='<a href="'+itens[i][0]+'" style="'+chip+'">'+itens[i][1]+'</a>';return h+'</div>';}
+  function bloco(){var s=document.createElement("section");s.id=ID;s.setAttribute("data-iml","1");s.setAttribute("aria-label","Buscar imóveis em Araguari");s.style.cssText="max-width:1080px;margin:36px auto;padding:0 16px;font-family:Poppins,Arial,sans-serif";s.innerHTML=lista("Buscar por tipo",tipos)+lista("Buscar por bairro",bairros.map(function(b){return ["/imoveis-a-venda-"+b[0]+"-araguari","Casas à venda no "+b[1]];}));return s;}
+  var pronto=false;function por(){if(!pronto||location.pathname!=="/")return;var ja=document.getElementById(ID);if(ja&&ja.getAttribute("data-iml")==="1")return;if(ja)ja.removeAttribute("id");var alvo=document.querySelector("main section.MapSection")||document.querySelectorAll("main > section")[1];if(!alvo||!alvo.parentNode)return;alvo.parentNode.insertBefore(bloco(),alvo);}
+  function iniciar(){setTimeout(function(){pronto=true;por();},2500);setTimeout(por,6000);}if(document.readyState==="complete")iniciar();else window.addEventListener("load",iniciar);
+  try{new MutationObserver(por).observe(document.body,{childList:true,subtree:true});}catch(e){}
+})();
+</script>
