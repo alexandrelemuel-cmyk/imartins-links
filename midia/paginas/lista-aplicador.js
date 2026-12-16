@@ -22,7 +22,7 @@
   function bairro(end) { var b = String(end || '').replace(/\s*-\s*Araguari(\/MG)?\s*$/i, '').trim(); if (!b || /^araguari$/i.test(b)) return OUTRAS; return NOMES[b] || b; }
   function preco(p) { var m = String(p || '').match(/^R\$\s?([\d.]+)/); if (!m) return 'Consulte o valor'; var n = parseInt(m[1].replace(/\./g, ''), 10); if (!n || n < 20000) return 'Consulte o valor'; return 'R$ ' + m[1]; }
   function titulo(t) { t = String(t || '').replace(/\s+/g, ' ').trim(); if (t.length <= 90) return t; t = t.slice(0, 88); var i = t.lastIndexOf(' '); return (i > 50 ? t.slice(0, i) : t) + '…'; }
-  function area(v) { var n = parseFloat(String(v || '').replace(/\./g, '').replace(',', '.')); if (!n || n < 10 || n === 5555) return ''; return String(Math.round(n * 100) / 100).replace('.', ','); }
+  function area(v) { var n = parseFloat(String(v || '').replace(/\./g, '').replace(',', '.')); if (!n || n < 10) return ''; return (Math.round(n * 100) / 100).toLocaleString('pt-BR', { maximumFractionDigits: 2 }); }
   /* Título curto demais ("Casa", "Terreno") não diz nada na lista: monta um com os dados do cadastro. */
   function texto(c, x, b) {
     var t = titulo(x[2]); if (t.length >= 22) return t;

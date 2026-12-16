@@ -25,7 +25,9 @@
           vistos[ref] = 1;
           var rm = p.rooms || {}, ar = p.areas || {};
           function val(o, n) { return (o[n] && o[n].value) || ''; }
-          d[k].push([ref, p.price || '', p.title_formatted || '', p.url, (p.address && p.address.formatted) || '', val(rm, 'bedroom'), val(rm, 'suite'), val(ar, 'total_area'), val(ar, 'built_area')]);
+          /* As áreas vêm por nome: "primary_area" aponta para a principal (terreno: ground_total_area; casa: built_area). */
+          function areaDe(nomes) { for (var n in ar) { var v = ar[n]; if (v && v.value && nomes.indexOf(v.name || n) >= 0) return v.value; } return ''; }
+          d[k].push([ref, p.price || '', p.title_formatted || '', p.url, (p.address && p.address.formatted) || '', val(rm, 'bedroom'), val(rm, 'suite'), areaDe(['ground_total_area', 'total_area']), areaDe(['built_area', 'private_area', 'useful_area'])]);
         });
         window.__lstLog.push(k + ' ' + page + '/' + tp + ': ' + d[k].length + ' de ' + total);
         page++;
