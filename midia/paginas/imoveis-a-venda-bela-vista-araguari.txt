@@ -1,0 +1,84 @@
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+#iml{--or:#F17100;--tx:#F4F1EC;--sub:#A9A39B;--bd:rgba(255,255,255,.10);--card:rgba(255,255,255,.045);font-family:Poppins,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--tx);line-height:1.6;background:radial-gradient(1100px 520px at 85% -10%,rgba(241,113,0,.22),transparent 60%),linear-gradient(180deg,#151514,#0f0f0e);padding:56px 16px 64px;box-sizing:border-box;width:100%;overflow:hidden}
+#iml *{box-sizing:border-box}
+#iml .w{max-width:1080px;margin:0 auto}
+#iml .k{color:var(--or);font-weight:600;font-size:12px;letter-spacing:.22em;text-transform:uppercase;margin:0 0 10px}
+#iml h1{font-size:clamp(28px,4.6vw,44px);line-height:1.15;font-weight:700;margin:0 0 14px;color:#fff}
+#iml h1 em{font-style:normal;color:var(--or)}
+#iml h2{font-size:clamp(20px,2.6vw,26px);font-weight:600;margin:48px 0 6px;color:#fff}
+#iml h3{font-size:16px;font-weight:600;margin:0 0 6px;color:#fff}
+#iml p{margin:0 0 12px;color:var(--sub);font-size:15.5px}
+#iml .lead{font-size:17px;max-width:760px;color:#d8d3cb}
+#iml a{color:var(--or);text-decoration:none}
+#iml p a:hover,#iml li a:hover{text-decoration:underline}
+#iml .cta{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 4px}
+#iml .b{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:600;font-size:15px;background:var(--or);color:#fff;border:1px solid var(--or)}
+#iml .b.o{background:transparent;color:#fff;border-color:var(--bd)}
+#iml .g{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:18px}
+#iml .c{display:block;background:var(--card);border:1px solid var(--bd);border-radius:16px;overflow:hidden;color:var(--tx);transition:transform .2s,border-color .2s}
+#iml .c:hover{transform:translateY(-3px);border-color:var(--or)}
+#iml .c img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:#222}
+#iml .c .t{padding:12px 14px 14px}
+#iml .c .n{font-size:14.5px;font-weight:500;color:#fff;line-height:1.35;display:block}
+#iml .c .p{display:block;margin-top:6px;color:var(--or);font-weight:700;font-size:17px}
+#iml .c .r{font-size:12px;color:var(--sub)}
+#iml .ch{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+#iml .ch a,#iml .ch button{font:inherit;font-size:14px;padding:8px 14px;border-radius:999px;border:1px solid var(--bd);background:var(--card);color:var(--tx);cursor:pointer}
+#iml .ch a:hover,#iml .ch button:hover,#iml .ch button.on{border-color:var(--or);color:var(--or)}
+#iml .ch small{color:var(--sub);margin-left:4px}
+#iml .bl{margin-top:16px;padding:18px 20px;background:var(--card);border:1px solid var(--bd);border-radius:16px}
+#iml .bl ul{list-style:none;margin:8px 0 0;padding:0;columns:2;column-gap:28px}
+#iml .bl li{font-size:14.5px;padding:4px 0;break-inside:avoid}
+#iml .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:18px}
+#iml .box{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:20px}
+#iml .box p{font-size:14.5px;margin:0 0 8px}
+#iml details{border-bottom:1px solid var(--bd);padding:14px 0}
+#iml summary{cursor:pointer;font-weight:500;color:#fff;font-size:15.5px}
+#iml details p{margin:10px 0 0}
+#iml .fim{margin-top:48px;padding:28px;border-radius:20px;background:linear-gradient(135deg,rgba(241,113,0,.22),rgba(241,113,0,.06));border:1px solid rgba(241,113,0,.35)}
+#iml .fim h2{margin-top:0}
+@media(max-width:600px){#iml{padding:36px 14px 48px}#iml .bl ul{columns:1}#iml .g{grid-template-columns:repeat(2,1fr);gap:10px}#iml .c .n{font-size:13px}#iml .c .p{font-size:15px}}
+</style>
+<div id="iml"><div class="w">
+<p class="k">Bairro Bela Vista · Araguari/MG</p>
+<h1>Casas, terrenos e imóveis à venda no <em>Bela Vista</em>, Araguari</h1>
+<p class="lead">Veja as casas e os terrenos que a iMartins tem à venda no bairro Bela Vista, em Araguari/MG<span id="iml-n"></span>. A lista é atualizada sempre que um imóvel entra ou sai da carteira.</p>
+<div class="cta"><a class="b" href="https://wa.me/553432490430?text=Ol%C3%A1%21%20Procuro%20um%20im%C3%B3vel%20no%20bairro%20Bela%20Vista%2C%20em%20Araguari.">Falar no WhatsApp</a><a class="b o" href="/terrenos-a-venda-araguari">Terrenos em outros bairros</a></div>
+<h2>Destaques no Bela Vista</h2>
+<div class="g" id="iml-g"><a class="c" data-ref="17354" href="/imovel/casa-3-quartos-1-suite-e-2-vagas-a-venda-no-bairro-bela-vista-araguari-mg/17354"><img loading="lazy" width="600" height="450" src="https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/38df9fc8-9977-42bd-afae-6c2adbba76fe/images/600x450/outside/a89a423d-4c24-47f1-b1f6-a6f0fd47a9411796572803phxG.webp" alt="Casa com 3 quartos e suíte à venda no Bela Vista em Araguari/MG"><span class="t"><span class="n">Casa com 3 quartos e suíte à venda no Bela Vista</span><span class="p">R$ 850.000</span><span class="r">Ref. 17354</span></span></a><a class="c" data-ref="17335" href="/imovel/casa-2-quartos-a-venda-no-bairro-bela-vista-araguari-mg/17335"><img loading="lazy" width="600" height="450" src="https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/cc22a6b8-29a0-48da-b5da-70f3e535a0c4/images/600x450/outside/db4fb147-5971-45d4-9214-ffbacd0646071796572837Sttl.webp" alt="Casa com 2 quartos à venda no Bela Vista em Araguari/MG"><span class="t"><span class="n">Casa com 2 quartos à venda no Bela Vista</span><span class="p">R$ 420.000</span><span class="r">Ref. 17335</span></span></a><a class="c" data-ref="17330" href="/imovel/casa-1-quarto-a-venda-no-bairro-bela-vista-araguari-mg/17330"><img loading="lazy" width="600" height="450" src="https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/6ba8699a-ae9f-48c7-b0a2-a894172d90a8/images/600x450/outside/2fdd7731-07dc-4795-b2a4-0f98c8f9397a1796572832EKKN.webp" alt="Casa com 1 quarto à venda no Bela Vista em Araguari/MG"><span class="t"><span class="n">Casa com 1 quarto à venda no Bela Vista</span><span class="p">R$ 350.000</span><span class="r">Ref. 17330</span></span></a><a class="c" data-ref="17259" href="/imovel/casa-3-quartos-1-suite-a-venda-no-bairro-bela-vista-araguari-mg/17259"><img loading="lazy" width="600" height="450" src="https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/a4b4955a-61ce-46a4-83fc-3956f6534777/images/600x450/outside/fdcc46e2-ae3d-4c61-99d8-0c30a7502c091796572932H9CU.webp" alt="Casa com 3 quartos (1 suíte) à venda no Bela Vista em Araguari/MG"><span class="t"><span class="n">Casa com 3 quartos (1 suíte) à venda no Bela Vista</span><span class="p">R$ 800.000</span><span class="r">Ref. 17259</span></span></a><a class="c" data-ref="17224" href="/imovel/casa-2-quartos-em-terreno-de-250-m2-no-bela-vista-araguari-mg/17224"><img loading="lazy" width="600" height="450" src="https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/cb1e6265-9074-43b3-ad59-4205b9d05e8d/images/600x450/outside/1a72cd6c-3fc2-4fcc-aa9e-1ac16364f7511796573606YaWh.webp" alt="Casa com 2 quartos em terreno de 250 m² no Bela Vista em Araguari/MG"><span class="t"><span class="n">Casa com 2 quartos em terreno de 250 m² no Bela Vista</span><span class="p">R$ 400.000</span><span class="r">Ref. 17224</span></span></a><a class="c" data-ref="17313" href="/imovel/area-residencial-1537-m2-no-bela-vista-araguari-mg/17313"><img loading="lazy" width="600" height="450" src="https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/dc7187f3-c6dc-4ac8-a773-3ead1b0a0787/images/600x450/outside/160cc2be-b0fd-4d83-9182-efbb0033b5211796572570Ad3P.webp" alt="Área residencial de 1.537 m² no Bela Vista em Araguari/MG"><span class="t"><span class="n">Área residencial de 1.537 m² no Bela Vista</span><span class="p">R$ 900.000</span><span class="r">Ref. 17313</span></span></a><a class="c" data-ref="17359" href="/imovel/terreno-250-m2-10x25-no-bela-vista-araguari-mg/17359"><img loading="lazy" width="600" height="450" src="https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/18ab2d0c-9aaa-455c-8e79-da1db63f45b8/images/600x450/outside/90a147d2-5cb4-4216-9e9b-043d1e7e905b1796571930gd5c.webp" alt="Terreno de 250 m² (10x25) à venda no Bela Vista em Araguari/MG"><span class="t"><span class="n">Terreno de 250 m² (10x25) à venda no Bela Vista</span><span class="p">R$ 100.000</span><span class="r">Ref. 17359</span></span></a><a class="c" data-ref="17048" href="/imovel/lote-de-15x30-a-venda-no-bela-vista-araguari-mg/17048"><img loading="lazy" width="600" height="450" src="https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/f1f3cf4a-e876-454f-a97e-47cd290eac07/images/600x450/outside/e5da460a-5d5f-482d-83dd-64d666c72bb31796573450wgZE.webp" alt="Lote de 15x30 à venda no Bela Vista em Araguari/MG"><span class="t"><span class="n">Lote de 15x30 à venda no Bela Vista</span><span class="p">R$ 180.000</span><span class="r">Ref. 17048</span></span></a></div>
+<h2 id="iml-sobre">Sobre o bairro Bela Vista</h2><p>Muitos anúncios do Bela Vista ficam no Solar Park, com lotes de 10x25 (250 m²). Um dos anúncios conta que a casa fica a 5 minutos do Centro, e há um terreno com frente para uma avenida e fundo para a rua.</p><p>Na carteira de dezembro de 2026, a iMartins tem no Bela Vista 7 casas, 9 terrenos e uma área residencial de 1.537 m² à venda. As casas vão de R$ 350 mil a R$ 850 mil e têm de 1 a 4 quartos. Os terrenos custam de R$ 95 mil a R$ 300 mil; a maioria tem 250 m², e há um lote de 15x30.</p>
+<h2>Todos os imóveis à venda no Bela Vista</h2>
+<div id="iml-all"><p>Carregando a lista de imóveis do bairro…</p></div>
+<h2>Outros bairros de Araguari</h2>
+<div class="ch"><a href="/imoveis-a-venda-centro-araguari">Centro</a><a href="/imoveis-a-venda-jardim-interlagos-araguari">Jardim Interlagos</a><a href="/imoveis-a-venda-santiago-araguari">Santiago</a><a href="/imoveis-a-venda-miranda-araguari">Miranda</a><a href="/imoveis-a-venda-industrial-araguari">Industrial</a><a href="/imoveis-a-venda-sibipiruna-araguari">Sibipiruna</a><a href="/imoveis-a-venda-jardim-botanico-araguari">Jardim Botânico</a><a href="/imoveis-a-venda-goias-araguari">Goiás</a><a href="/imoveis-a-venda-bosque-araguari">Bosque</a><a href="/postagem/melhores-bairros-araguari">Guia: melhores bairros de Araguari</a></div>
+<h2>Perguntas frequentes</h2>
+<details><summary>Quantos imóveis a iMartins tem à venda no Bela Vista?</summary><p>A lista desta página é atualizada automaticamente e mostra todos os imóveis disponíveis no bairro Bela Vista hoje, separados por tipo.</p></details><details><summary>Posso financiar um imóvel no Bela Vista?</summary><p>Sim. A iMartins acompanha o financiamento pela Caixa do início ao fim, com uso do FGTS quando o comprador tem direito. Você pode simular as parcelas no site.</p></details><details><summary>Tenho um imóvel no Bela Vista e quero vender. Como funciona?</summary><p>A iMartins avalia o imóvel, anuncia no site e nos principais portais e acompanha a negociação até a escritura.</p></details>
+<div class="fim"><h2>Procura algo específico no Bela Vista?</h2><p>Diga o tipo de imóvel e a faixa de valor. A iMartins avisa quando entrar uma opção no seu perfil.</p><div class="cta"><a class="b" href="https://wa.me/553432490430?text=Ol%C3%A1%21%20Procuro%20um%20im%C3%B3vel%20no%20bairro%20Bela%20Vista%2C%20em%20Araguari.">Enviar meu perfil pelo WhatsApp</a><a class="b o" href="/negocie">Quero vender meu imóvel no Bela Vista</a></div></div>
+</div></div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quantos imóveis a iMartins tem à venda no Bela Vista?", "acceptedAnswer": {"@type": "Answer", "text": "A lista desta página é atualizada automaticamente e mostra todos os imóveis disponíveis no bairro Bela Vista hoje, separados por tipo."}}, {"@type": "Question", "name": "Posso financiar um imóvel no Bela Vista?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. A iMartins acompanha o financiamento pela Caixa do início ao fim, com uso do FGTS quando o comprador tem direito. Você pode simular as parcelas no site."}}, {"@type": "Question", "name": "Tenho um imóvel no Bela Vista e quero vender. Como funciona?", "acceptedAnswer": {"@type": "Answer", "text": "A iMartins avalia o imóvel, anuncia no site e nos principais portais e acompanha a negociação até a escritura."}}]}</script>
+<script>(function(){
+var TP={casa:'Casas',apartamento:'Apartamentos',terreno:'Terrenos',lote:'Terrenos',sobrado:'Sobrados'},LB={area:'Área residencial'};
+function PAGINA(L){
+ var g={},tot=0,re=/^\/imovel\/([a-z]+)[a-z0-9-]*?(?:-(a-venda|para-alugar))?-no-(?:bairro-)?(?:solar-park-)?bela-vista-(?:em-)?araguari(?:-mg)?\/(\d+)$/;
+ L.forEach(function(l){var m=l.match(re);if(!m)return;var k=(m[2]==='para-alugar'?'Para alugar':(TP[m[1]]||'Outros imóveis'));(g[k]=g[k]||[]).push([l,+m[3],m[1],m[2]]);tot++});
+ var box=document.getElementById('iml-all');if(!tot){box.innerHTML='<p>No momento não há imóveis publicados neste bairro. Fale com a gente pelo WhatsApp para ser avisado.</p>';return}
+ document.getElementById('iml-n').textContent=' ('+tot+' '+(tot>1?'opções':'opção')+' hoje)';
+ var ord=['Casas','Sobrados','Apartamentos','Terrenos','Outros imóveis','Para alugar'];
+ box.innerHTML=ord.filter(function(k){return g[k]}).map(function(k){var it=g[k].sort(function(a,b){return b[1]-a[1]});
+  return '<div class="bl"><h3>'+k+' no Bela Vista ('+it.length+')</h3><ul>'+it.map(function(i){var t=LB[i[2]]||i[2].replace(/-/g,' ');t=t.charAt(0).toUpperCase()+t.slice(1);return '<li><a href="'+i[0]+'">'+t+(i[3]==='para-alugar'?' para alugar':' à venda')+' no Bela Vista · Ref. '+i[1]+'</a></li>'}).join('')+'</ul></div>'}).join('');
+}
+
+var R=document.getElementById('iml');
+var NM={"goias": "Goiás", "joquei-clube": "Jóquei Clube", "jardim-botanico": "Jardim Botânico", "independencia": "Independência", "rosario": "Rosário", "portal-de-fatima-ii": "Portal de Fátima II", "vila-olimpica": "Vila Olímpica", "sao-sebastiao": "São Sebastião", "brasilia": "Brasília", "bela-suica": "Bela Suíça", "paraiso": "Paraíso", "parque-ipe": "Parque Ipê", "monte-moria": "Monte Moriá", "sao-joao": "São João", "maria-eugenia": "Maria Eugênia", "fatima": "Fátima", "morada-de-fatima": "Morada de Fátima", "granville": "Granville", "gutierrez": "Gutierrez"};
+function nm(s){return NM[s]||s.split('-').map(function(w){return /^(de|do|da|dos|das)$/.test(w)?w:w.charAt(0).toUpperCase()+w.slice(1)}).join(' ')}
+fetch('/sitemap.xml').then(function(r){return r.text()}).then(function(t){
+ var L=[],m,re=/<loc>https?:\/\/[^\/]+(\/imovel\/[^<]+)<\/loc>/g;while((m=re.exec(t)))L.push(m[1]);
+ if(L.length<50)return;
+ var refs={};L.forEach(function(l){refs[l.split('/').pop()]=1});
+ [].forEach.call(R.querySelectorAll('.c[data-ref]'),function(c){if(!refs[c.getAttribute('data-ref')])c.parentNode.removeChild(c)});
+ PAGINA(L);
+}).catch(function(){});
+
+})();</script>
