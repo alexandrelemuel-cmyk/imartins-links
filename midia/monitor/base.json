@@ -1,6 +1,6 @@
 {
   "_leia": "Linha de base técnica do site imartins.imb.br. O midia/monitor/verificar.js compara cada página com estes valores e devolve as diferenças. Atualize este arquivo no mesmo commit de qualquer mudança intencional (bloco do Injetar script, arquivo de midia/, aviso de cookies).",
-  "data": "2026-12-16",
+  "data": "2026-12-18",
   "build": "SVDIEEH0NPx1nbUgO59v9",
   "avisoDeCookiesDoTecimobLigado": false,
   "scriptsPendentes": 0,
@@ -47,7 +47,7 @@
     ],
     [
       3,
-      2339
+      4945
     ],
     [
       3,
