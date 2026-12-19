@@ -1,0 +1,83 @@
+<style>
+#iml{--or:#F17100;--tx:#F4F1EC;--sub:#A9A39B;--bd:rgba(255,255,255,.10);--card:rgba(255,255,255,.045);font-family:Poppins,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--tx);line-height:1.6;background:radial-gradient(1100px 520px at 85% -10%,rgba(241,113,0,.22),transparent 60%),linear-gradient(180deg,#151514,#0f0f0e);padding:56px 16px 64px;box-sizing:border-box;width:100%;overflow:hidden}
+#iml *{box-sizing:border-box}
+#iml .w{max-width:1080px;margin:0 auto}
+#iml .k{color:var(--or);font-weight:600;font-size:12px;letter-spacing:.22em;text-transform:uppercase;margin:0 0 10px}
+#iml h1{font-size:clamp(28px,4.6vw,44px);line-height:1.15;font-weight:700;margin:0 0 14px;color:#fff}
+#iml h1 em{font-style:normal;color:var(--or)}
+#iml h2{font-size:clamp(20px,2.6vw,26px);font-weight:600;margin:48px 0 6px;color:#fff}
+#iml h3{font-size:14px;font-weight:500;margin:0 0 4px;color:var(--sub)}
+#iml p{margin:0 0 12px;color:var(--sub);font-size:15.5px;max-width:760px}
+#iml .lead{font-size:17px;color:#d8d3cb}
+#iml a{color:var(--or);text-decoration:none}
+#iml p a:hover,#iml li a:hover,#iml td a:hover{text-decoration:underline}
+#iml .cta{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 4px}
+#iml .b{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:600;font-size:15px;background:var(--or);color:#fff;border:1px solid var(--or)}
+#iml .b.o{background:transparent;color:#fff;border-color:var(--bd)}
+#iml .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-top:26px}
+#iml .box{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:20px}
+#iml .box p{font-size:13.5px;margin:0}
+#iml .big{font-size:28px;font-weight:700;color:#fff;line-height:1.2;margin:0 0 4px}
+#iml .tw{max-width:760px;background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:6px 10px;margin:16px 0 12px}
+#iml table{width:100%;border-collapse:collapse;font-size:14.5px}
+#iml th{font-size:11.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--sub);text-align:left;padding:10px 8px;border-bottom:1px solid var(--bd)}
+#iml td{padding:11px 8px;border-bottom:1px solid var(--bd);vertical-align:top;color:var(--tx)}
+#iml tr:last-child td{border-bottom:0}
+#iml td small{display:block;color:var(--sub);font-size:12px}
+#iml td.m{font-weight:600;color:#fff;white-space:nowrap}
+#iml td.f{color:#d8d3cb;white-space:nowrap}
+#iml .nt{font-size:13.5px}
+#iml ul{margin:8px 0 14px;padding:0 0 0 18px;max-width:760px}
+#iml li{font-size:15px;color:var(--sub);padding:3px 0}
+#iml details{border-bottom:1px solid var(--bd);padding:14px 0;max-width:760px}
+#iml summary{cursor:pointer;font-weight:500;color:#fff;font-size:15.5px}
+#iml details p{margin:10px 0 0}
+#iml .fim{margin-top:48px;padding:28px;border-radius:20px;background:linear-gradient(135deg,rgba(241,113,0,.22),rgba(241,113,0,.06));border:1px solid rgba(241,113,0,.35)}
+#iml .fim h2{margin-top:0}
+@media(max-width:600px){#iml{padding:36px 14px 48px}#iml table{font-size:13.5px}#iml th,#iml td{padding:9px 5px}#iml td.f{white-space:normal}#iml .big{font-size:24px}}
+</style>
+<div id="iml"><div class="w">
+<p class="k">Araguari/MG · levantamento de 18/12/2026</p>
+<h1>Preço dos imóveis em <em>Araguari</em> por bairro</h1>
+<p class="lead">Em 18 de dezembro de 2026, a casa à venda em Araguari/MG tinha preço pedido mediano de R$ 680 mil. O terreno saía por R$ 230 mil e o apartamento, por R$ 280 mil. A conta usa os 545 anúncios de casas, terrenos e apartamentos publicados nesse dia no site da iMartins.</p>
+<div class="cta"><a class="b" href="/avaliacao-de-imoveis-araguari">Avaliar meu imóvel</a><a class="b o" href="https://wa.me/553432490430?text=Ol%C3%A1%21%20Vi%20a%20p%C3%A1gina%20de%20pre%C3%A7os%20dos%20im%C3%B3veis%20em%20Araguari%20e%20quero%20falar%20com%20a%20iMartins.">Falar no WhatsApp</a></div>
+<div class="cols">
+<div class="box"><h3>Casas</h3><p class="big">R$ 680 mil</p><p>mediana de 344 anúncios</p></div>
+<div class="box"><h3>Terrenos</h3><p class="big">R$ 230 mil</p><p>mediana de 176 anúncios</p></div>
+<div class="box"><h3>Apartamentos</h3><p class="big">R$ 280 mil</p><p>mediana de 25 anúncios</p></div>
+</div>
+
+<h2 id="casas">Preço das casas por bairro</h2>
+<p>São 344 casas e sobrados à venda. 47 custam até R$ 300 mil, 111 ficam entre R$ 300 mil e R$ 600 mil, 92 entre R$ 600 mil e R$ 1 milhão e 94 passam de R$ 1 milhão.</p>
+<p>A tabela traz os 22 bairros com cinco casas ou mais. A última coluna é a faixa em que fica a metade central dos anúncios do bairro.</p>
+<div class="tw"><table><thead><tr><th>Bairro</th><th>Preço mediano</th><th>Metade fica entre</th></tr></thead><tbody><tr><td><a href="/imoveis-a-venda-centro-araguari">Centro</a><small>41 casas</small></td><td class="m">R$ 800 mil</td><td class="f">R$ 550 mil a R$ 1,4 mi</td></tr><tr><td><a href="/imoveis-a-venda-jardim-interlagos-araguari">Jardim Interlagos</a><small>33 casas</small></td><td class="m">R$ 900 mil</td><td class="f">R$ 750 mil a R$ 1,2 mi</td></tr><tr><td><a href="/imoveis-a-venda-santiago-araguari">Santiago</a><small>27 casas</small></td><td class="m">R$ 650 mil</td><td class="f">R$ 415 mil a R$ 900 mil</td></tr><tr><td><a href="/imoveis-a-venda-miranda-araguari">Miranda</a><small>22 casas</small></td><td class="m">R$ 725 mil</td><td class="f">R$ 538 mil a R$ 975 mil</td></tr><tr><td><a href="/imoveis-a-venda-sibipiruna-araguari">Sibipiruna</a><small>20 casas</small></td><td class="m">R$ 825 mil</td><td class="f">R$ 438 mil a R$ 2,85 mi</td></tr><tr><td><a href="/imoveis-a-venda-bosque-araguari">Bosque</a><small>18 casas</small></td><td class="m">R$ 865 mil</td><td class="f">R$ 613 mil a R$ 1,2 mi</td></tr><tr><td><a href="/imoveis-a-venda-industrial-araguari">Industrial</a><small>17 casas</small></td><td class="m">R$ 730 mil</td><td class="f">R$ 680 mil a R$ 1,3 mi</td></tr><tr><td><a href="/imoveis-a-venda-goias-araguari">Goiás</a><small>13 casas</small></td><td class="m">R$ 660 mil</td><td class="f">R$ 320 mil a R$ 850 mil</td></tr><tr><td><a href="/imoveis-a-venda-joquei-clube-araguari">Jóquei Clube</a><small>11 casas</small></td><td class="m">R$ 450 mil</td><td class="f">R$ 420 mil a R$ 995 mil</td></tr><tr><td><a href="/imoveis-a-venda-jardim-botanico-araguari">Jardim Botânico</a><small>10 casas</small></td><td class="m">R$ 650 mil</td><td class="f">R$ 410 mil a R$ 775 mil</td></tr><tr><td>Rosário<small>10 casas</small></td><td class="m">R$ 1,2 mi</td><td class="f">R$ 475 mil a R$ 1,59 mi</td></tr><tr><td>Jardim Milenium<small>9 casas*</small></td><td class="m">R$ 600 mil</td><td class="f">R$ 450 mil a R$ 650 mil</td></tr><tr><td>Santa Terezinha<small>8 casas*</small></td><td class="m">R$ 525 mil</td><td class="f">R$ 348 mil a R$ 663 mil</td></tr><tr><td>Granville<small>7 casas*</small></td><td class="m">R$ 1,15 mi</td><td class="f">R$ 1,02 mi a R$ 1,25 mi</td></tr><tr><td>Independência<small>7 casas*</small></td><td class="m">R$ 350 mil</td><td class="f">R$ 260 mil a R$ 390 mil</td></tr><tr><td>Portal do Cerrado<small>7 casas*</small></td><td class="m">R$ 400 mil</td><td class="f">R$ 375 mil a R$ 520 mil</td></tr><tr><td>Aeroporto<small>6 casas*</small></td><td class="m">R$ 675 mil</td><td class="f">R$ 450 mil a R$ 825 mil</td></tr><tr><td><a href="/imoveis-a-venda-bela-vista-araguari">Bela Vista</a><small>6 casas*</small></td><td class="m">R$ 510 mil</td><td class="f">R$ 405 mil a R$ 750 mil</td></tr><tr><td>Bela Suíça<small>5 casas*</small></td><td class="m">R$ 285 mil</td><td class="f">R$ 250 mil a R$ 300 mil</td></tr><tr><td>Jardim Panorama<small>5 casas*</small></td><td class="m">R$ 3,5 mi</td><td class="f">R$ 3,5 mi a R$ 3,5 mi</td></tr><tr><td>Jardim Regina<small>5 casas*</small></td><td class="m">R$ 930 mil</td><td class="f">R$ 850 mil a R$ 1,2 mi</td></tr><tr><td>Portal de Fátima II<small>5 casas*</small></td><td class="m">R$ 290 mil</td><td class="f">R$ 255 mil a R$ 450 mil</td></tr></tbody></table></div>
+<p class="nt">* Com menos de dez casas a mediana muda com facilidade: leia como referência. Outros 25 bairros têm menos de cinco casas anunciadas e ficaram fora da tabela.</p>
+<p>Por metro quadrado construído, a mediana da cidade é R$ 4.211, calculada nas 135 casas cujo anúncio informa a área construída. Veja todas as <a href="/casas-a-venda-araguari">casas à venda em Araguari</a>.</p>
+
+<h2 id="terrenos">Preço dos terrenos por bairro</h2>
+<p>São 176 terrenos e lotes à venda, com preço pedido mediano de R$ 230 mil. Por metro quadrado, a mediana é R$ 645, nos 156 anúncios que informam a área.</p>
+<div class="tw"><table><thead><tr><th>Bairro</th><th>Preço mediano</th><th>Por m²</th></tr></thead><tbody><tr><td><a href="/imoveis-a-venda-jardim-interlagos-araguari">Jardim Interlagos</a><small>28 terrenos</small></td><td class="m">R$ 215 mil</td><td class="f">R$ 673</td></tr><tr><td><a href="/imoveis-a-venda-jardim-botanico-araguari">Jardim Botânico</a><small>20 terrenos</small></td><td class="m">R$ 233 mil</td><td class="f">R$ 525</td></tr><tr><td><a href="/imoveis-a-venda-centro-araguari">Centro</a><small>19 terrenos</small></td><td class="m">R$ 480 mil</td><td class="f">R$ 1.043</td></tr><tr><td><a href="/imoveis-a-venda-bela-vista-araguari">Bela Vista</a><small>9 terrenos*</small></td><td class="m">R$ 130 mil</td><td class="f">R$ 460</td></tr><tr><td><a href="/imoveis-a-venda-goias-araguari">Goiás</a><small>9 terrenos*</small></td><td class="m">R$ 280 mil</td><td class="f">R$ 778</td></tr><tr><td><a href="/imoveis-a-venda-miranda-araguari">Miranda</a><small>9 terrenos*</small></td><td class="m">R$ 312 mil</td><td class="f">R$ 575</td></tr><tr><td>Granville<small>7 terrenos*</small></td><td class="m">R$ 219 mil</td><td class="f">R$ 524</td></tr><tr><td>Jardim Panorama<small>6 terrenos*</small></td><td class="m">R$ 650 mil</td><td class="f">R$ 312</td></tr><tr><td><a href="/imoveis-a-venda-sibipiruna-araguari">Sibipiruna</a><small>6 terrenos*</small></td><td class="m">R$ 310 mil</td><td class="f">R$ 928</td></tr></tbody></table></div>
+<p class="nt">* Poucos anúncios: leia como referência. Outros 29 bairros têm menos de cinco terrenos anunciados. Veja todos os <a href="/terrenos-a-venda-araguari">terrenos à venda em Araguari</a>.</p>
+
+<h2 id="apartamentos">Preço dos apartamentos</h2>
+<p>Araguari tem poucos apartamentos à venda: são 25 anúncios. O preço pedido mediano é R$ 280 mil, e metade deles fica entre R$ 220 mil e R$ 350 mil. O mais barato custa R$ 210 mil e o mais caro, R$ 800 mil. Dos 25, 9 ficam no bairro Goiás. Veja os <a href="/apartamentos-a-venda-araguari">apartamentos à venda em Araguari</a>.</p>
+
+<h2 id="metodo">Como ler estes números</h2>
+<ul>
+<li>Preço pedido é o valor do anúncio. O valor fechado na venda pode ser outro, e este levantamento não mede isso.</li>
+<li>Mediana é o preço do meio: metade dos anúncios custa menos e metade custa mais. Uma casa muito cara não puxa a mediana para cima.</li>
+<li>Entraram os anúncios de venda publicados no site da iMartins em 18/12/2026, um por referência. Ficaram fora os anúncios sem preço, os imóveis rurais e os comerciais.</li>
+<li>Bairro com menos de cinco anúncios não aparece nas tabelas.</li>
+</ul>
+<p>Os números podem ser citados com a fonte: iMartins Negócios Imobiliários, levantamento de preços pedidos em Araguari/MG, 18/12/2026.</p>
+
+<h2>Perguntas frequentes</h2>
+<details><summary>Quanto custa uma casa em Araguari?</summary><p>Em 18/12/2026, o preço pedido mediano das casas à venda em Araguari/MG era R$ 680 mil, com base em 344 anúncios. 47 casas custavam até R$ 300 mil e 94 passavam de R$ 1 milhão.</p></details><details><summary>Quais bairros têm as casas mais baratas e as mais caras?</summary><p>Entre os bairros com cinco casas ou mais, as medianas mais baixas são as de Bela Suíça (R$ 285 mil), Portal de Fátima II (R$ 290 mil) e Independência (R$ 350 mil). As mais altas são as de Jardim Panorama (R$ 3,5 milhões), Rosário (R$ 1,2 milhão) e Granville (R$ 1,15 milhão).</p></details><details><summary>Quanto custa um terreno em Araguari?</summary><p>O preço pedido mediano dos 176 terrenos à venda era R$ 230 mil, ou R$ 645 por metro quadrado. No Jardim Interlagos, o bairro com mais lotes anunciados, a mediana é R$ 215 mil.</p></details><details><summary>Estes preços são de venda ou de anúncio?</summary><p>São preços de anúncio (preço pedido) dos imóveis publicados no site da iMartins em 18/12/2026. O valor fechado na venda pode ser diferente.</p></details>
+
+<div class="fim"><h2>Quanto vale o seu imóvel?</h2>
+<p>O preço do bairro é só o ponto de partida. O valor de um imóvel depende do terreno, da construção e da documentação. A iMartins faz a avaliação com parecer técnico (PTAM), assinado por avaliador inscrito no CNAI.</p>
+<div class="cta"><a class="b" href="/avaliacao-de-imoveis-araguari">Avaliação de imóveis</a><a class="b o" href="https://wa.me/553432490430?text=Ol%C3%A1%21%20Vi%20a%20p%C3%A1gina%20de%20pre%C3%A7os%20dos%20im%C3%B3veis%20em%20Araguari%20e%20quero%20falar%20com%20a%20iMartins.">Falar no WhatsApp</a></div></div>
+</div></div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quanto custa uma casa em Araguari?", "acceptedAnswer": {"@type": "Answer", "text": "Em 18/12/2026, o preço pedido mediano das casas à venda em Araguari/MG era R$ 680 mil, com base em 344 anúncios. 47 casas custavam até R$ 300 mil e 94 passavam de R$ 1 milhão."}}, {"@type": "Question", "name": "Quais bairros têm as casas mais baratas e as mais caras?", "acceptedAnswer": {"@type": "Answer", "text": "Entre os bairros com cinco casas ou mais, as medianas mais baixas são as de Bela Suíça (R$ 285 mil), Portal de Fátima II (R$ 290 mil) e Independência (R$ 350 mil). As mais altas são as de Jardim Panorama (R$ 3,5 milhões), Rosário (R$ 1,2 milhão) e Granville (R$ 1,15 milhão)."}}, {"@type": "Question", "name": "Quanto custa um terreno em Araguari?", "acceptedAnswer": {"@type": "Answer", "text": "O preço pedido mediano dos 176 terrenos à venda era R$ 230 mil, ou R$ 645 por metro quadrado. No Jardim Interlagos, o bairro com mais lotes anunciados, a mediana é R$ 215 mil."}}, {"@type": "Question", "name": "Estes preços são de venda ou de anúncio?", "acceptedAnswer": {"@type": "Answer", "text": "São preços de anúncio (preço pedido) dos imóveis publicados no site da iMartins em 18/12/2026. O valor fechado na venda pode ser diferente."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Preço pedido de imóveis em Araguari/MG por bairro (18/12/2026)", "description": "Quantidade de anúncios e preço pedido mediano de casas, terrenos e apartamentos à venda em Araguari/MG, por bairro, calculados com os 545 anúncios publicados no site da iMartins em 18/12/2026.", "url": "https://imartins.imb.br/preco-dos-imoveis-em-araguari", "creator": {"@type": "Organization", "@id": "https://imartins.imb.br/#imobiliaria", "name": "iMartins Negócios Imobiliários", "url": "https://imartins.imb.br"}, "datePublished": "2026-12-18", "temporalCoverage": "2026-12-18", "spatialCoverage": {"@type": "Place", "name": "Araguari, Minas Gerais, Brasil"}, "variableMeasured": ["Quantidade de anúncios", "Preço pedido mediano", "Preço por metro quadrado"], "isAccessibleForFree": true, "inLanguage": "pt-BR"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://imartins.imb.br/"}, {"@type": "ListItem", "position": 2, "name": "Preço dos imóveis em Araguari", "item": "https://imartins.imb.br/preco-dos-imoveis-em-araguari"}]}</script>
