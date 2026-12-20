@@ -1,5 +1,5 @@
 /* iMartins - extras do site: titulo (H1) das listagens, selo da nota do Google, contador de fotos, nomes dos botoes de icone
-   e conserto das fotos dos cartoes das paginas de SEO.
+   e conserto das fotos dos cartoes das paginas de SEO; na pagina do imovel, sem o cartao de agendamento e com o balao do WhatsApp.
    Instalacao no Tecimob: <script defer src="https://link.imartins.imb.br/midia/js/site-extras.js"></script>
    Para atualizar a nota do Google, mude os valores de GOOGLE abaixo e o texto do selo sem script,
    no fim do css/topo-vidro.css (ele aparece para quem ainda nao aceitou os cookies). */
@@ -161,6 +161,63 @@
     [].forEach.call(document.querySelectorAll('#iml a.c img'), function (i) { if (i.complete && !i.naturalWidth) capaConserta(i); });
   }
 
+
+  /* ---------- Página do imóvel (20/12/2026, pedido dele) ----------
+     1) Esconde o cartão "Agende agora sua visita" do Tecimob (o painel não tem chave para tirar).
+     2) Balão do WhatsApp (o do Tecimob não aparece na página do imóvel) com a mensagem já citando
+        a referência, o título e o link do anúncio. Vai para o fixo. */
+  var WA_FIXO = '553432490430';
+  function semAgenda() {
+    if (!/^\/imovel\//.test(location.pathname)) return;
+    [].forEach.call(document.querySelectorAll('h2,h3'), function (h) {
+      if (h.textContent.trim() !== 'Agende agora sua visita') return;
+      var c = h.parentElement;
+      if (c && c.textContent.length < 220 && c.querySelector('button')) c.style.display = 'none';
+    });
+  }
+  function dadosImovel() {
+    var d = null;
+    try { d = window.__NEXT_REDUX_STORE__.getState().property.data; } catch (e) {}
+    var ref = (d && d.reference) || (location.pathname.match(/\/(\d+)\/?$/) || [])[1] || '';
+    var tit = (d && (d.title_formatted || d.meta_title)) || document.title.split(/\s+\|\s+/)[0] || '';
+    return { ref: String(ref), tit: String(tit).replace(/\s+/g, ' ').trim() };
+  }
+  function balaoWa() {
+    var el = document.getElementById('imx-wa');
+    if (!/^\/imovel\//.test(location.pathname)) { if (el) el.style.display = 'none'; return; }
+    if (!document.getElementById('imx-wa-css')) {
+      var st = document.createElement('style'); st.id = 'imx-wa-css';
+      st.textContent = '#imx-wa{position:fixed;right:18px;bottom:calc(var(--imx-wa-b,20px) + env(safe-area-inset-bottom,0px));z-index:2147482999;' +
+        'width:58px;height:58px;border-radius:50%;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;' +
+        'box-shadow:0 8px 24px rgba(0,0,0,.28);text-decoration:none;-webkit-tap-highlight-color:transparent;transition:transform .2s ease}' +
+        '#imx-wa:active{transform:scale(.94)}#imx-wa svg{width:31px;height:31px}' +
+        '@media (hover:hover){#imx-wa:hover{transform:scale(1.06)}}@media print{#imx-wa{display:none}}';
+      document.head.appendChild(st);
+    }
+    if (!el) {
+      el = document.createElement('a'); el.id = 'imx-wa'; el.target = '_blank'; el.rel = 'noopener';
+      el.setAttribute('aria-label', 'Falar no WhatsApp sobre este imóvel');
+      el.innerHTML = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.05-.17-.3-.02-.46.13-.6.13-.14.3-.35.44-.52.15-.17.2-.3.3-.49.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.01-1.04 2.47 0 1.46 1.06 2.87 1.21 3.07.15.2 2.09 3.2 5.07 4.48.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.57.94.95-3.48-.22-.36a9.42 9.42 0 1 1 7.99 4.41zm8.02-17.44A11.27 11.27 0 0 0 12.04.75 11.3 11.3 0 0 0 2.25 17.7L.65 23.25l5.68-1.49a11.28 11.28 0 0 0 5.71 1.46h.01a11.3 11.3 0 0 0 8.02-19.16z"/></svg>';
+      document.body.appendChild(el);
+    }
+    el.style.display = '';
+    var d = dadosImovel();
+    var msg = 'Olá! Vi no site da iMartins o imóvel' + (d.ref ? ' Ref. ' + d.ref : '') + (d.tit ? ' (' + d.tit + ')' : '') +
+      ' e gostaria de mais informações.\n\n' + location.origin + location.pathname;
+    el.href = 'https://wa.me/' + WA_FIXO + '?text=' + encodeURIComponent(msg);
+    // acima da barra laranja do Tecimob no celular (Início, Histórico, Favoritos)
+    var extra = 0, n = document.elementFromPoint(innerWidth / 2, innerHeight - 3);
+    while (n && n !== document.body && n !== document.documentElement) {
+      if (n !== el && getComputedStyle(n).position === 'fixed') {
+        var r = n.getBoundingClientRect();
+        if (r.width > innerWidth * 0.6 && r.height < 140) extra = r.height;
+        break;
+      }
+      n = n.parentElement;
+    }
+    el.style.setProperty('--imx-wa-b', (extra + 16) + 'px');
+  }
+
   /* So mexe na pagina depois de carregada, para nao atrapalhar a montagem do site pelo Tecimob. */
   function tudo() {
     try { tituloLista(); } catch (e) {}
@@ -168,6 +225,8 @@
     try { fotos(); } catch (e) {}
     try { acessos(); } catch (e) {}
     try { capas(); } catch (e) {}
+    try { semAgenda(); } catch (e) {}
+    try { balaoWa(); } catch (e) {}
   }
   function serie() { [60, 500, 1500, 3500].forEach(function (t) { setTimeout(tudo, t); }); }
   if (document.readyState === 'complete') serie(); else window.addEventListener('load', serie);
