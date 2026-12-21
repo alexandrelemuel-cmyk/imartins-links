@@ -166,5 +166,13 @@
     "url": "https://imartins.imb.br/comprar/imoveis/araguari-mg?minValue=280.000%2C00&maxValue=390.000%2C00&by_type_or_subtype_slug%5B0%5D=casa&by_type_or_subtype_slug%5B1%5D=apartamento&sort=-created_at%2Cid&limit=21",
     "titulo": "Fabrícia, sua seleção de imóveis · iMartins",
     "descricao": "Casas e apartamentos de R$ 280 mil a R$ 390 mil em Araguari, dos mais novos para os mais antigos. Toque para ver."
+  },
+  "fernando": {
+    "cliente": "Fernando",
+    "pagina": true,
+    "criado": "2026-12-21",
+    "url": "https://imartins.imb.br/comprar/casa/araguari-mg?minValue=350.000%2C00&maxValue=450.000%2C00&by_type_or_subtype_slug%5B0%5D=casa&sort=-created_at%2Cid&limit=21",
+    "titulo": "Fernando, sua seleção de casas · iMartins",
+    "descricao": "Casas de R$ 350 mil a R$ 450 mil em Araguari. Toque para ver."
   }
 }
