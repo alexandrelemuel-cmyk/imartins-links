@@ -102,6 +102,10 @@ a[href*="tecimob.com.br"][href*="rodape"]{display:none!important}
 [class*="sc-uo4val-2"]>span:nth-child(3){white-space:nowrap;flex-shrink:0}
 /* ===== Listagens: titulo ===== */
 #imx-h1{flex:0 0 100%;width:100%;box-sizing:border-box;margin:28px 0 0;padding:0 35px;font:600 26px/1.25 Poppins,"Trebuchet MS",sans-serif;color:#1f2937;letter-spacing:-.01em}
+/* link para a pagina de venda do tipo, logo abaixo do titulo (site-extras.js, 21/12/2026) */
+#imx-h1-a{flex:0 0 100%;width:100%;box-sizing:border-box;margin:6px 0 0;padding:0 35px;font:500 15px/1.4 Poppins,"Trebuchet MS",sans-serif}
+#imx-h1-a a{color:#F17100;text-decoration:none}
+#imx-h1-a a:hover{text-decoration:underline}
 #imx-h1~[class*="sc-stm0a7-0"]{padding-top:6px!important}
 #imx-h1~[class*="sc-stm0a7-0"] [class*="sc-stm0a7-2"]{font-size:14px!important;color:#6b7280!important}
 /* ===== Selo da nota do Google ===== */
@@ -149,6 +153,7 @@ strong[class*="sc-1vcncyg-0"],[class*="sc-oriifh-9"]{background:#F17100!importan
 html:has(link[rel="canonical"][href*="/imovel/"]) #imv-bolha,html:has(link[rel="canonical"][href*="/imovel/"]) #imv-fechar{display:none!important}
 .FooterSection [class*="sc-1kmwokc-0"]:first-child{column-count:2;column-gap:20px;width:100%}
 #imx-h1{font-size:21px;margin-top:18px;padding:0 15px}
+#imx-h1-a{padding:0 15px;font-size:14px}
 .HeaderFs1 .HeaderBar{height:auto!important;min-height:0!important;padding-top:16px!important;padding-bottom:12px!important}
 .HeaderFs1 .HeaderBar a,.HeaderFs1 .HeaderBar>div,.HeaderFs1 .HeaderBar .HeaderLogo{height:auto!important}
 .HeaderFs1 .HeaderBar .HeaderLogo{padding:0!important}

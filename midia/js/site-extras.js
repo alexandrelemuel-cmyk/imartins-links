@@ -138,9 +138,7 @@
     if (oldA && oldA.parentElement === wrap && oldA.getAttribute('data-p') === v[1]) return;
     tira(oldA);
     var p = document.createElement('p'); p.id = 'imx-h1-a'; p.setAttribute('data-p', v[1]);
-    p.style.cssText = 'margin:4px 0 16px;font-size:15px;line-height:1.4';
     var a = document.createElement('a'); a.href = v[1]; a.textContent = v[2] + ' →';
-    a.style.cssText = 'color:#F17100;font-weight:500;text-decoration:none';
     p.appendChild(a);
     wrap.insertBefore(p, old ? old.nextSibling : wrap.firstChild);
   }
