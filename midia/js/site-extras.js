@@ -21,6 +21,16 @@
     'salao-comercial': 'Salões comerciais', 'sitio': 'Sítios', 'sobrado': 'Sobrados', 'flat': 'Flats',
     'garagem': 'Garagens', 'pousada': 'Pousadas', 'haras': 'Haras', 'industria': 'Indústrias', 'laje': 'Lajes'
   };
+  /* Listagens do Tecimob dos tipos que têm página de venda própria (21/12/2026): o título vira "busca"
+     e um link no topo leva à página de venda. O título da aba está no seo-titulos.js (BUSCA). */
+  var VENDA = {
+    casa: ['Buscar casas em Araguari/MG', '/casas-a-venda-araguari',
+      'Ver todas as casas à venda em Araguari, separadas por bairro'],
+    apartamento: ['Buscar apartamentos em Araguari/MG', '/apartamentos-a-venda-araguari',
+      'Ver todos os apartamentos à venda em Araguari, separados por bairro'],
+    terreno: ['Buscar terrenos em Araguari/MG', '/terrenos-a-venda-araguari',
+      'Ver todos os terrenos e lotes à venda em Araguari, separados por bairro']
+  };
 
   /* ---------- Selo da nota do Google ---------- */
   function selo(cls, texto) {
@@ -104,19 +114,35 @@
   }
 
   /* ---------- Titulo das listagens ---------- */
+  function tira(el) { if (el && el.parentNode) el.parentNode.removeChild(el); }
   function tituloLista() {
     var m = location.pathname.replace(/\/+$/, '').match(/^\/(comprar|alugar)\/([a-z-]+)\/araguari-mg$/);
     var old = document.getElementById('imx-h1');
-    if (!m || !PL[m[2]]) { if (old && old.parentNode) old.parentNode.removeChild(old); return; }
+    var oldA = document.getElementById('imx-h1-a');
+    if (!m || !PL[m[2]]) { tira(old); tira(oldA); return; }
     var lista = document.querySelector('main section');           // secao dos resultados (vale no computador e no celular)
     var wrap = lista && lista.parentElement;
     if (!wrap || wrap.tagName === 'MAIN') return;
-    var txt = PL[m[2]] + (m[1] === 'comprar' ? ' à venda' : ' para alugar') + ' em Araguari/MG';
-    if (old && old.parentElement === wrap) { if (old.textContent !== txt) old.textContent = txt; return; }
-    if (old && old.parentNode) old.parentNode.removeChild(old);
-    if (document.querySelector('h1')) return;     // se o Tecimob passar a ter titulo, nao duplica
-    var h = document.createElement('h1'); h.id = 'imx-h1'; h.textContent = txt;
-    wrap.insertBefore(h, wrap.firstChild);
+    var v = m[1] === 'comprar' ? VENDA[m[2]] : null;
+    var txt = v ? v[0] : PL[m[2]] + (m[1] === 'comprar' ? ' à venda' : ' para alugar') + ' em Araguari/MG';
+    if (!(old && old.parentElement === wrap)) {
+      tira(old); old = null;
+      if (!document.querySelector('h1')) {          // se o Tecimob passar a ter titulo, nao duplica
+        old = document.createElement('h1'); old.id = 'imx-h1';
+        wrap.insertBefore(old, wrap.firstChild);
+      }
+    }
+    if (old && old.textContent !== txt) old.textContent = txt;
+    /* link para a pagina de venda do tipo, logo abaixo do titulo */
+    if (!v) { tira(oldA); return; }
+    if (oldA && oldA.parentElement === wrap && oldA.getAttribute('data-p') === v[1]) return;
+    tira(oldA);
+    var p = document.createElement('p'); p.id = 'imx-h1-a'; p.setAttribute('data-p', v[1]);
+    p.style.cssText = 'margin:4px 0 16px;font-size:15px;line-height:1.4';
+    var a = document.createElement('a'); a.href = v[1]; a.textContent = v[2] + ' →';
+    a.style.cssText = 'color:#F17100;font-weight:500;text-decoration:none';
+    p.appendChild(a);
+    wrap.insertBefore(p, old ? old.nextSibling : wrap.firstChild);
   }
 
   /* ---------- Fotos dos cartões das páginas de SEO (#iml) ----------

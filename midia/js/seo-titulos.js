@@ -26,6 +26,23 @@
     'garagem': 'Garagens', 'pousada': 'Pousadas', 'haras': 'Haras', 'industria': 'Indústrias', 'laje': 'Lajes'
   };
   var counts = {};
+  /* Casas, apartamentos e terrenos à venda têm página própria (/casas-a-venda-araguari e as outras duas).
+     Desde 21/12/2026 a listagem do Tecimob desses três tipos fica como "busca com filtros", para as duas
+     páginas não disputarem a mesma busca no Google. O link para a página de venda fica no site-extras.js. */
+  var BUSCA = {
+    casa: {
+      t: 'Buscar casas em Araguari/MG com filtros | iMartins',
+      d: 'Filtre as casas à venda da iMartins em Araguari/MG por bairro, preço e quartos e fale com a gente pelo WhatsApp.'
+    },
+    apartamento: {
+      t: 'Buscar apartamentos em Araguari/MG com filtros | iMartins',
+      d: 'Filtre os apartamentos à venda da iMartins em Araguari/MG por bairro, preço e quartos e fale com a gente pelo WhatsApp.'
+    },
+    terreno: {
+      t: 'Buscar terrenos em Araguari/MG com filtros | iMartins',
+      d: 'Filtre os terrenos e lotes à venda da iMartins em Araguari/MG por bairro, preço e tamanho e fale com a gente pelo WhatsApp.'
+    }
+  };
 
   /* ---------- Paginas de imovel ---------- */
   var MAX = 85;                                   // tamanho-alvo do titulo
@@ -186,6 +203,7 @@
     }
     var m = p.match(/^\/(comprar|alugar)\/([a-z-]+)\/araguari-mg$/);
     if (!m || !PL[m[2]]) return null;
+    if (m[1] === 'comprar' && BUSCA[m[2]]) return BUSCA[m[2]];
     var key = p + location.search;
     var c = (document.title.match(/(\d+)\s+im[óo]ve/i) || [])[1];
     if (c) counts[key] = c;
