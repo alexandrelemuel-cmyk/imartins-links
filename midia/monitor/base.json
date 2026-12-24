@@ -1,7 +1,7 @@
 {
   "_leia": "Linha de base técnica do site imartins.imb.br. O midia/monitor/verificar.js compara cada página com estes valores e devolve as diferenças. Atualize este arquivo no mesmo commit de qualquer mudança intencional (bloco do Injetar script, arquivo de midia/, aviso de cookies).",
-  "data": "2026-12-18",
-  "build": "SVDIEEH0NPx1nbUgO59v9",
+  "data": "2026-12-24",
+  "build": "SzteJy3S1ia9TxFZoirPJ",
   "avisoDeCookiesDoTecimobLigado": false,
   "scriptsPendentes": 0,
   "blocos": [
@@ -55,14 +55,14 @@
     ]
   ],
   "arquivos": {
-    "css/topo-vidro.css": 22648,
-    "js/site-extras.js": 15476,
+    "css/topo-vidro.css": 23323,
+    "js/site-extras.js": 16068,
     "js/seo-titulos.js": 12880,
     "js/cookies.js": 10342,
-    "video-flutuante.js": 9742,
+    "video-flutuante.js": 10046,
     "fala-previa.mp4": 102901
   },
   "imagemMaxKB": 700,
   "imagemMaxLargura": 1920,
-  "nomesInternosDoTecimob": 16
+  "nomesInternosDoTecimob": 17
 }

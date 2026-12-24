@@ -188,8 +188,10 @@
 
   /* ---------- Página do imóvel (20/12/2026, pedido dele) ----------
      1) Esconde o cartão "Agende agora sua visita" do Tecimob (o painel não tem chave para tirar).
-     2) Balão do WhatsApp (o do Tecimob não aparece na página do imóvel) com a mensagem já citando
-        a referência, o título e o link do anúncio. Vai para o fixo. */
+     2) Balão do WhatsApp com a mensagem já citando a referência, o título e o link do anúncio. Vai para o fixo.
+     24/12/2026: o balão do Tecimob (.sc-1q2d7l8-1) aparece no anúncio em horário de atendimento e ficava
+     embaixo do nosso; some só em /imovel/ (classe imx-imovel no <html>). No celular o nosso fica sempre
+     acima da barra laranja (60 px), que só surge depois da rolagem e antes ficava embaixo do balão. */
   var WA_FIXO = '553432490430';
   function semAgenda() {
     if (!/^\/imovel\//.test(location.pathname)) return;
@@ -207,15 +209,17 @@
     return { ref: String(ref), tit: String(tit).replace(/\s+/g, ' ').trim() };
   }
   function balaoWa() {
-    var el = document.getElementById('imx-wa');
-    if (!/^\/imovel\//.test(location.pathname)) { if (el) el.style.display = 'none'; return; }
+    var el = document.getElementById('imx-wa'), noImovel = /^\/imovel\//.test(location.pathname);
+    document.documentElement.classList.toggle('imx-imovel', noImovel);
+    if (!noImovel) { if (el) el.style.display = 'none'; return; }
     if (!document.getElementById('imx-wa-css')) {
       var st = document.createElement('style'); st.id = 'imx-wa-css';
       st.textContent = '#imx-wa{position:fixed;right:18px;bottom:calc(var(--imx-wa-b,20px) + env(safe-area-inset-bottom,0px));z-index:2147482999;' +
         'width:58px;height:58px;border-radius:50%;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;' +
         'box-shadow:0 8px 24px rgba(0,0,0,.28);text-decoration:none;-webkit-tap-highlight-color:transparent;transition:transform .2s ease}' +
         '#imx-wa:active{transform:scale(.94)}#imx-wa svg{width:31px;height:31px}' +
-        '@media (hover:hover){#imx-wa:hover{transform:scale(1.06)}}@media print{#imx-wa{display:none}}';
+        '@media (hover:hover){#imx-wa:hover{transform:scale(1.06)}}@media print{#imx-wa{display:none}}' +
+        'html.imx-imovel .sc-1q2d7l8-1{display:none!important}';
       document.head.appendChild(st);
     }
     if (!el) {
@@ -239,6 +243,7 @@
       }
       n = n.parentElement;
     }
+    if (innerWidth < 800) extra = Math.max(extra, 60);   // barra Início, Histórico, Favoritos e menu
     el.style.setProperty('--imx-wa-b', (extra + 16) + 'px');
   }
 

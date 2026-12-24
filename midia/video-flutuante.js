@@ -103,12 +103,18 @@
        sem economia de dados e, no celular, depois da primeira rolagem. */
     function carregarPrevia() {
       if (!bolha.parentNode || economia() || pagBloqueada()) return;
-      if (celular() && noTopo !== false) return;
+      if (noTopo !== false) return;
       if (!v.getAttribute('src')) v.src = PREVIA;
       if (!modal.classList.contains('imv-on') && !document.hidden) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
     }
+    /* 24/12/2026: no anuncio, no computador, a bolha cobria o comeco do titulo; ali ela so aparece
+       depois de 400 px de rolagem. */
+    function limiteTopo() {
+      if (celular()) return 8;
+      return /^\/imovel\//i.test(location.pathname || '') ? 400 : 0;
+    }
     function aoRolar() {
-      var t = celular() && (window.pageYOffset || document.documentElement.scrollTop || 0) < 8;
+      var t = (window.pageYOffset || document.documentElement.scrollTop || 0) < limiteTopo();
       if (t === noTopo) return; noTopo = t;
       bolha.classList.toggle('imv-topo', t); fechar.classList.toggle('imv-topo', t);
       if (t) v.pause(); else carregarPrevia();
@@ -130,7 +136,7 @@
       if (b) { v.pause(); if (modal.classList.contains('imv-on')) fecharModal(); v.pause(); }
       else { ajustarAltura(); posFechar(); carregarPrevia(); }
     }
-    function aoNavegar() { setTimeout(verificarPagina, 80); setTimeout(verificarPagina, 700); }
+    function aoNavegar() { setTimeout(function () { verificarPagina(); aoRolar(); }, 80); setTimeout(verificarPagina, 700); }
     ['pushState', 'replaceState'].forEach(function (fn) {
       var orig = history[fn];
       if (typeof orig !== 'function') return;

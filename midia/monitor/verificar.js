@@ -14,7 +14,7 @@ window.__imxResumo = null;
   const B = 'https://link.imartins.imb.br/midia/';
   const HASHES = ['sc-1k6eayw-1', 'sc-1k6eayw-2', 'sc-1kmwokc-0', 'sc-1q2d7l8-2', 'sc-1vcncyg-0', 'sc-1vd7j9d-3',
     'sc-1vd7j9d-4', 'sc-oriifh-9', 'sc-ppo8lj-14', 'sc-stm0a7-0', 'sc-stm0a7-2', 'sc-uo4val-2', 'sc-uwm2m8-1',
-    'sc-oriifh-1', 'sc-oriifh-10', 'sc-1oa9ufk-0'];
+    'sc-oriifh-1', 'sc-oriifh-10', 'sc-1oa9ufk-0', 'sc-1q2d7l8-1'];  /* -1: balão do Tecimob, escondido no anúncio (24/12) */
   /* aviso de cookies do Tecimob: só existe se ele for religado no painel */
   const HASHES_AVISO_TECIMOB = ['sc-gt9y76-0', 'sc-gt9y76-1', 'sc-gt9y76-2', 'sc-gt9y76-3'];
   const SEMANTICAS = ['HeaderFullscreenSection', 'HeaderFs9', 'HeaderFs1', 'Header3', 'HeaderTitle', 'HeaderSubtitle',

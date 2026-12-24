@@ -193,3 +193,10 @@ nav[aria-label="Buscas populares"]{padding-bottom:160px!important}
 .HeaderFs1 .HeaderSubtitle::after{display:block;width:max-content;max-width:100%;margin:14px auto 0;height:35px;padding:0 15px 0 35px;font:500 12.5px/33px Poppins,"Trebuchet MS",sans-serif;background-position:14px 50%;background-size:14px 14px}
 .HeaderFs9:has(>.imx-selo-topo)::after,.HeaderFs1 .HeaderSubtitle:has(+.imx-selo-topo)::after{display:none}
 }
+
+/* 24/12/2026 (verificacao de saude): titulo longo na barra do celular (posts) passava de 2 linhas e
+   encostava nas bordas da barra de 54 px: no maximo 2 linhas, com reticencias. */
+.HeaderBar.HeaderMobile>span{line-height:1.25!important;padding-top:0!important;padding-bottom:0!important;display:-webkit-box!important;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+/* 24/12/2026: nas paginas internas o HTML do servidor traz o topo antigo (.sc-yuzpqw-1) com a imagem de
+   1920x652 (792 KB); no celular ninguem a ve, porque o topo vira a barra branca. Sem a imagem, nao baixa. */
+@media (max-width:799px){.sc-yuzpqw-1{background-image:none!important}}
