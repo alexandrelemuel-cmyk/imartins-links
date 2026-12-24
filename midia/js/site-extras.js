@@ -1,5 +1,6 @@
 /* iMartins - extras do site: titulo (H1) das listagens, selo da nota do Google, contador de fotos, nomes dos botoes de icone
-   e conserto das fotos dos cartoes das paginas de SEO; na pagina do imovel, sem o cartao de agendamento e com o balao do WhatsApp.
+   e conserto das fotos dos cartoes das paginas de SEO; na pagina do imovel, sem o cartao de agendamento e com o balao do WhatsApp;
+   para quem chegou pelo anuncio do Google, a mensagem do WhatsApp termina com "Vim pelo anúncio do Google."
    Instalacao no Tecimob: <script defer src="https://link.imartins.imb.br/midia/js/site-extras.js"></script>
    Para atualizar a nota do Google, mude os valores de GOOGLE abaixo e o texto do selo sem script,
    no fim do css/topo-vidro.css (ele aparece para quem ainda nao aceitou os cookies). */
@@ -246,6 +247,53 @@
     if (innerWidth < 800) extra = Math.max(extra, 60);   // barra Início, Histórico, Favoritos e menu
     el.style.setProperty('--imx-wa-b', (extra + 16) + 'px');
   }
+
+  /* ---------- Marca do anúncio no WhatsApp (24/12/2026, pedido dele) ----------
+     Quem chega pelo anúncio do Google (gclid, gbraid ou wbraid no endereço, ou utm_source=google com utm_medium=cpc)
+     fica marcado na aba (sessionStorage, sem dado pessoal) e toda mensagem de WhatsApp aberta pelo site ganha, no fim,
+     "Vim pelo anúncio do Google." Assim dá para contar no WhatsApp os contatos que vieram do anúncio.
+     Cobre os links do site (wa.me e api.whatsapp.com, inclusive o balão do anúncio e os das páginas próprias), o número
+     do topo e do rodapé e o botão flutuante do Tecimob (eles criam um link solto e chamam .click()) e window.open.
+     Para desligar, apague este bloco. Teste: window.__imxMarcaWa(url) devolve o endereço como ficaria. */
+  var ADS_K = 'imx_ads', ADS_MARCA = 'Vim pelo anúncio do Google.';
+  try {
+    var adsQ = location.search || '';
+    if (/[?&](gclid|gbraid|wbraid)=/.test(adsQ) ||
+        (/[?&]utm_source=google(&|$)/i.test(adsQ) && /[?&]utm_medium=(cpc|ppc|paid)(&|$)/i.test(adsQ))) sessionStorage.setItem(ADS_K, '1');
+  } catch (e) {}
+  function veioDoAnuncio() { try { return sessionStorage.getItem(ADS_K) === '1'; } catch (e) { return false; } }
+  function marcaWa(href) {
+    if (!href || typeof href !== 'string' || !veioDoAnuncio()) return href;
+    var u;
+    try { u = new URL(href, location.href); } catch (e) { return href; }
+    if (!/(^|\.)(wa\.me|whatsapp\.com)$/i.test(u.hostname)) return href;
+    var txt = u.searchParams.get('text') || '';
+    if (txt.indexOf(ADS_MARCA) !== -1) return href;
+    var partes = [];
+    u.searchParams.forEach(function (v, k) { if (k !== 'text') partes.push(encodeURIComponent(k) + '=' + encodeURIComponent(v)); });
+    partes.push('text=' + encodeURIComponent((txt ? txt + '\n\n' : '') + ADS_MARCA));
+    return u.origin + u.pathname + '?' + partes.join('&') + u.hash;
+  }
+  window.__imxMarcaWa = marcaWa;
+  function marcaClique(e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var n = marcaWa(a.href);
+    if (n !== a.href) a.href = n;
+  }
+  document.addEventListener('click', marcaClique, true);
+  document.addEventListener('auxclick', marcaClique, true);
+  var clickOrig = HTMLAnchorElement.prototype.click;
+  HTMLAnchorElement.prototype.click = function () {
+    try { var n = marcaWa(this.href); if (n !== this.href) this.href = n; } catch (e) {}
+    return clickOrig.apply(this, arguments);
+  };
+  var openOrig = window.open;
+  window.open = function (url) {
+    var args = [].slice.call(arguments);
+    try { if (typeof url === 'string') args[0] = marcaWa(url); } catch (e) {}
+    return openOrig.apply(window, args);
+  };
 
   /* So mexe na pagina depois de carregada, para nao atrapalhar a montagem do site pelo Tecimob. */
   function tudo() {
