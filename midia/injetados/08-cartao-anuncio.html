@@ -1,0 +1,86 @@
+<script>
+/* iMartins — bloco de simulação na página do imóvel.
+   VENDA: aparece em todos os imóveis à venda até o limite VENDA_MAX.
+   ALUGUEL: aparece em todos os imóveis para alugar (desde 31/12/2026) e leva ao comparador de garantias.
+   Venda ou aluguel e o preço vêm dos dados do anúncio (estado da página); o texto da tela é só reserva. */
+(function(){
+  var VENDA_MAX=2250000;
+  function brl(n){return n.toLocaleString('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0})}
+  var CSS='#imx-links,#imx-links *{box-sizing:border-box}#imx-links{position:relative;isolation:isolate;overflow:hidden;margin:28px 0;padding:22px 22px 20px;border-radius:24px;font-family:Poppins,Arial,sans-serif;color:#2A2A2A;'
+    +'background:linear-gradient(150deg,rgba(255,255,255,.78),rgba(255,255,255,.46));-webkit-backdrop-filter:blur(22px) saturate(160%);backdrop-filter:blur(22px) saturate(160%);'
+    +'border:1px solid rgba(255,255,255,.9);box-shadow:0 0 0 1px rgba(42,42,42,.06),inset 0 1px 0 rgba(255,255,255,.95),0 22px 48px -30px rgba(120,60,10,.45)}'
+    +'#imx-links:before{content:"";position:absolute;z-index:-1;width:260px;height:260px;right:-90px;top:-120px;border-radius:50%;background:radial-gradient(closest-side,rgba(241,113,0,.26),rgba(241,113,0,0))}'
+    +'#imx-links:after{content:"";position:absolute;z-index:-1;width:220px;height:220px;left:-110px;bottom:-140px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,176,99,.22),rgba(255,176,99,0))}'
+    +'#imx-links .imx-r{display:flex;align-items:center;gap:10px;margin:0 0 12px;font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#8A8580}'
+    +'#imx-links .imx-r i{display:block;width:28px;height:3px;border-radius:3px;background:#F17100}'
+    +'#imx-links .imx-t{margin:0 0 6px;font-size:20px;font-weight:600;line-height:1.2;letter-spacing:-.02em;color:#2A2A2A}'
+    +'#imx-links .imx-d{margin:0 0 18px;font-size:14px;font-weight:400;line-height:1.55;color:#6E6E6E}'
+    +'#imx-links .imx-d b{font-weight:600;color:#2A2A2A}'
+    +'#imx-links .imx-b{display:flex;gap:10px;flex-wrap:wrap}'
+    +'#imx-links a{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border-radius:999px;font-size:14px;font-weight:600;text-decoration:none;transition:transform .15s,box-shadow .2s,background .2s}'
+    +'#imx-links a.p{background:#F17100;color:#fff;box-shadow:0 10px 22px -12px rgba(241,113,0,.9)}'
+    +'#imx-links a.s{background:rgba(255,255,255,.55);color:#2A2A2A;border:1px solid rgba(42,42,42,.12)}'
+    +'#imx-links a:hover{transform:translateY(-1px)}#imx-links a.s:hover{background:rgba(255,255,255,.85)}'
+    +'#imx-links a:focus-visible{outline:2px solid #F17100;outline-offset:2px}'
+    +'#imx-links a.p svg{width:16px;height:16px}'
+    +'@media (max-width:480px){#imx-links{padding:20px 18px 18px}#imx-links .imx-b{flex-direction:column}#imx-links a{width:100%}}'
+    +'@media (prefers-reduced-motion:reduce){#imx-links a{transition:none}}';
+  function estilo(){if(document.getElementById('imx-links-css'))return;var s=document.createElement('style');s.id='imx-links-css';s.textContent=CSS;document.head.appendChild(s)}
+  var SETA='<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>';
+  function bloco(tipo,preco){
+    var r,t,d,l;
+    if(tipo==='venda'){
+      r='Crédito iMartins';
+      t='Quer financiar este imóvel?';
+      d='Simule de graça'+(preco?' o financiamento de <b>'+brl(preco)+'</b>':'')+' e veja a parcela que cabe no seu bolso.';
+      l=[['Simular financiamento','/creditoimartins',1],['Custos da compra','/custos-compra-imovel',0]];
+    }else{
+      r='Locação iMartins';
+      t='Vai alugar este imóvel?';
+      d='Toda locação precisa de uma garantia. Compare fiador, seguro fiança e caução'+(preco?' para um aluguel de <b>'+brl(preco)+'</b>':'')+' e veja qual compensa para você.';
+      l=[['Comparar garantias','/garantias-aluguel',1]];
+    }
+    estilo();
+    var w=document.createElement('div');w.id='imx-links';
+    var h='<div class="imx-r"><i></i>'+r+'</div><div class="imx-t">'+t+'</div><div class="imx-d">'+d+'</div><div class="imx-b">';
+    l.forEach(function(x){h+='<a class="'+(x[2]?'p':'s')+'" href="'+x[1]+'">'+x[0]+(x[2]?SETA:'')+'</a>'});
+    w.innerHTML=h+'</div>';return w;
+  }
+  function dados(ref){
+    var d=null;
+    try{var s=window.__NEXT_REDUX_STORE__;d=s&&s.getState().property&&s.getState().property.data}catch(e){d=null}
+    if(!d||String(d.reference)!==ref){
+      try{var n=window.__NEXT_DATA__;d=n&&n.props&&n.props.initialState&&n.props.initialState.property&&n.props.initialState.property.data}catch(e){d=null}
+    }
+    return d&&String(d.reference)===ref?d:null;
+  }
+  function numero(s){var m=String(s||'').replace(/\./g,'').match(/\d+/);return m?Number(m[0]):0}
+  var last='',lastH1='';
+  function run(){
+    var p=location.pathname;
+    var old=document.getElementById('imx-links');
+    if(p===last&&old)return;
+    var m=p.match(/^\/imovel\/[^\/]+\/(\d+)/);
+    if(!m){if(old)old.remove();last=p;return}
+    var h1=document.querySelector('h1'); if(!h1)return;
+    if(p!==last&&last.indexOf('/imovel/')===0&&h1.textContent===lastH1)return;
+    var tr='',preco=0,d=dados(m[1]);
+    if(d){tr=String(d.transaction||'');preco=numero(d.price)}
+    else{
+      var hd=h1.parentElement&&h1.parentElement.parentElement; if(!hd)return;
+      var tm=(hd.textContent||'').replace(/\s+/g,' ').match(/(R\$\s?([\d.]+)(,\d\d)?)?\s*\/\s*(VENDA|ALUGUEL|LOCA..O)/i);
+      if(tm){tr=tm[4];if(tm[2])preco=Number(tm[2].replace(/\./g,''))}
+    }
+    var tipo=null;
+    if(/VENDA/i.test(tr)){ if(!preco||preco<=VENDA_MAX) tipo='venda'; }
+    else if(/ALUG|LOCA/i.test(tr)){ tipo='aluguel'; }
+    if(!tipo){if(old)old.remove();last=p;lastH1=h1.textContent;return}
+    var h2=[].slice.call(document.querySelectorAll('h2')).filter(function(e){return /Descri..o do im.vel/i.test(e.textContent)})[0];
+    if(!h2)return;
+    if(old)old.remove();
+    var sec=h2.parentElement; sec.parentNode.insertBefore(bloco(tipo,preco),sec.nextSibling);
+    last=p;lastH1=h1.textContent;
+  }
+  setInterval(run,700);
+})();
+</script>

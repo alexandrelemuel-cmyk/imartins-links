@@ -4,8 +4,8 @@
    Espere uns 6 segundos e leia window.__imxResumo (resumo curto em JSON). O campo "diferencas" já vem comparado
    com a linha de base (midia/monitor/base.json): lista vazia quer dizer que esta página está como o esperado.
    O resultado completo fica em window.__imxSaude; leia por partes, por exemplo JSON.stringify(window.__imxSaude.imagens).
-   Rodar em: página inicial, uma listagem (/comprar/casa/araguari-mg), um anúncio de venda, um de aluguel da
-   lista do bloco 08, /sobre, um post do blog e /creditoimartins, no celular e no computador.
+   Rodar em: página inicial, uma listagem (/comprar/casa/araguari-mg), um anúncio de venda, um de aluguel
+   (o bloco 08 põe o cartão em todos desde 31/12/2026), /sobre, um post do blog e /creditoimartins, no celular e no computador.
    Regra que não pode quebrar: o Google Analytics só carrega depois do aceite no aviso de cookies (midia/js/cookies.js).
    Mudança intencional no site: atualizar midia/monitor/base.json no mesmo commit.
    O contexto e as medições por página ficam no repositório privado imartins-codigo, em site/diagnostico/. */
