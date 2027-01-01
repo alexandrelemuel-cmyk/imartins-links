@@ -1,0 +1,84 @@
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+#iml{--or:#F17100;--tx:#F4F1EC;--sub:#A9A39B;--bd:rgba(255,255,255,.10);--card:rgba(255,255,255,.045);font-family:Poppins,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--tx);line-height:1.6;background:radial-gradient(1100px 520px at 85% -10%,rgba(241,113,0,.22),transparent 60%),linear-gradient(180deg,#151514,#0f0f0e);padding:56px 16px 64px;box-sizing:border-box;width:100%;overflow:hidden}
+#iml *{box-sizing:border-box}
+#iml .w{max-width:1080px;margin:0 auto}
+#iml .k{color:var(--or);font-weight:600;font-size:12px;letter-spacing:.22em;text-transform:uppercase;margin:0 0 10px}
+#iml h1{font-size:clamp(28px,4.6vw,44px);line-height:1.15;font-weight:700;margin:0 0 14px;color:#fff}
+#iml h1 em{font-style:normal;color:var(--or)}
+#iml h2{font-size:clamp(20px,2.6vw,26px);font-weight:600;margin:48px 0 6px;color:#fff}
+#iml h3{font-size:16px;font-weight:600;margin:0 0 6px;color:#fff}
+#iml p{margin:0 0 12px;color:var(--sub);font-size:15.5px}
+#iml .lead{font-size:17px;max-width:760px;color:#d8d3cb}
+#iml a{color:var(--or);text-decoration:none}
+#iml p a:hover,#iml li a:hover{text-decoration:underline}
+#iml .cta{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 4px}
+#iml .b{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:600;font-size:15px;background:var(--or);color:#fff;border:1px solid var(--or)}
+#iml .b.o{background:transparent;color:#fff;border-color:var(--bd)}
+#iml .g{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:18px}
+#iml .c{display:block;background:var(--card);border:1px solid var(--bd);border-radius:16px;overflow:hidden;color:var(--tx);transition:transform .2s,border-color .2s}
+#iml .c:hover{transform:translateY(-3px);border-color:var(--or)}
+#iml .c img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:#222}
+#iml .c .t{padding:12px 14px 14px}
+#iml .c .n{font-size:14.5px;font-weight:500;color:#fff;line-height:1.35;display:block}
+#iml .c .p{display:block;margin-top:6px;color:var(--or);font-weight:700;font-size:17px}
+#iml .c .r{font-size:12px;color:var(--sub)}
+#iml .ch{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+#iml .ch a,#iml .ch button{font:inherit;font-size:14px;padding:8px 14px;border-radius:999px;border:1px solid var(--bd);background:var(--card);color:var(--tx);cursor:pointer}
+#iml .ch a:hover,#iml .ch button:hover,#iml .ch button.on{border-color:var(--or);color:var(--or)}
+#iml .ch small{color:var(--sub);margin-left:4px}
+#iml .bl{margin-top:16px;padding:18px 20px;background:var(--card);border:1px solid var(--bd);border-radius:16px}
+#iml .bl ul{list-style:none;margin:8px 0 0;padding:0;columns:2;column-gap:28px}
+#iml .bl li{font-size:14.5px;padding:4px 0;break-inside:avoid}
+#iml .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:18px}
+#iml .box{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:20px}
+#iml .box p{font-size:14.5px;margin:0 0 8px}
+#iml details{border-bottom:1px solid var(--bd);padding:14px 0}
+#iml summary{cursor:pointer;font-weight:500;color:#fff;font-size:15.5px}
+#iml details p{margin:10px 0 0}
+#iml .fim{margin-top:48px;padding:28px;border-radius:20px;background:linear-gradient(135deg,rgba(241,113,0,.22),rgba(241,113,0,.06));border:1px solid rgba(241,113,0,.35)}
+#iml .fim h2{margin-top:0}
+@media(max-width:600px){#iml{padding:36px 14px 48px}#iml .bl ul{columns:1}#iml .g{grid-template-columns:repeat(2,1fr);gap:10px}#iml .c .n{font-size:13px}#iml .c .p{font-size:15px}}
+</style>
+<div id="iml"><div class="w">
+<p class="k">Bairro Bela Suíça · Araguari/MG</p>
+<h1>Casas à venda no <em>Bela Suíça</em>, Araguari</h1>
+<p class="lead">Veja as casas que a iMartins tem à venda no bairro Bela Suíça, em Araguari/MG<span id="iml-n"></span>. A lista é atualizada sempre que um imóvel entra ou sai da carteira.</p>
+<div class="cta"><a class="b" href="https://wa.me/553432490430?text=Ol%C3%A1%21%20Procuro%20um%20im%C3%B3vel%20no%20bairro%20Bela%20Vista%2C%20em%20Araguari.">Falar no WhatsApp</a><a class="b o" href="/casas-ate-250-mil-araguari">Casas até R$ 250 mil</a></div>
+<h2>Destaques no Bela Suíça</h2>
+<div class="g" id="iml-g"><a class="c" data-ref="17185" href="/imovel/casa-2-quartos-com-area-gourmet-na-bela-suica-araguari-mg/17185"><img loading="lazy" width="600" height="450" src="https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/fd785e47-dc98-41d1-84f0-d6f5b5ba1f25/images/600x450/outside/639ef767-1587-4ad2-a053-ac304f26ccf51796572602oymt.webp" alt="Casa com 2 quartos, área gourmet e 2 vagas à venda no Bela Suíça em Araguari/MG"><span class="t"><span class="n">Casa com 2 quartos, área gourmet e 2 vagas no Bela Suíça</span><span class="p">R$ 300.000</span><span class="r">Ref. 17185</span></span></a><a class="c" data-ref="17355" href="/imovel/casa-3-quartos-com-churrasqueira-no-bela-suica-araguari-mg/17355"><img loading="lazy" width="600" height="450" src="https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/52ee0015-9e34-4843-8604-f346cf9d220e/images/600x450/outside/e3c5cba7-70ba-4726-a5dc-aa402d344de717965719248dWd.webp" alt="Casa com 3 quartos e churrasqueira à venda no Bela Suíça em Araguari/MG"><span class="t"><span class="n">Casa com 3 quartos e churrasqueira no Bela Suíça</span><span class="p">R$ 320.000</span><span class="r">Ref. 17355</span></span></a><a class="c" data-ref="17527" href="/imovel/casa-2-quartos-com-area-gourmet-no-bela-suica-araguari-mg/17527"><img loading="lazy" width="600" height="450" src="https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/cfbb152c-7d1a-452a-99bc-ce1e593075de/images/600x450/outside/18a0249d-f3e5-4f73-ab29-12f11d5184641797787761naGH.webp" alt="Casa com área gourmet e fogão a lenha à venda no Bela Suíça em Araguari/MG"><span class="t"><span class="n">Casa com área gourmet e fogão a lenha no Bela Suíça</span><span class="p">R$ 230.000</span><span class="r">Ref. 17527</span></span></a><a class="c" data-ref="17537" href="/imovel/casa-de-laje-2-quartos-no-bela-suica-araguari-mg/17537"><img loading="lazy" width="600" height="450" src="https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/da57e860-fb6b-49c6-b34b-7a4fa8b8e500/images/600x450/outside/c92a29cb-e549-40bc-8f69-d6c59c315e6c1797790066e7FF.webp" alt="Casa de laje com 2 quartos e garagem à venda no Bela Suíça em Araguari/MG"><span class="t"><span class="n">Casa de laje com 2 quartos e garagem no Bela Suíça</span><span class="p">R$ 200.000</span><span class="r">Ref. 17537</span></span></a><a class="c" data-ref="17566" href="/imovel/casa-2-quartos-com-area-gourmet-no-bela-suica-araguari/17566"><img loading="lazy" width="600" height="450" src="https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/eecf0ea4-2412-47dd-b014-2e01fc6da854/images/600x450/outside/83af9c08-12ea-4919-b516-2ae20dc3952117981361031B0r.webp" alt="Casa com 2 quartos e churrasqueira em lote de 171 m² à venda no Bela Suíça em Araguari/MG"><span class="t"><span class="n">Casa com 2 quartos e churrasqueira em lote de 171 m² no Bela Suíça</span><span class="p">R$ 190.000</span><span class="r">Ref. 17566</span></span></a><a class="c" data-ref="17526" href="/imovel/casa-3-quartos-com-quintal-amplo-no-bela-suica-araguari-mg/17526"><img loading="lazy" width="600" height="450" src="https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/1affa63b-e70d-4e28-a784-367e439d2aaa/images/600x450/outside/b3fbe9ee-7d56-4920-995b-ef6718cd44b217977876297pDH.webp" alt="Casa com 3 quartos e quintal espaçoso à venda no Bela Suíça em Araguari/MG"><span class="t"><span class="n">Casa com 3 quartos e quintal espaçoso no Bela Suíça</span><span class="p">R$ 160.000</span><span class="r">Ref. 17526</span></span></a><a class="c" data-ref="17575" href="/imovel/casa-2-quartos-e-garagem-coberta-no-bela-suica-araguari/17575"><img loading="lazy" width="600" height="450" src="https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/58b9d4c6-44aa-4d39-8a0c-bc751abe2092/images/600x450/outside/1e3f6ade-c945-478f-afc4-26a3084398991798137668c9Kx.webp" alt="Casa com 2 quartos em lote de 200 m² à venda no Bela Suíça em Araguari/MG"><span class="t"><span class="n">Casa com 2 quartos em lote de 200 m² no Bela Suíça</span><span class="p">R$ 140.000</span><span class="r">Ref. 17575</span></span></a><a class="c" data-ref="17555" href="/imovel/casa-2-quartos-com-area-coberta-no-bela-suica-araguari-mg/17555"><img loading="lazy" width="600" height="450" src="https://imagens.tecimob.com.br/media/921fcd70-bba1-49c3-b5f1-c785076b49b4/properties/3bf47b58-af9a-4eed-98a7-485ec500b801/images/600x450/outside/07b64154-8ae6-4c70-9b4c-718c62c5c0871797794601dwIA.webp" alt="Casa com 2 quartos e área coberta à venda no Bela Suíça em Araguari/MG"><span class="t"><span class="n">Casa com 2 quartos e área coberta no Bela Suíça</span><span class="p">R$ 130.000</span><span class="r">Ref. 17555</span></span></a></div>
+<h2 id="iml-sobre">Sobre o bairro Bela Suíça</h2><p>Boa parte das casas anunciadas fica no Bela Suíça 2. Em geral são casas de 2 quartos, com sala, cozinha, banheiro e garagem; várias têm quintal, garagem coberta ou área gourmet com churrasqueira, e algumas são de laje. Os lotes informados nos anúncios têm de 171 m² a 200 m² (9x19, 9x20 e 10x20).</p><p>Na carteira de janeiro de 2027, a iMartins tem 19 casas à venda no Bela Suíça, de R$ 130 mil a R$ 320 mil; metade custa até R$ 160 mil e 16 ficam abaixo de R$ 250 mil. 17 têm 2 quartos e 2 têm 3. A maioria dos anúncios informa que a casa aceita financiamento.</p>
+<h2>Todos os imóveis à venda no Bela Suíça</h2>
+<div id="iml-all"><p>Carregando a lista de imóveis do bairro…</p></div>
+<h2>Outros bairros de Araguari</h2>
+<div class="ch"><a href="/imoveis-a-venda-centro-araguari">Centro</a><a href="/imoveis-a-venda-jardim-interlagos-araguari">Jardim Interlagos</a><a href="/imoveis-a-venda-santiago-araguari">Santiago</a><a href="/imoveis-a-venda-miranda-araguari">Miranda</a><a href="/imoveis-a-venda-industrial-araguari">Industrial</a><a href="/imoveis-a-venda-sibipiruna-araguari">Sibipiruna</a><a href="/imoveis-a-venda-jardim-botanico-araguari">Jardim Botânico</a><a href="/imoveis-a-venda-goias-araguari">Goiás</a><a href="/imoveis-a-venda-bosque-araguari">Bosque</a><a href="/imoveis-a-venda-bela-vista-araguari">Bela Vista</a><a href="/imoveis-a-venda-joquei-clube-araguari">Jóquei Clube</a><a href="/imoveis-a-venda-jardim-panorama-araguari">Jardim Panorama</a><a href="/imoveis-a-venda-jardim-milenium-araguari">Jardim Milenium</a><a href="/imoveis-a-venda-granville-araguari">Granville</a><a href="/imoveis-a-venda-santa-terezinha-araguari">Santa Terezinha</a><a href="/imoveis-a-venda-portal-do-cerrado-araguari">Portal do Cerrado</a><a href="/chacaras-e-sitios-a-venda-araguari">Chácaras e sítios</a><a href="/casas-ate-250-mil-araguari">Casas até R$ 250 mil</a><a href="/casas-alto-padrao-araguari">Casas de alto padrão</a><a href="/postagem/melhores-bairros-araguari">Guia: melhores bairros de Araguari</a></div>
+<h2>Perguntas frequentes</h2>
+<details><summary>Quantos imóveis a iMartins tem à venda no Bela Suíça?</summary><p>A lista desta página é atualizada automaticamente e mostra todos os imóveis disponíveis no bairro Bela Suíça hoje, separados por tipo.</p></details><details><summary>Posso financiar um imóvel no Bela Suíça?</summary><p>Sim. A iMartins acompanha o financiamento pela Caixa do início ao fim, com uso do FGTS quando o comprador tem direito. Você pode simular as parcelas no site.</p></details><details><summary>Tenho um imóvel no Bela Suíça e quero vender. Como funciona?</summary><p>A iMartins avalia o imóvel, anuncia no site e nos principais portais e acompanha a negociação até a escritura.</p></details>
+<div class="fim"><h2>Procura algo específico no Bela Suíça?</h2><p>Diga o tipo de imóvel e a faixa de valor. A iMartins avisa quando entrar uma opção no seu perfil.</p><div class="cta"><a class="b" href="https://wa.me/553432490430?text=Ol%C3%A1%21%20Procuro%20um%20im%C3%B3vel%20no%20bairro%20Bela%20Vista%2C%20em%20Araguari.">Enviar meu perfil pelo WhatsApp</a><a class="b o" href="/negocie">Quero vender meu imóvel no Bela Suíça</a></div></div>
+</div></div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quantos imóveis a iMartins tem à venda no Bela Suíça?", "acceptedAnswer": {"@type": "Answer", "text": "A lista desta página é atualizada automaticamente e mostra todos os imóveis disponíveis no bairro Bela Suíça hoje, separados por tipo."}}, {"@type": "Question", "name": "Posso financiar um imóvel no Bela Suíça?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. A iMartins acompanha o financiamento pela Caixa do início ao fim, com uso do FGTS quando o comprador tem direito. Você pode simular as parcelas no site."}}, {"@type": "Question", "name": "Tenho um imóvel no Bela Suíça e quero vender. Como funciona?", "acceptedAnswer": {"@type": "Answer", "text": "A iMartins avalia o imóvel, anuncia no site e nos principais portais e acompanha a negociação até a escritura."}}]}</script>
+<script>(function(){
+var TP={casa:'Casas',apartamento:'Apartamentos',terreno:'Terrenos',lote:'Terrenos',sobrado:'Sobrados'},LB={};
+function PAGINA(L){
+ var g={},tot=0,re=/^\/imovel\/([a-z]+)[a-z0-9-]*?(?:-(a-venda|para-alugar))?-n[oa]-(?:bairro-)?bela-suica(?:-2)?-(?:em-)?araguari(?:-mg)?\/(\d+)$/;
+ L.forEach(function(l){var m=l.match(re);if(!m)return;var k=(m[2]==='para-alugar'?'Para alugar':(TP[m[1]]||'Outros imóveis'));(g[k]=g[k]||[]).push([l,+m[3],m[1],m[2]]);tot++});
+ var box=document.getElementById('iml-all');if(!tot){box.innerHTML='<p>No momento não há imóveis publicados neste bairro. Fale com a gente pelo WhatsApp para ser avisado.</p>';return}
+ document.getElementById('iml-n').textContent=' ('+tot+' '+(tot>1?'opções':'opção')+' hoje)';
+ var ord=['Casas','Sobrados','Apartamentos','Terrenos','Outros imóveis','Para alugar'];
+ box.innerHTML=ord.filter(function(k){return g[k]}).map(function(k){var it=g[k].sort(function(a,b){return b[1]-a[1]});
+  return '<div class="bl"><h3>'+k+' no Bela Suíça ('+it.length+')</h3><ul>'+it.map(function(i){var t=LB[i[2]]||i[2].replace(/-/g,' ');t=t.charAt(0).toUpperCase()+t.slice(1);return '<li><a href="'+i[0]+'">'+t+(i[3]==='para-alugar'?' para alugar':' à venda')+' no Bela Suíça · Ref. '+i[1]+'</a></li>'}).join('')+'</ul></div>'}).join('');
+}
+
+var R=document.getElementById('iml');
+var NM={"goias": "Goiás", "joquei-clube": "Jóquei Clube", "jardim-botanico": "Jardim Botânico", "independencia": "Independência", "rosario": "Rosário", "portal-de-fatima-ii": "Portal de Fátima II", "vila-olimpica": "Vila Olímpica", "sao-sebastiao": "São Sebastião", "brasilia": "Brasília", "bela-suica": "Bela Suíça", "paraiso": "Paraíso", "parque-ipe": "Parque Ipê", "monte-moria": "Monte Moriá", "sao-joao": "São João", "maria-eugenia": "Maria Eugênia", "fatima": "Fátima", "morada-de-fatima": "Morada de Fátima", "granville": "Granville", "gutierrez": "Gutierrez"};
+function nm(s){return NM[s]||s.split('-').map(function(w){return /^(de|do|da|dos|das)$/.test(w)?w:w.charAt(0).toUpperCase()+w.slice(1)}).join(' ')}
+fetch('/sitemap.xml').then(function(r){return r.text()}).then(function(t){
+ var L=[],m,re=/<loc>https?:\/\/[^\/]+(\/imovel\/[^<]+)<\/loc>/g;while((m=re.exec(t)))L.push(m[1]);
+ if(L.length<50)return;
+ var refs={};L.forEach(function(l){refs[l.split('/').pop()]=1});
+ [].forEach.call(R.querySelectorAll('.c[data-ref]'),function(c){if(!refs[c.getAttribute('data-ref')])c.parentNode.removeChild(c)});
+ PAGINA(L);
+}).catch(function(){});
+
+})();</script>
